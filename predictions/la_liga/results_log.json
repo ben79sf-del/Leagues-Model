@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-11-28T17:04:09.759308",
+  "last_updated": "2026-11-29T17:07:46.238000",
   "matches_scored": [
     564628,
     564629,
@@ -130,8 +130,12 @@
     564755,
     564756,
     564757,
+    564759,
     564760,
-    564765
+    564761,
+    564762,
+    564765,
+    564767
   ],
   "results": [
     {
@@ -4844,17 +4848,157 @@
       },
       "value_bets_results": [],
       "scored_at": "2026-11-28T17:04:09.759279"
+    },
+    {
+      "fixture_id": 564767,
+      "date": "2026-11-28",
+      "home_team": "M\u00e1laga CF",
+      "away_team": "Athletic Club",
+      "score": "3-4",
+      "matchday": 14,
+      "scored_1x2": {
+        "predicted_outcome": "A",
+        "actual_outcome": "A",
+        "correct": true,
+        "brier_score": 0.3323,
+        "model_probs": {
+          "home": 0.1821,
+          "draw": 0.2848,
+          "away": 0.5331
+        }
+      },
+      "scored_totals": {
+        "line": 2.5,
+        "predicted": "Under",
+        "actual": "Over",
+        "correct": false,
+        "p_over": 0.3526,
+        "actual_total_goals": 7
+      },
+      "scored_btts": {
+        "predicted": "No",
+        "actual": "Yes",
+        "correct": false,
+        "p_btts": 0.3863
+      },
+      "value_bets_results": [],
+      "scored_at": "2026-11-29T17:07:44.198671"
+    },
+    {
+      "fixture_id": 564759,
+      "date": "2026-11-28",
+      "home_team": "Elche CF",
+      "away_team": "Club Atl\u00e9tico de Madrid",
+      "score": "2-3",
+      "matchday": 14,
+      "scored_1x2": {
+        "predicted_outcome": "A",
+        "actual_outcome": "A",
+        "correct": true,
+        "brier_score": 0.3469,
+        "model_probs": {
+          "home": 0.2286,
+          "draw": 0.2521,
+          "away": 0.5193
+        }
+      },
+      "scored_totals": {
+        "line": 2.5,
+        "predicted": "Over",
+        "actual": "Over",
+        "correct": true,
+        "p_over": 0.5098,
+        "actual_total_goals": 5
+      },
+      "scored_btts": {
+        "predicted": "Yes",
+        "actual": "Yes",
+        "correct": true,
+        "p_btts": 0.5295
+      },
+      "value_bets_results": [],
+      "scored_at": "2026-11-29T17:07:44.884306"
+    },
+    {
+      "fixture_id": 564762,
+      "date": "2026-11-28",
+      "home_team": "Real Madrid CF",
+      "away_team": "Deportivo Alav\u00e9s",
+      "score": "1-2",
+      "matchday": 14,
+      "scored_1x2": {
+        "predicted_outcome": "H",
+        "actual_outcome": "A",
+        "correct": false,
+        "brier_score": 1.4841,
+        "model_probs": {
+          "home": 0.7774,
+          "draw": 0.1486,
+          "away": 0.0739
+        }
+      },
+      "scored_totals": {
+        "line": 2.5,
+        "predicted": "Over",
+        "actual": "Over",
+        "correct": true,
+        "p_over": 0.6314,
+        "actual_total_goals": 3
+      },
+      "scored_btts": {
+        "predicted": "No",
+        "actual": "Yes",
+        "correct": false,
+        "p_btts": 0.4609
+      },
+      "value_bets_results": [],
+      "scored_at": "2026-11-29T17:07:45.554460"
+    },
+    {
+      "fixture_id": 564761,
+      "date": "2026-11-29",
+      "home_team": "Valencia CF",
+      "away_team": "CA Osasuna",
+      "score": "1-1",
+      "matchday": 14,
+      "scored_1x2": {
+        "predicted_outcome": "H",
+        "actual_outcome": "D",
+        "correct": false,
+        "brier_score": 0.7891,
+        "model_probs": {
+          "home": 0.4597,
+          "draw": 0.2843,
+          "away": 0.256
+        }
+      },
+      "scored_totals": {
+        "line": 2.5,
+        "predicted": "Under",
+        "actual": "Under",
+        "correct": true,
+        "p_over": 0.4131,
+        "actual_total_goals": 2
+      },
+      "scored_btts": {
+        "predicted": "No",
+        "actual": "Yes",
+        "correct": false,
+        "p_btts": 0.4662
+      },
+      "value_bets_results": [],
+      "scored_at": "2026-11-29T17:07:46.237972"
     }
   ],
   "summary": {
-    "total_matches": 131,
-    "1x2_correct": 71,
-    "1x2_accuracy": 0.542,
-    "avg_brier_score": 0.5665,
-    "totals_correct": 79,
-    "totals_accuracy": 0.6031,
-    "btts_correct": 72,
-    "btts_accuracy": 0.5496,
+    "total_matches": 135,
+    "1x2_correct": 73,
+    "1x2_accuracy": 0.5407,
+    "avg_brier_score": 0.5716,
+    "totals_correct": 82,
+    "totals_accuracy": 0.6074,
+    "btts_correct": 73,
+    "btts_accuracy": 0.5407,
     "value_bets": {
       "total_bets": 14,
       "wins": 6,
@@ -4932,39 +5076,39 @@
         "correct": 5
       },
       "14": {
-        "n": 2,
-        "correct": 0
+        "n": 6,
+        "correct": 2
       }
     },
     "last_5_results": [
       {
-        "match": "CA Osasuna 1-0 M\u00e1laga CF",
+        "match": "Real Betis Balompi\u00e9 0-1 Rayo Vallecano de Madrid",
         "predicted": "H",
-        "actual": "H",
-        "correct": true
+        "actual": "A",
+        "correct": false
       },
       {
-        "match": "Getafe CF 0-3 Club Atl\u00e9tico de Madrid",
+        "match": "M\u00e1laga CF 3-4 Athletic Club",
         "predicted": "A",
         "actual": "A",
         "correct": true
       },
       {
-        "match": "Levante UD 1-1 Elche CF",
+        "match": "Elche CF 2-3 Club Atl\u00e9tico de Madrid",
+        "predicted": "A",
+        "actual": "A",
+        "correct": true
+      },
+      {
+        "match": "Real Madrid CF 1-2 Deportivo Alav\u00e9s",
+        "predicted": "H",
+        "actual": "A",
+        "correct": false
+      },
+      {
+        "match": "Valencia CF 1-1 CA Osasuna",
         "predicted": "H",
         "actual": "D",
-        "correct": false
-      },
-      {
-        "match": "Levante UD 1-3 Real Racing Club de Santander",
-        "predicted": "H",
-        "actual": "A",
-        "correct": false
-      },
-      {
-        "match": "Real Betis Balompi\u00e9 0-1 Rayo Vallecano de Madrid",
-        "predicted": "H",
-        "actual": "A",
         "correct": false
       }
     ]
