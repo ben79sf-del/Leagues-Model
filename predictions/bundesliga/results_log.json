@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-11-28T17:04:15.556042",
+  "last_updated": "2026-11-29T17:07:49.184069",
   "matches_scored": [
     565776,
     565777,
@@ -95,6 +95,8 @@
     565867,
     565868,
     565869,
+    565870,
+    565873,
     565874
   ],
   "results": [
@@ -3494,17 +3496,87 @@
       },
       "value_bets_results": [],
       "scored_at": "2026-11-28T17:04:15.556018"
+    },
+    {
+      "fixture_id": 565870,
+      "date": "2026-11-28",
+      "home_team": "VfB Stuttgart",
+      "away_team": "Eintracht Frankfurt",
+      "score": "2-2",
+      "matchday": 11,
+      "scored_1x2": {
+        "predicted_outcome": "H",
+        "actual_outcome": "D",
+        "correct": false,
+        "brier_score": 1.0983,
+        "model_probs": {
+          "home": 0.6394,
+          "draw": 0.1878,
+          "away": 0.1727
+        }
+      },
+      "scored_totals": {
+        "line": 2.5,
+        "predicted": "Over",
+        "actual": "Over",
+        "correct": true,
+        "p_over": 0.7158,
+        "actual_total_goals": 4
+      },
+      "scored_btts": {
+        "predicted": "Yes",
+        "actual": "Yes",
+        "correct": true,
+        "p_btts": 0.6537
+      },
+      "value_bets_results": [],
+      "scored_at": "2026-11-29T17:07:48.623359"
+    },
+    {
+      "fixture_id": 565873,
+      "date": "2026-11-29",
+      "home_team": "SC Freiburg",
+      "away_team": "RB Leipzig",
+      "score": "2-2",
+      "matchday": 11,
+      "scored_1x2": {
+        "predicted_outcome": "H",
+        "actual_outcome": "D",
+        "correct": false,
+        "brier_score": 0.8759,
+        "model_probs": {
+          "home": 0.3884,
+          "draw": 0.2359,
+          "away": 0.3757
+        }
+      },
+      "scored_totals": {
+        "line": 2.5,
+        "predicted": "Over",
+        "actual": "Over",
+        "correct": true,
+        "p_over": 0.6574,
+        "actual_total_goals": 4
+      },
+      "scored_btts": {
+        "predicted": "Yes",
+        "actual": "Yes",
+        "correct": true,
+        "p_btts": 0.6702
+      },
+      "value_bets_results": [],
+      "scored_at": "2026-11-29T17:07:49.184041"
     }
   ],
   "summary": {
-    "total_matches": 95,
+    "total_matches": 97,
     "1x2_correct": 49,
-    "1x2_accuracy": 0.5158,
-    "avg_brier_score": 0.6242,
-    "totals_correct": 63,
-    "totals_accuracy": 0.6632,
-    "btts_correct": 60,
-    "btts_accuracy": 0.6316,
+    "1x2_accuracy": 0.5052,
+    "avg_brier_score": 0.6317,
+    "totals_correct": 65,
+    "totals_accuracy": 0.6701,
+    "btts_correct": 62,
+    "btts_accuracy": 0.6392,
     "value_bets": {
       "total_bets": 8,
       "wins": 2,
@@ -3563,23 +3635,11 @@
         "correct": 6
       },
       "11": {
-        "n": 5,
+        "n": 7,
         "correct": 1
       }
     },
     "last_5_results": [
-      {
-        "match": "SV Werder Bremen 3-3 Borussia M\u00f6nchengladbach",
-        "predicted": "H",
-        "actual": "D",
-        "correct": false
-      },
-      {
-        "match": "1. FC K\u00f6ln 5-0 SV 07 Elversberg",
-        "predicted": "A",
-        "actual": "H",
-        "correct": false
-      },
       {
         "match": "1. FSV Mainz 05 2-1 1. FC Union Berlin",
         "predicted": "H",
@@ -3595,6 +3655,18 @@
       {
         "match": "Hamburger SV 0-0 FC Bayern M\u00fcnchen",
         "predicted": "A",
+        "actual": "D",
+        "correct": false
+      },
+      {
+        "match": "VfB Stuttgart 2-2 Eintracht Frankfurt",
+        "predicted": "H",
+        "actual": "D",
+        "correct": false
+      },
+      {
+        "match": "SC Freiburg 2-2 RB Leipzig",
+        "predicted": "H",
         "actual": "D",
         "correct": false
       }
