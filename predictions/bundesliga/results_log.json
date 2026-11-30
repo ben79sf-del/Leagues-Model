@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-11-29T17:07:49.184069",
+  "last_updated": "2026-11-30T21:34:36.375162",
   "matches_scored": [
     565776,
     565777,
@@ -96,6 +96,8 @@
     565868,
     565869,
     565870,
+    565871,
+    565872,
     565873,
     565874
   ],
@@ -3566,17 +3568,87 @@
       },
       "value_bets_results": [],
       "scored_at": "2026-11-29T17:07:49.184041"
+    },
+    {
+      "fixture_id": 565871,
+      "date": "2026-11-29",
+      "home_team": "TSG 1899 Hoffenheim",
+      "away_team": "FC Augsburg",
+      "score": "0-4",
+      "matchday": 11,
+      "scored_1x2": {
+        "predicted_outcome": "H",
+        "actual_outcome": "A",
+        "correct": false,
+        "brier_score": 0.9031,
+        "model_probs": {
+          "home": 0.5422,
+          "draw": 0.2096,
+          "away": 0.2482
+        }
+      },
+      "scored_totals": {
+        "line": 2.5,
+        "predicted": "Over",
+        "actual": "Over",
+        "correct": true,
+        "p_over": 0.7167,
+        "actual_total_goals": 4
+      },
+      "scored_btts": {
+        "predicted": "Yes",
+        "actual": "No",
+        "correct": false,
+        "p_btts": 0.6935
+      },
+      "value_bets_results": [],
+      "scored_at": "2026-11-30T21:34:35.573560"
+    },
+    {
+      "fixture_id": 565872,
+      "date": "2026-11-29",
+      "home_team": "Borussia Dortmund",
+      "away_team": "Bayer 04 Leverkusen",
+      "score": "1-2",
+      "matchday": 11,
+      "scored_1x2": {
+        "predicted_outcome": "H",
+        "actual_outcome": "A",
+        "correct": false,
+        "brier_score": 1.0445,
+        "model_probs": {
+          "home": 0.5819,
+          "draw": 0.227,
+          "away": 0.1911
+        }
+      },
+      "scored_totals": {
+        "line": 2.5,
+        "predicted": "Over",
+        "actual": "Over",
+        "correct": true,
+        "p_over": 0.5706,
+        "actual_total_goals": 3
+      },
+      "scored_btts": {
+        "predicted": "Yes",
+        "actual": "Yes",
+        "correct": true,
+        "p_btts": 0.5554
+      },
+      "value_bets_results": [],
+      "scored_at": "2026-11-30T21:34:36.375141"
     }
   ],
   "summary": {
-    "total_matches": 97,
+    "total_matches": 99,
     "1x2_correct": 49,
-    "1x2_accuracy": 0.5052,
-    "avg_brier_score": 0.6317,
-    "totals_correct": 65,
-    "totals_accuracy": 0.6701,
-    "btts_correct": 62,
-    "btts_accuracy": 0.6392,
+    "1x2_accuracy": 0.4949,
+    "avg_brier_score": 0.6386,
+    "totals_correct": 67,
+    "totals_accuracy": 0.6768,
+    "btts_correct": 63,
+    "btts_accuracy": 0.6364,
     "value_bets": {
       "total_bets": 8,
       "wins": 2,
@@ -3635,23 +3707,11 @@
         "correct": 6
       },
       "11": {
-        "n": 7,
+        "n": 9,
         "correct": 1
       }
     },
     "last_5_results": [
-      {
-        "match": "1. FSV Mainz 05 2-1 1. FC Union Berlin",
-        "predicted": "H",
-        "actual": "H",
-        "correct": true
-      },
-      {
-        "match": "SC Paderborn 07 8-1 FC Schalke 04",
-        "predicted": "D",
-        "actual": "H",
-        "correct": false
-      },
       {
         "match": "Hamburger SV 0-0 FC Bayern M\u00fcnchen",
         "predicted": "A",
@@ -3668,6 +3728,18 @@
         "match": "SC Freiburg 2-2 RB Leipzig",
         "predicted": "H",
         "actual": "D",
+        "correct": false
+      },
+      {
+        "match": "TSG 1899 Hoffenheim 0-4 FC Augsburg",
+        "predicted": "H",
+        "actual": "A",
+        "correct": false
+      },
+      {
+        "match": "Borussia Dortmund 1-2 Bayer 04 Leverkusen",
+        "predicted": "H",
+        "actual": "A",
         "correct": false
       }
     ]
