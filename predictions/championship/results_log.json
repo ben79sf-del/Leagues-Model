@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-11-29T17:07:41.394323",
+  "last_updated": "2026-11-30T21:34:27.777036",
   "matches_scored": [
     561761,
     561762,
@@ -215,7 +215,8 @@
     561972,
     561973,
     561974,
-    561975
+    561975,
+    561976
   ],
   "results": [
     {
@@ -8057,17 +8058,52 @@
       },
       "value_bets_results": [],
       "scored_at": "2026-11-29T17:07:41.394293"
+    },
+    {
+      "fixture_id": 561976,
+      "date": "2026-11-29",
+      "home_team": "Swansea City AFC",
+      "away_team": "Cardiff City FC",
+      "score": "3-0",
+      "matchday": 18,
+      "scored_1x2": {
+        "predicted_outcome": "H",
+        "actual_outcome": "H",
+        "correct": true,
+        "brier_score": 0.1305,
+        "model_probs": {
+          "home": 0.7052,
+          "draw": 0.1561,
+          "away": 0.1387
+        }
+      },
+      "scored_totals": {
+        "line": 2.5,
+        "predicted": "Over",
+        "actual": "Over",
+        "correct": true,
+        "p_over": 0.8078,
+        "actual_total_goals": 3
+      },
+      "scored_btts": {
+        "predicted": "Yes",
+        "actual": "No",
+        "correct": false,
+        "p_btts": 0.7056
+      },
+      "value_bets_results": [],
+      "scored_at": "2026-11-30T21:34:27.777015"
     }
   ],
   "summary": {
-    "total_matches": 215,
-    "1x2_correct": 92,
-    "1x2_accuracy": 0.4279,
-    "avg_brier_score": 0.6591,
-    "totals_correct": 91,
-    "totals_accuracy": 0.4233,
+    "total_matches": 216,
+    "1x2_correct": 93,
+    "1x2_accuracy": 0.4306,
+    "avg_brier_score": 0.6567,
+    "totals_correct": 92,
+    "totals_accuracy": 0.4259,
     "btts_correct": 117,
-    "btts_accuracy": 0.5442,
+    "btts_accuracy": 0.5417,
     "value_bets": {
       "total_bets": 35,
       "wins": 10,
@@ -8168,17 +8204,11 @@
         "correct": 7
       },
       "18": {
-        "n": 11,
-        "correct": 4
+        "n": 12,
+        "correct": 5
       }
     },
     "last_5_results": [
-      {
-        "match": "West Bromwich Albion FC 1-0 Bristol City FC",
-        "predicted": "H",
-        "actual": "H",
-        "correct": true
-      },
       {
         "match": "Blackburn Rovers FC 1-0 Charlton Athletic FC",
         "predicted": "H",
@@ -8202,6 +8232,12 @@
         "predicted": "A",
         "actual": "H",
         "correct": false
+      },
+      {
+        "match": "Swansea City AFC 3-0 Cardiff City FC",
+        "predicted": "H",
+        "actual": "H",
+        "correct": true
       }
     ]
   }
