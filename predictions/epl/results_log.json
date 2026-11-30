@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-11-29T17:07:35.418991",
+  "last_updated": "2026-11-30T21:34:24.425835",
   "matches_scored": [
     560542,
     560543,
@@ -113,6 +113,7 @@
     560651,
     560652,
     560653,
+    560654,
     560655,
     560656,
     560657,
@@ -4466,17 +4467,52 @@
       },
       "value_bets_results": [],
       "scored_at": "2026-11-29T17:07:35.418961"
+    },
+    {
+      "fixture_id": 560654,
+      "date": "2026-11-29",
+      "home_team": "Arsenal FC",
+      "away_team": "Manchester City FC",
+      "score": "2-2",
+      "matchday": 12,
+      "scored_1x2": {
+        "predicted_outcome": "H",
+        "actual_outcome": "D",
+        "correct": false,
+        "brier_score": 0.8341,
+        "model_probs": {
+          "home": 0.5188,
+          "draw": 0.2767,
+          "away": 0.2045
+        }
+      },
+      "scored_totals": {
+        "line": 2.5,
+        "predicted": "Under",
+        "actual": "Over",
+        "correct": false,
+        "p_over": 0.4211,
+        "actual_total_goals": 4
+      },
+      "scored_btts": {
+        "predicted": "No",
+        "actual": "Yes",
+        "correct": false,
+        "p_btts": 0.4558
+      },
+      "value_bets_results": [],
+      "scored_at": "2026-11-30T21:34:24.425807"
     }
   ],
   "summary": {
-    "total_matches": 119,
+    "total_matches": 120,
     "1x2_correct": 56,
-    "1x2_accuracy": 0.4706,
-    "avg_brier_score": 0.6217,
+    "1x2_accuracy": 0.4667,
+    "avg_brier_score": 0.6235,
     "totals_correct": 64,
-    "totals_accuracy": 0.5378,
+    "totals_accuracy": 0.5333,
     "btts_correct": 62,
-    "btts_accuracy": 0.521,
+    "btts_accuracy": 0.5167,
     "value_bets": {
       "total_bets": 20,
       "wins": 8,
@@ -4553,17 +4589,11 @@
         "correct": 5
       },
       "12": {
-        "n": 9,
+        "n": 10,
         "correct": 5
       }
     },
     "last_5_results": [
-      {
-        "match": "Everton FC 1-1 Liverpool FC",
-        "predicted": "A",
-        "actual": "D",
-        "correct": false
-      },
       {
         "match": "Fulham FC 1-2 AFC Bournemouth",
         "predicted": "A",
@@ -4587,6 +4617,12 @@
         "predicted": "A",
         "actual": "A",
         "correct": true
+      },
+      {
+        "match": "Arsenal FC 2-2 Manchester City FC",
+        "predicted": "H",
+        "actual": "D",
+        "correct": false
       }
     ]
   }
