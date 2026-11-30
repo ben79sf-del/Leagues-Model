@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-11-29T17:07:46.238000",
+  "last_updated": "2026-11-30T21:34:32.811578",
   "matches_scored": [
     564628,
     564629,
@@ -130,11 +130,14 @@
     564755,
     564756,
     564757,
+    564758,
     564759,
     564760,
     564761,
     564762,
+    564764,
     564765,
+    564766,
     564767
   ],
   "results": [
@@ -4988,17 +4991,122 @@
       },
       "value_bets_results": [],
       "scored_at": "2026-11-29T17:07:46.237972"
+    },
+    {
+      "fixture_id": 564766,
+      "date": "2026-11-29",
+      "home_team": "RC Deportivo La Coru\u00f1a",
+      "away_team": "FC Barcelona",
+      "score": "1-5",
+      "matchday": 14,
+      "scored_1x2": {
+        "predicted_outcome": "A",
+        "actual_outcome": "A",
+        "correct": true,
+        "brier_score": 0.1207,
+        "model_probs": {
+          "home": 0.12,
+          "draw": 0.1627,
+          "away": 0.7174
+        }
+      },
+      "scored_totals": {
+        "line": 2.5,
+        "predicted": "Over",
+        "actual": "Over",
+        "correct": true,
+        "p_over": 0.7165,
+        "actual_total_goals": 6
+      },
+      "scored_btts": {
+        "predicted": "Yes",
+        "actual": "Yes",
+        "correct": true,
+        "p_btts": 0.6045
+      },
+      "value_bets_results": [],
+      "scored_at": "2026-11-30T21:34:30.807068"
+    },
+    {
+      "fixture_id": 564758,
+      "date": "2026-11-29",
+      "home_team": "RC Celta de Vigo",
+      "away_team": "Villarreal CF",
+      "score": "1-2",
+      "matchday": 14,
+      "scored_1x2": {
+        "predicted_outcome": "A",
+        "actual_outcome": "A",
+        "correct": true,
+        "brier_score": 0.5878,
+        "model_probs": {
+          "home": 0.3459,
+          "draw": 0.2788,
+          "away": 0.3752
+        }
+      },
+      "scored_totals": {
+        "line": 2.5,
+        "predicted": "Under",
+        "actual": "Over",
+        "correct": false,
+        "p_over": 0.4717,
+        "actual_total_goals": 3
+      },
+      "scored_btts": {
+        "predicted": "Yes",
+        "actual": "Yes",
+        "correct": true,
+        "p_btts": 0.5275
+      },
+      "value_bets_results": [],
+      "scored_at": "2026-11-30T21:34:31.813013"
+    },
+    {
+      "fixture_id": 564764,
+      "date": "2026-11-29",
+      "home_team": "Real Sociedad de F\u00fatbol",
+      "away_team": "Sevilla FC",
+      "score": "2-4",
+      "matchday": 14,
+      "scored_1x2": {
+        "predicted_outcome": "H",
+        "actual_outcome": "A",
+        "correct": false,
+        "brier_score": 0.8775,
+        "model_probs": {
+          "home": 0.5191,
+          "draw": 0.2269,
+          "away": 0.254
+        }
+      },
+      "scored_totals": {
+        "line": 2.5,
+        "predicted": "Over",
+        "actual": "Over",
+        "correct": true,
+        "p_over": 0.6481,
+        "actual_total_goals": 6
+      },
+      "scored_btts": {
+        "predicted": "Yes",
+        "actual": "Yes",
+        "correct": true,
+        "p_btts": 0.6439
+      },
+      "value_bets_results": [],
+      "scored_at": "2026-11-30T21:34:32.811556"
     }
   ],
   "summary": {
-    "total_matches": 135,
-    "1x2_correct": 73,
-    "1x2_accuracy": 0.5407,
-    "avg_brier_score": 0.5716,
-    "totals_correct": 82,
-    "totals_accuracy": 0.6074,
-    "btts_correct": 73,
-    "btts_accuracy": 0.5407,
+    "total_matches": 138,
+    "1x2_correct": 75,
+    "1x2_accuracy": 0.5435,
+    "avg_brier_score": 0.5707,
+    "totals_correct": 84,
+    "totals_accuracy": 0.6087,
+    "btts_correct": 76,
+    "btts_accuracy": 0.5507,
     "value_bets": {
       "total_bets": 14,
       "wins": 6,
@@ -5076,29 +5184,11 @@
         "correct": 5
       },
       "14": {
-        "n": 6,
-        "correct": 2
+        "n": 9,
+        "correct": 4
       }
     },
     "last_5_results": [
-      {
-        "match": "Real Betis Balompi\u00e9 0-1 Rayo Vallecano de Madrid",
-        "predicted": "H",
-        "actual": "A",
-        "correct": false
-      },
-      {
-        "match": "M\u00e1laga CF 3-4 Athletic Club",
-        "predicted": "A",
-        "actual": "A",
-        "correct": true
-      },
-      {
-        "match": "Elche CF 2-3 Club Atl\u00e9tico de Madrid",
-        "predicted": "A",
-        "actual": "A",
-        "correct": true
-      },
       {
         "match": "Real Madrid CF 1-2 Deportivo Alav\u00e9s",
         "predicted": "H",
@@ -5109,6 +5199,24 @@
         "match": "Valencia CF 1-1 CA Osasuna",
         "predicted": "H",
         "actual": "D",
+        "correct": false
+      },
+      {
+        "match": "RC Deportivo La Coru\u00f1a 1-5 FC Barcelona",
+        "predicted": "A",
+        "actual": "A",
+        "correct": true
+      },
+      {
+        "match": "RC Celta de Vigo 1-2 Villarreal CF",
+        "predicted": "A",
+        "actual": "A",
+        "correct": true
+      },
+      {
+        "match": "Real Sociedad de F\u00fatbol 2-4 Sevilla FC",
+        "predicted": "H",
+        "actual": "A",
         "correct": false
       }
     ]
