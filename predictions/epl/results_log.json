@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-11-30T21:34:24.425835",
+  "last_updated": "2026-12-02T05:53:55.981707",
   "matches_scored": [
     560542,
     560543,
@@ -120,7 +120,8 @@
     560658,
     560659,
     560660,
-    560661
+    560661,
+    560668
   ],
   "results": [
     {
@@ -4502,17 +4503,52 @@
       },
       "value_bets_results": [],
       "scored_at": "2026-11-30T21:34:24.425807"
+    },
+    {
+      "fixture_id": 560668,
+      "date": "2026-12-01",
+      "home_team": "Coventry City FC",
+      "away_team": "Ipswich Town FC",
+      "score": "2-0",
+      "matchday": 13,
+      "scored_1x2": {
+        "predicted_outcome": "H",
+        "actual_outcome": "H",
+        "correct": true,
+        "brier_score": 0.4776,
+        "model_probs": {
+          "home": 0.4399,
+          "draw": 0.2208,
+          "away": 0.3393
+        }
+      },
+      "scored_totals": {
+        "line": 2.5,
+        "predicted": "Over",
+        "actual": "Under",
+        "correct": false,
+        "p_over": 0.7317,
+        "actual_total_goals": 2
+      },
+      "scored_btts": {
+        "predicted": "Yes",
+        "actual": "No",
+        "correct": false,
+        "p_btts": 0.726
+      },
+      "value_bets_results": [],
+      "scored_at": "2026-12-02T05:53:55.981673"
     }
   ],
   "summary": {
-    "total_matches": 120,
-    "1x2_correct": 56,
-    "1x2_accuracy": 0.4667,
-    "avg_brier_score": 0.6235,
+    "total_matches": 121,
+    "1x2_correct": 57,
+    "1x2_accuracy": 0.4711,
+    "avg_brier_score": 0.6223,
     "totals_correct": 64,
-    "totals_accuracy": 0.5333,
+    "totals_accuracy": 0.5289,
     "btts_correct": 62,
-    "btts_accuracy": 0.5167,
+    "btts_accuracy": 0.5124,
     "value_bets": {
       "total_bets": 20,
       "wins": 8,
@@ -4591,15 +4627,13 @@
       "12": {
         "n": 10,
         "correct": 5
+      },
+      "13": {
+        "n": 1,
+        "correct": 1
       }
     },
     "last_5_results": [
-      {
-        "match": "Fulham FC 1-2 AFC Bournemouth",
-        "predicted": "A",
-        "actual": "A",
-        "correct": true
-      },
       {
         "match": "Brighton & Hove Albion FC 0-1 Newcastle United FC",
         "predicted": "H",
@@ -4623,6 +4657,12 @@
         "predicted": "H",
         "actual": "D",
         "correct": false
+      },
+      {
+        "match": "Coventry City FC 2-0 Ipswich Town FC",
+        "predicted": "H",
+        "actual": "H",
+        "correct": true
       }
     ]
   }
