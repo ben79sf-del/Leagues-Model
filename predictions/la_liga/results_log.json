@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-11-30T21:34:32.811578",
+  "last_updated": "2026-12-02T05:54:00.511419",
   "matches_scored": [
     564628,
     564629,
@@ -135,6 +135,7 @@
     564760,
     564761,
     564762,
+    564763,
     564764,
     564765,
     564766,
@@ -5096,17 +5097,52 @@
       },
       "value_bets_results": [],
       "scored_at": "2026-11-30T21:34:32.811556"
+    },
+    {
+      "fixture_id": 564763,
+      "date": "2026-11-30",
+      "home_team": "RCD Espanyol de Barcelona",
+      "away_team": "Getafe CF",
+      "score": "0-0",
+      "matchday": 14,
+      "scored_1x2": {
+        "predicted_outcome": "H",
+        "actual_outcome": "D",
+        "correct": false,
+        "brier_score": 0.6692,
+        "model_probs": {
+          "home": 0.4509,
+          "draw": 0.3478,
+          "away": 0.2013
+        }
+      },
+      "scored_totals": {
+        "line": 2.5,
+        "predicted": "Under",
+        "actual": "Under",
+        "correct": true,
+        "p_over": 0.2255,
+        "actual_total_goals": 0
+      },
+      "scored_btts": {
+        "predicted": "No",
+        "actual": "No",
+        "correct": true,
+        "p_btts": 0.2958
+      },
+      "value_bets_results": [],
+      "scored_at": "2026-12-02T05:54:00.511392"
     }
   ],
   "summary": {
-    "total_matches": 138,
+    "total_matches": 139,
     "1x2_correct": 75,
-    "1x2_accuracy": 0.5435,
-    "avg_brier_score": 0.5707,
-    "totals_correct": 84,
-    "totals_accuracy": 0.6087,
-    "btts_correct": 76,
-    "btts_accuracy": 0.5507,
+    "1x2_accuracy": 0.5396,
+    "avg_brier_score": 0.5714,
+    "totals_correct": 85,
+    "totals_accuracy": 0.6115,
+    "btts_correct": 77,
+    "btts_accuracy": 0.554,
     "value_bets": {
       "total_bets": 14,
       "wins": 6,
@@ -5184,17 +5220,11 @@
         "correct": 5
       },
       "14": {
-        "n": 9,
+        "n": 10,
         "correct": 4
       }
     },
     "last_5_results": [
-      {
-        "match": "Real Madrid CF 1-2 Deportivo Alav\u00e9s",
-        "predicted": "H",
-        "actual": "A",
-        "correct": false
-      },
       {
         "match": "Valencia CF 1-1 CA Osasuna",
         "predicted": "H",
@@ -5217,6 +5247,12 @@
         "match": "Real Sociedad de F\u00fatbol 2-4 Sevilla FC",
         "predicted": "H",
         "actual": "A",
+        "correct": false
+      },
+      {
+        "match": "RCD Espanyol de Barcelona 0-0 Getafe CF",
+        "predicted": "H",
+        "actual": "D",
         "correct": false
       }
     ]
