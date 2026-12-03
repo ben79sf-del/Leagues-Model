@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-02T05:54:00.511419",
+  "last_updated": "2026-12-03T10:35:16.799026",
   "matches_scored": [
     564628,
     564629,
@@ -139,7 +139,9 @@
     564764,
     564765,
     564766,
-    564767
+    564767,
+    564855,
+    564857
   ],
   "results": [
     {
@@ -5132,17 +5134,87 @@
       },
       "value_bets_results": [],
       "scored_at": "2026-12-02T05:54:00.511392"
+    },
+    {
+      "fixture_id": 564855,
+      "date": "2026-12-02",
+      "home_team": "Real Sociedad de F\u00fatbol",
+      "away_team": "Real Madrid CF",
+      "score": "0-4",
+      "matchday": 23,
+      "scored_1x2": {
+        "predicted_outcome": "A",
+        "actual_outcome": "A",
+        "correct": true,
+        "brier_score": 0.1998,
+        "model_probs": {
+          "home": 0.1707,
+          "draw": 0.194,
+          "away": 0.6353
+        }
+      },
+      "scored_totals": {
+        "line": 2.5,
+        "predicted": "Over",
+        "actual": "Over",
+        "correct": true,
+        "p_over": 0.6916,
+        "actual_total_goals": 4
+      },
+      "scored_btts": {
+        "predicted": "Yes",
+        "actual": "No",
+        "correct": false,
+        "p_btts": 0.6344
+      },
+      "value_bets_results": [],
+      "scored_at": "2026-12-03T10:35:15.739962"
+    },
+    {
+      "fixture_id": 564857,
+      "date": "2026-12-02",
+      "home_team": "FC Barcelona",
+      "away_team": "Club Atl\u00e9tico de Madrid",
+      "score": "2-1",
+      "matchday": 23,
+      "scored_1x2": {
+        "predicted_outcome": "H",
+        "actual_outcome": "H",
+        "correct": true,
+        "brier_score": 0.182,
+        "model_probs": {
+          "home": 0.6518,
+          "draw": 0.1829,
+          "away": 0.1653
+        }
+      },
+      "scored_totals": {
+        "line": 2.5,
+        "predicted": "Over",
+        "actual": "Over",
+        "correct": true,
+        "p_over": 0.7323,
+        "actual_total_goals": 3
+      },
+      "scored_btts": {
+        "predicted": "Yes",
+        "actual": "Yes",
+        "correct": true,
+        "p_btts": 0.6627
+      },
+      "value_bets_results": [],
+      "scored_at": "2026-12-03T10:35:16.799000"
     }
   ],
   "summary": {
-    "total_matches": 139,
-    "1x2_correct": 75,
-    "1x2_accuracy": 0.5396,
-    "avg_brier_score": 0.5714,
-    "totals_correct": 85,
-    "totals_accuracy": 0.6115,
-    "btts_correct": 77,
-    "btts_accuracy": 0.554,
+    "total_matches": 141,
+    "1x2_correct": 77,
+    "1x2_accuracy": 0.5461,
+    "avg_brier_score": 0.566,
+    "totals_correct": 87,
+    "totals_accuracy": 0.617,
+    "btts_correct": 78,
+    "btts_accuracy": 0.5532,
     "value_bets": {
       "total_bets": 14,
       "wins": 6,
@@ -5222,21 +5294,13 @@
       "14": {
         "n": 10,
         "correct": 4
+      },
+      "23": {
+        "n": 2,
+        "correct": 2
       }
     },
     "last_5_results": [
-      {
-        "match": "Valencia CF 1-1 CA Osasuna",
-        "predicted": "H",
-        "actual": "D",
-        "correct": false
-      },
-      {
-        "match": "RC Deportivo La Coru\u00f1a 1-5 FC Barcelona",
-        "predicted": "A",
-        "actual": "A",
-        "correct": true
-      },
       {
         "match": "RC Celta de Vigo 1-2 Villarreal CF",
         "predicted": "A",
@@ -5254,6 +5318,18 @@
         "predicted": "H",
         "actual": "D",
         "correct": false
+      },
+      {
+        "match": "Real Sociedad de F\u00fatbol 0-4 Real Madrid CF",
+        "predicted": "A",
+        "actual": "A",
+        "correct": true
+      },
+      {
+        "match": "FC Barcelona 2-1 Club Atl\u00e9tico de Madrid",
+        "predicted": "H",
+        "actual": "H",
+        "correct": true
       }
     ]
   }
