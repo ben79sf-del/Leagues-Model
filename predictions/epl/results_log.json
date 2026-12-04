@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-03T10:35:11.430741",
+  "last_updated": "2026-12-04T17:06:48.164399",
   "matches_scored": [
     560542,
     560543,
@@ -121,6 +121,7 @@
     560659,
     560660,
     560661,
+    560662,
     560663,
     560664,
     560665,
@@ -4826,17 +4827,52 @@
       },
       "value_bets_results": [],
       "scored_at": "2026-12-03T10:35:11.430714"
+    },
+    {
+      "fixture_id": 560662,
+      "date": "2026-12-03",
+      "home_team": "Tottenham Hotspur FC",
+      "away_team": "Fulham FC",
+      "score": "1-1",
+      "matchday": 13,
+      "scored_1x2": {
+        "predicted_outcome": "H",
+        "actual_outcome": "D",
+        "correct": false,
+        "brier_score": 0.7132,
+        "model_probs": {
+          "home": 0.4122,
+          "draw": 0.3152,
+          "away": 0.2726
+        }
+      },
+      "scored_totals": {
+        "line": 2.5,
+        "predicted": "Under",
+        "actual": "Under",
+        "correct": true,
+        "p_over": 0.3613,
+        "actual_total_goals": 2
+      },
+      "scored_btts": {
+        "predicted": "No",
+        "actual": "Yes",
+        "correct": false,
+        "p_btts": 0.4367
+      },
+      "value_bets_results": [],
+      "scored_at": "2026-12-04T17:06:48.164362"
     }
   ],
   "summary": {
-    "total_matches": 129,
+    "total_matches": 130,
     "1x2_correct": 62,
-    "1x2_accuracy": 0.4806,
-    "avg_brier_score": 0.6134,
-    "totals_correct": 69,
-    "totals_accuracy": 0.5349,
+    "1x2_accuracy": 0.4769,
+    "avg_brier_score": 0.6142,
+    "totals_correct": 70,
+    "totals_accuracy": 0.5385,
     "btts_correct": 65,
-    "btts_accuracy": 0.5039,
+    "btts_accuracy": 0.5,
     "value_bets": {
       "total_bets": 20,
       "wins": 8,
@@ -4917,17 +4953,11 @@
         "correct": 5
       },
       "13": {
-        "n": 9,
+        "n": 10,
         "correct": 6
       }
     },
     "last_5_results": [
-      {
-        "match": "Manchester City FC 2-0 Leeds United FC",
-        "predicted": "H",
-        "actual": "H",
-        "correct": true
-      },
       {
         "match": "Aston Villa FC 2-1 Everton FC",
         "predicted": "H",
@@ -4948,6 +4978,12 @@
       },
       {
         "match": "AFC Bournemouth 0-0 Brighton & Hove Albion FC",
+        "predicted": "H",
+        "actual": "D",
+        "correct": false
+      },
+      {
+        "match": "Tottenham Hotspur FC 1-1 Fulham FC",
         "predicted": "H",
         "actual": "D",
         "correct": false
