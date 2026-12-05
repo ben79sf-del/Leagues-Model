@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-03T10:35:16.799026",
+  "last_updated": "2026-12-05T17:09:29.415586",
   "matches_scored": [
     564628,
     564629,
@@ -140,6 +140,8 @@
     564765,
     564766,
     564767,
+    564770,
+    564772,
     564855,
     564857
   ],
@@ -5204,17 +5206,87 @@
       },
       "value_bets_results": [],
       "scored_at": "2026-12-03T10:35:16.799000"
+    },
+    {
+      "fixture_id": 564770,
+      "date": "2026-12-04",
+      "home_team": "Deportivo Alav\u00e9s",
+      "away_team": "RCD Espanyol de Barcelona",
+      "score": "2-2",
+      "matchday": 15,
+      "scored_1x2": {
+        "predicted_outcome": "H",
+        "actual_outcome": "D",
+        "correct": false,
+        "brier_score": 0.7458,
+        "model_probs": {
+          "home": 0.443,
+          "draw": 0.3034,
+          "away": 0.2536
+        }
+      },
+      "scored_totals": {
+        "line": 2.5,
+        "predicted": "Under",
+        "actual": "Over",
+        "correct": false,
+        "p_over": 0.3623,
+        "actual_total_goals": 4
+      },
+      "scored_btts": {
+        "predicted": "No",
+        "actual": "Yes",
+        "correct": false,
+        "p_btts": 0.4278
+      },
+      "value_bets_results": [],
+      "scored_at": "2026-12-05T17:09:28.585046"
+    },
+    {
+      "fixture_id": 564772,
+      "date": "2026-12-05",
+      "home_team": "Real Racing Club de Santander",
+      "away_team": "RC Deportivo La Coru\u00f1a",
+      "score": "1-2",
+      "matchday": 15,
+      "scored_1x2": {
+        "predicted_outcome": "H",
+        "actual_outcome": "A",
+        "correct": false,
+        "brier_score": 0.7453,
+        "model_probs": {
+          "home": 0.4727,
+          "draw": 0.2165,
+          "away": 0.3108
+        }
+      },
+      "scored_totals": {
+        "line": 2.5,
+        "predicted": "Over",
+        "actual": "Over",
+        "correct": true,
+        "p_over": 0.7381,
+        "actual_total_goals": 3
+      },
+      "scored_btts": {
+        "predicted": "Yes",
+        "actual": "Yes",
+        "correct": true,
+        "p_btts": 0.7269
+      },
+      "value_bets_results": [],
+      "scored_at": "2026-12-05T17:09:29.415554"
     }
   ],
   "summary": {
-    "total_matches": 141,
+    "total_matches": 143,
     "1x2_correct": 77,
-    "1x2_accuracy": 0.5461,
-    "avg_brier_score": 0.566,
-    "totals_correct": 87,
-    "totals_accuracy": 0.617,
-    "btts_correct": 78,
-    "btts_accuracy": 0.5532,
+    "1x2_accuracy": 0.5385,
+    "avg_brier_score": 0.5685,
+    "totals_correct": 88,
+    "totals_accuracy": 0.6154,
+    "btts_correct": 79,
+    "btts_accuracy": 0.5524,
     "value_bets": {
       "total_bets": 14,
       "wins": 6,
@@ -5298,21 +5370,13 @@
       "23": {
         "n": 2,
         "correct": 2
+      },
+      "15": {
+        "n": 2,
+        "correct": 0
       }
     },
     "last_5_results": [
-      {
-        "match": "RC Celta de Vigo 1-2 Villarreal CF",
-        "predicted": "A",
-        "actual": "A",
-        "correct": true
-      },
-      {
-        "match": "Real Sociedad de F\u00fatbol 2-4 Sevilla FC",
-        "predicted": "H",
-        "actual": "A",
-        "correct": false
-      },
       {
         "match": "RCD Espanyol de Barcelona 0-0 Getafe CF",
         "predicted": "H",
@@ -5330,6 +5394,18 @@
         "predicted": "H",
         "actual": "H",
         "correct": true
+      },
+      {
+        "match": "Deportivo Alav\u00e9s 2-2 RCD Espanyol de Barcelona",
+        "predicted": "H",
+        "actual": "D",
+        "correct": false
+      },
+      {
+        "match": "Real Racing Club de Santander 1-2 RC Deportivo La Coru\u00f1a",
+        "predicted": "H",
+        "actual": "A",
+        "correct": false
       }
     ]
   }
