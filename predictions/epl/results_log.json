@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-04T17:06:48.164399",
+  "last_updated": "2026-12-05T17:09:08.511877",
   "matches_scored": [
     560542,
     560543,
@@ -130,7 +130,11 @@
     560668,
     560669,
     560670,
-    560671
+    560671,
+    560674,
+    560676,
+    560678,
+    560679
   ],
   "results": [
     {
@@ -4862,16 +4866,156 @@
       },
       "value_bets_results": [],
       "scored_at": "2026-12-04T17:06:48.164362"
+    },
+    {
+      "fixture_id": 560676,
+      "date": "2026-12-05",
+      "home_team": "Chelsea FC",
+      "away_team": "Liverpool FC",
+      "score": "3-0",
+      "matchday": 14,
+      "scored_1x2": {
+        "predicted_outcome": "A",
+        "actual_outcome": "H",
+        "correct": false,
+        "brier_score": 0.7085,
+        "model_probs": {
+          "home": 0.3217,
+          "draw": 0.2432,
+          "away": 0.4351
+        }
+      },
+      "scored_totals": {
+        "line": 2.5,
+        "predicted": "Over",
+        "actual": "Over",
+        "correct": true,
+        "p_over": 0.6566,
+        "actual_total_goals": 3
+      },
+      "scored_btts": {
+        "predicted": "Yes",
+        "actual": "No",
+        "correct": false,
+        "p_btts": 0.6708
+      },
+      "value_bets_results": [],
+      "scored_at": "2026-12-05T17:09:05.985130"
+    },
+    {
+      "fixture_id": 560674,
+      "date": "2026-12-05",
+      "home_team": "Leeds United FC",
+      "away_team": "Ipswich Town FC",
+      "score": "2-1",
+      "matchday": 14,
+      "scored_1x2": {
+        "predicted_outcome": "H",
+        "actual_outcome": "H",
+        "correct": true,
+        "brier_score": 0.1659,
+        "model_probs": {
+          "home": 0.6708,
+          "draw": 0.2054,
+          "away": 0.1238
+        }
+      },
+      "scored_totals": {
+        "line": 2.5,
+        "predicted": "Over",
+        "actual": "Over",
+        "correct": true,
+        "p_over": 0.5815,
+        "actual_total_goals": 3
+      },
+      "scored_btts": {
+        "predicted": "Yes",
+        "actual": "Yes",
+        "correct": true,
+        "p_btts": 0.5134
+      },
+      "value_bets_results": [],
+      "scored_at": "2026-12-05T17:09:06.809224"
+    },
+    {
+      "fixture_id": 560678,
+      "date": "2026-12-05",
+      "home_team": "AFC Bournemouth",
+      "away_team": "Hull City AFC",
+      "score": "1-2",
+      "matchday": 14,
+      "scored_1x2": {
+        "predicted_outcome": "H",
+        "actual_outcome": "A",
+        "correct": false,
+        "brier_score": 0.8218,
+        "model_probs": {
+          "home": 0.4376,
+          "draw": 0.2982,
+          "away": 0.2642
+        }
+      },
+      "scored_totals": {
+        "line": 2.5,
+        "predicted": "Under",
+        "actual": "Over",
+        "correct": false,
+        "p_over": 0.418,
+        "actual_total_goals": 3
+      },
+      "scored_btts": {
+        "predicted": "No",
+        "actual": "Yes",
+        "correct": false,
+        "p_btts": 0.4806
+      },
+      "value_bets_results": [],
+      "scored_at": "2026-12-05T17:09:07.629987"
+    },
+    {
+      "fixture_id": 560679,
+      "date": "2026-12-05",
+      "home_team": "Aston Villa FC",
+      "away_team": "Crystal Palace FC",
+      "score": "3-3",
+      "matchday": 14,
+      "scored_1x2": {
+        "predicted_outcome": "H",
+        "actual_outcome": "D",
+        "correct": false,
+        "brier_score": 1.0562,
+        "model_probs": {
+          "home": 0.6311,
+          "draw": 0.2055,
+          "away": 0.1635
+        }
+      },
+      "scored_totals": {
+        "line": 2.5,
+        "predicted": "Over",
+        "actual": "Over",
+        "correct": true,
+        "p_over": 0.662,
+        "actual_total_goals": 6
+      },
+      "scored_btts": {
+        "predicted": "Yes",
+        "actual": "Yes",
+        "correct": true,
+        "p_btts": 0.6118
+      },
+      "value_bets_results": [],
+      "scored_at": "2026-12-05T17:09:08.511847"
     }
   ],
   "summary": {
-    "total_matches": 130,
-    "1x2_correct": 62,
-    "1x2_accuracy": 0.4769,
-    "avg_brier_score": 0.6142,
-    "totals_correct": 70,
-    "totals_accuracy": 0.5385,
-    "btts_correct": 65,
+    "total_matches": 134,
+    "1x2_correct": 63,
+    "1x2_accuracy": 0.4701,
+    "avg_brier_score": 0.6164,
+    "totals_correct": 73,
+    "totals_accuracy": 0.5448,
+    "btts_correct": 67,
     "btts_accuracy": 0.5,
     "value_bets": {
       "total_bets": 20,
@@ -4955,35 +5099,39 @@
       "13": {
         "n": 10,
         "correct": 6
+      },
+      "14": {
+        "n": 4,
+        "correct": 1
       }
     },
     "last_5_results": [
       {
-        "match": "Aston Villa FC 2-1 Everton FC",
-        "predicted": "H",
-        "actual": "H",
-        "correct": true
-      },
-      {
-        "match": "Brentford FC 1-1 Arsenal FC",
-        "predicted": "A",
-        "actual": "D",
-        "correct": false
-      },
-      {
-        "match": "Newcastle United FC 2-1 Manchester United FC",
-        "predicted": "H",
-        "actual": "H",
-        "correct": true
-      },
-      {
-        "match": "AFC Bournemouth 0-0 Brighton & Hove Albion FC",
-        "predicted": "H",
-        "actual": "D",
-        "correct": false
-      },
-      {
         "match": "Tottenham Hotspur FC 1-1 Fulham FC",
+        "predicted": "H",
+        "actual": "D",
+        "correct": false
+      },
+      {
+        "match": "Chelsea FC 3-0 Liverpool FC",
+        "predicted": "A",
+        "actual": "H",
+        "correct": false
+      },
+      {
+        "match": "Leeds United FC 2-1 Ipswich Town FC",
+        "predicted": "H",
+        "actual": "H",
+        "correct": true
+      },
+      {
+        "match": "AFC Bournemouth 1-2 Hull City AFC",
+        "predicted": "H",
+        "actual": "A",
+        "correct": false
+      },
+      {
+        "match": "Aston Villa FC 3-3 Crystal Palace FC",
         "predicted": "H",
         "actual": "D",
         "correct": false
