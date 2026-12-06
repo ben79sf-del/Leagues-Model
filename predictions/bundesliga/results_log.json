@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-05T17:09:35.261692",
+  "last_updated": "2026-12-06T17:15:59.397770",
   "matches_scored": [
     565776,
     565777,
@@ -101,7 +101,9 @@
     565873,
     565874,
     565875,
+    565876,
     565877,
+    565878,
     565879,
     565881,
     565882,
@@ -3854,17 +3856,87 @@
       },
       "value_bets_results": [],
       "scored_at": "2026-12-05T17:09:35.261664"
+    },
+    {
+      "fixture_id": 565878,
+      "date": "2026-12-05",
+      "home_team": "Eintracht Frankfurt",
+      "away_team": "SV Werder Bremen",
+      "score": "2-1",
+      "matchday": 12,
+      "scored_1x2": {
+        "predicted_outcome": "H",
+        "actual_outcome": "H",
+        "correct": true,
+        "brier_score": 0.3842,
+        "model_probs": {
+          "home": 0.495,
+          "draw": 0.2233,
+          "away": 0.2817
+        }
+      },
+      "scored_totals": {
+        "line": 2.5,
+        "predicted": "Over",
+        "actual": "Over",
+        "correct": true,
+        "p_over": 0.6734,
+        "actual_total_goals": 3
+      },
+      "scored_btts": {
+        "predicted": "Yes",
+        "actual": "Yes",
+        "correct": true,
+        "p_btts": 0.6694
+      },
+      "value_bets_results": [],
+      "scored_at": "2026-12-06T17:15:58.701426"
+    },
+    {
+      "fixture_id": 565876,
+      "date": "2026-12-06",
+      "home_team": "FC Schalke 04",
+      "away_team": "Borussia Dortmund",
+      "score": "0-1",
+      "matchday": 12,
+      "scored_1x2": {
+        "predicted_outcome": "A",
+        "actual_outcome": "A",
+        "correct": true,
+        "brier_score": 0.1627,
+        "model_probs": {
+          "home": 0.074,
+          "draw": 0.2409,
+          "away": 0.685
+        }
+      },
+      "scored_totals": {
+        "line": 2.5,
+        "predicted": "Under",
+        "actual": "Under",
+        "correct": true,
+        "p_over": 0.3065,
+        "actual_total_goals": 1
+      },
+      "scored_btts": {
+        "predicted": "No",
+        "actual": "No",
+        "correct": true,
+        "p_btts": 0.2366
+      },
+      "value_bets_results": [],
+      "scored_at": "2026-12-06T17:15:59.397748"
     }
   ],
   "summary": {
-    "total_matches": 105,
-    "1x2_correct": 52,
-    "1x2_accuracy": 0.4952,
-    "avg_brier_score": 0.6354,
-    "totals_correct": 69,
-    "totals_accuracy": 0.6571,
-    "btts_correct": 66,
-    "btts_accuracy": 0.6286,
+    "total_matches": 107,
+    "1x2_correct": 54,
+    "1x2_accuracy": 0.5047,
+    "avg_brier_score": 0.6287,
+    "totals_correct": 71,
+    "totals_accuracy": 0.6636,
+    "btts_correct": 68,
+    "btts_accuracy": 0.6355,
     "value_bets": {
       "total_bets": 8,
       "wins": 2,
@@ -3927,23 +3999,11 @@
         "correct": 1
       },
       "12": {
-        "n": 6,
-        "correct": 3
+        "n": 8,
+        "correct": 5
       }
     },
     "last_5_results": [
-      {
-        "match": "1. FC Union Berlin 1-2 Hamburger SV",
-        "predicted": "H",
-        "actual": "A",
-        "correct": false
-      },
-      {
-        "match": "Bayer 04 Leverkusen 3-1 Borussia M\u00f6nchengladbach",
-        "predicted": "H",
-        "actual": "H",
-        "correct": true
-      },
       {
         "match": "RB Leipzig 1-3 1. FSV Mainz 05",
         "predicted": "H",
@@ -3960,6 +4020,18 @@
         "match": "FC Augsburg 2-0 1. FC K\u00f6ln",
         "predicted": "H",
         "actual": "H",
+        "correct": true
+      },
+      {
+        "match": "Eintracht Frankfurt 2-1 SV Werder Bremen",
+        "predicted": "H",
+        "actual": "H",
+        "correct": true
+      },
+      {
+        "match": "FC Schalke 04 0-1 Borussia Dortmund",
+        "predicted": "A",
+        "actual": "A",
         "correct": true
       }
     ]
