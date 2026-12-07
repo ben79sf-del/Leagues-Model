@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-06T17:15:59.397770",
+  "last_updated": "2026-12-07T21:48:25.029121",
   "matches_scored": [
     565776,
     565777,
@@ -105,6 +105,7 @@
     565877,
     565878,
     565879,
+    565880,
     565881,
     565882,
     565883
@@ -3926,17 +3927,52 @@
       },
       "value_bets_results": [],
       "scored_at": "2026-12-06T17:15:59.397748"
+    },
+    {
+      "fixture_id": 565880,
+      "date": "2026-12-06",
+      "home_team": "SV 07 Elversberg",
+      "away_team": "VfB Stuttgart",
+      "score": "5-2",
+      "matchday": 12,
+      "scored_1x2": {
+        "predicted_outcome": "A",
+        "actual_outcome": "H",
+        "correct": false,
+        "brier_score": 0.8148,
+        "model_probs": {
+          "home": 0.2831,
+          "draw": 0.2102,
+          "away": 0.5066
+        }
+      },
+      "scored_totals": {
+        "line": 2.5,
+        "predicted": "Over",
+        "actual": "Over",
+        "correct": true,
+        "p_over": 0.7353,
+        "actual_total_goals": 7
+      },
+      "scored_btts": {
+        "predicted": "Yes",
+        "actual": "Yes",
+        "correct": true,
+        "p_btts": 0.7172
+      },
+      "value_bets_results": [],
+      "scored_at": "2026-12-07T21:48:25.029094"
     }
   ],
   "summary": {
-    "total_matches": 107,
+    "total_matches": 108,
     "1x2_correct": 54,
-    "1x2_accuracy": 0.5047,
-    "avg_brier_score": 0.6287,
-    "totals_correct": 71,
-    "totals_accuracy": 0.6636,
-    "btts_correct": 68,
-    "btts_accuracy": 0.6355,
+    "1x2_accuracy": 0.5,
+    "avg_brier_score": 0.6304,
+    "totals_correct": 72,
+    "totals_accuracy": 0.6667,
+    "btts_correct": 69,
+    "btts_accuracy": 0.6389,
     "value_bets": {
       "total_bets": 8,
       "wins": 2,
@@ -3999,17 +4035,11 @@
         "correct": 1
       },
       "12": {
-        "n": 8,
+        "n": 9,
         "correct": 5
       }
     },
     "last_5_results": [
-      {
-        "match": "RB Leipzig 1-3 1. FSV Mainz 05",
-        "predicted": "H",
-        "actual": "A",
-        "correct": false
-      },
       {
         "match": "SC Freiburg 1-1 TSG 1899 Hoffenheim",
         "predicted": "H",
@@ -4033,6 +4063,12 @@
         "predicted": "A",
         "actual": "A",
         "correct": true
+      },
+      {
+        "match": "SV 07 Elversberg 5-2 VfB Stuttgart",
+        "predicted": "A",
+        "actual": "H",
+        "correct": false
       }
     ]
   }
