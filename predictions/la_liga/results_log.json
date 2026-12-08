@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-07T21:48:21.809838",
+  "last_updated": "2026-12-08T20:45:54.541527",
   "matches_scored": [
     564628,
     564629,
@@ -141,6 +141,7 @@
     564766,
     564767,
     564768,
+    564769,
     564770,
     564771,
     564772,
@@ -5528,17 +5529,52 @@
       },
       "value_bets_results": [],
       "scored_at": "2026-12-07T21:48:21.809810"
+    },
+    {
+      "fixture_id": 564769,
+      "date": "2026-12-07",
+      "home_team": "Sevilla FC",
+      "away_team": "M\u00e1laga CF",
+      "score": "6-1",
+      "matchday": 15,
+      "scored_1x2": {
+        "predicted_outcome": "H",
+        "actual_outcome": "H",
+        "correct": true,
+        "brier_score": 0.148,
+        "model_probs": {
+          "home": 0.6885,
+          "draw": 0.191,
+          "away": 0.1204
+        }
+      },
+      "scored_totals": {
+        "line": 2.5,
+        "predicted": "Over",
+        "actual": "Over",
+        "correct": true,
+        "p_over": 0.5981,
+        "actual_total_goals": 7
+      },
+      "scored_btts": {
+        "predicted": "Yes",
+        "actual": "Yes",
+        "correct": true,
+        "p_btts": 0.5144
+      },
+      "value_bets_results": [],
+      "scored_at": "2026-12-08T20:45:54.541501"
     }
   ],
   "summary": {
-    "total_matches": 150,
-    "1x2_correct": 81,
-    "1x2_accuracy": 0.54,
-    "avg_brier_score": 0.5683,
-    "totals_correct": 92,
-    "totals_accuracy": 0.6133,
-    "btts_correct": 85,
-    "btts_accuracy": 0.5667,
+    "total_matches": 151,
+    "1x2_correct": 82,
+    "1x2_accuracy": 0.543,
+    "avg_brier_score": 0.5655,
+    "totals_correct": 93,
+    "totals_accuracy": 0.6159,
+    "btts_correct": 86,
+    "btts_accuracy": 0.5695,
     "value_bets": {
       "total_bets": 14,
       "wins": 6,
@@ -5624,17 +5660,11 @@
         "correct": 2
       },
       "15": {
-        "n": 9,
-        "correct": 4
+        "n": 10,
+        "correct": 5
       }
     },
     "last_5_results": [
-      {
-        "match": "FC Barcelona 4-1 RC Celta de Vigo",
-        "predicted": "H",
-        "actual": "H",
-        "correct": true
-      },
       {
         "match": "CA Osasuna 2-0 Elche CF",
         "predicted": "H",
@@ -5658,6 +5688,12 @@
         "predicted": "H",
         "actual": "A",
         "correct": false
+      },
+      {
+        "match": "Sevilla FC 6-1 M\u00e1laga CF",
+        "predicted": "H",
+        "actual": "H",
+        "correct": true
       }
     ]
   }
