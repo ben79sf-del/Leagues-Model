@@ -1,953 +1,9 @@
 {
-  "generated_at": "2026-12-07T21:47:40.554972",
+  "generated_at": "2026-12-08T20:45:24.992002",
   "league": "EFL Championship",
-  "total_fixtures": 324,
+  "total_fixtures": 316,
   "total_value_bets": 0,
   "predictions": [
-    {
-      "home_team": "Blackburn Rovers FC",
-      "away_team": "Norwich City FC",
-      "neutral": false,
-      "league": "championship",
-      "match_meta": {
-        "date": "2026-12-08",
-        "time": "19:45",
-        "matchday": 20,
-        "venue": "",
-        "fixture_id": 561990
-      },
-      "model": {
-        "source": "dixon_coles",
-        "lambda_home": 1.0577,
-        "lambda_away": 1.4876,
-        "expected_total": 2.5452,
-        "p_home_win": 0.2598,
-        "p_draw": 0.2789,
-        "p_away_win": 0.4614,
-        "p_over_2_5": 0.4676,
-        "p_under_2_5": 0.5324,
-        "p_over_3_5": 0.252,
-        "p_btts": 0.5147,
-        "p_no_btts": 0.4853,
-        "most_likely_score": "1-1",
-        "top_scorelines": [
-          {
-            "score": "1-1",
-            "probability": 0.133
-          },
-          {
-            "score": "0-1",
-            "probability": 0.1072
-          },
-          {
-            "score": "1-2",
-            "probability": 0.0918
-          },
-          {
-            "score": "0-0",
-            "probability": 0.088
-          },
-          {
-            "score": "0-2",
-            "probability": 0.0868
-          },
-          {
-            "score": "1-0",
-            "probability": 0.0735
-          }
-        ],
-        "asian_handicap": {
-          "-2.0": {
-            "home_covers": 0.0295,
-            "push": 0.0719,
-            "away_covers": 0.8986
-          },
-          "-1.5": {
-            "home_covers": 0.1014,
-            "push": 0.0,
-            "away_covers": 0.8986
-          },
-          "-1.0": {
-            "home_covers": 0.1014,
-            "push": 0.1583,
-            "away_covers": 0.7402
-          },
-          "-0.5": {
-            "home_covers": 0.2598,
-            "push": 0.0,
-            "away_covers": 0.7402
-          },
-          "0.0": {
-            "home_covers": 0.2598,
-            "push": 0.2789,
-            "away_covers": 0.4614
-          },
-          "0.5": {
-            "home_covers": 0.5386,
-            "push": 0.0,
-            "away_covers": 0.4614
-          },
-          "1.0": {
-            "home_covers": 0.5386,
-            "push": 0.2266,
-            "away_covers": 0.2348
-          },
-          "1.5": {
-            "home_covers": 0.7652,
-            "push": 0.0,
-            "away_covers": 0.2348
-          },
-          "2.0": {
-            "home_covers": 0.7652,
-            "push": 0.1423,
-            "away_covers": 0.0925
-          }
-        },
-        "provisional_teams": []
-      },
-      "fair_odds": {
-        "home_win_american": 285,
-        "draw_american": 259,
-        "away_win_american": 117,
-        "home_win_decimal": 3.849,
-        "draw_decimal": 3.586,
-        "away_win_decimal": 2.167,
-        "over_2_5_decimal": 2.139,
-        "under_2_5_decimal": 1.878
-      },
-      "value_bets": [],
-      "market_comparison": {},
-      "generated_at": "2026-12-07T21:47:39.637103",
-      "market_odds": {},
-      "confidence": "MEDIUM",
-      "bet_recommendation": "No value identified"
-    },
-    {
-      "home_team": "West Bromwich Albion FC",
-      "away_team": "Cardiff City FC",
-      "neutral": false,
-      "league": "championship",
-      "match_meta": {
-        "date": "2026-12-08",
-        "time": "19:45",
-        "matchday": 20,
-        "venue": "",
-        "fixture_id": 561991
-      },
-      "model": {
-        "source": "dixon_coles",
-        "lambda_home": 2.9683,
-        "lambda_away": 0.8731,
-        "expected_total": 3.8414,
-        "p_home_win": 0.7885,
-        "p_draw": 0.1355,
-        "p_away_win": 0.076,
-        "p_over_2_5": 0.7347,
-        "p_under_2_5": 0.2653,
-        "p_over_3_5": 0.5297,
-        "p_btts": 0.5564,
-        "p_no_btts": 0.4436,
-        "most_likely_score": "2-0",
-        "top_scorelines": [
-          {
-            "score": "2-0",
-            "probability": 0.0956
-          },
-          {
-            "score": "3-0",
-            "probability": 0.0946
-          },
-          {
-            "score": "2-1",
-            "probability": 0.0835
-          },
-          {
-            "score": "3-1",
-            "probability": 0.0826
-          },
-          {
-            "score": "4-0",
-            "probability": 0.0702
-          },
-          {
-            "score": "4-1",
-            "probability": 0.0613
-          }
-        ],
-        "asian_handicap": {
-          "-2.0": {
-            "home_covers": 0.3898,
-            "push": 0.2102,
-            "away_covers": 0.4
-          },
-          "-1.5": {
-            "home_covers": 0.6,
-            "push": 0.0,
-            "away_covers": 0.4
-          },
-          "-1.0": {
-            "home_covers": 0.6,
-            "push": 0.1886,
-            "away_covers": 0.2115
-          },
-          "-0.5": {
-            "home_covers": 0.7885,
-            "push": 0.0,
-            "away_covers": 0.2115
-          },
-          "0.0": {
-            "home_covers": 0.7885,
-            "push": 0.1355,
-            "away_covers": 0.076
-          },
-          "0.5": {
-            "home_covers": 0.924,
-            "push": 0.0,
-            "away_covers": 0.076
-          },
-          "1.0": {
-            "home_covers": 0.924,
-            "push": 0.0524,
-            "away_covers": 0.0236
-          },
-          "1.5": {
-            "home_covers": 0.9764,
-            "push": 0.0,
-            "away_covers": 0.0236
-          },
-          "2.0": {
-            "home_covers": 0.9764,
-            "push": 0.0182,
-            "away_covers": 0.0055
-          }
-        },
-        "provisional_teams": []
-      },
-      "fair_odds": {
-        "home_win_american": -373,
-        "draw_american": 638,
-        "away_win_american": 1216,
-        "home_win_decimal": 1.268,
-        "draw_decimal": 7.38,
-        "away_win_decimal": 13.158,
-        "over_2_5_decimal": 1.361,
-        "under_2_5_decimal": 3.769
-      },
-      "value_bets": [],
-      "market_comparison": {},
-      "generated_at": "2026-12-07T21:47:39.640001",
-      "market_odds": {},
-      "confidence": "HIGH",
-      "bet_recommendation": "No value identified"
-    },
-    {
-      "home_team": "Wrexham AFC",
-      "away_team": "Charlton Athletic FC",
-      "neutral": false,
-      "league": "championship",
-      "match_meta": {
-        "date": "2026-12-08",
-        "time": "19:45",
-        "matchday": 20,
-        "venue": "",
-        "fixture_id": 561992
-      },
-      "model": {
-        "source": "dixon_coles",
-        "lambda_home": 1.4937,
-        "lambda_away": 0.8001,
-        "expected_total": 2.2938,
-        "p_home_win": 0.5271,
-        "p_draw": 0.2812,
-        "p_away_win": 0.1916,
-        "p_over_2_5": 0.4022,
-        "p_under_2_5": 0.5978,
-        "p_over_3_5": 0.1993,
-        "p_btts": 0.4363,
-        "p_no_btts": 0.5637,
-        "most_likely_score": "1-0",
-        "top_scorelines": [
-          {
-            "score": "1-0",
-            "probability": 0.1414
-          },
-          {
-            "score": "1-1",
-            "probability": 0.1299
-          },
-          {
-            "score": "2-0",
-            "probability": 0.1126
-          },
-          {
-            "score": "0-0",
-            "probability": 0.1102
-          },
-          {
-            "score": "2-1",
-            "probability": 0.0901
-          },
-          {
-            "score": "0-1",
-            "probability": 0.0714
-          }
-        ],
-        "asian_handicap": {
-          "-2.0": {
-            "home_covers": 0.1111,
-            "push": 0.1647,
-            "away_covers": 0.7242
-          },
-          "-1.5": {
-            "home_covers": 0.2758,
-            "push": 0.0,
-            "away_covers": 0.7242
-          },
-          "-1.0": {
-            "home_covers": 0.2758,
-            "push": 0.2513,
-            "away_covers": 0.4729
-          },
-          "-0.5": {
-            "home_covers": 0.5271,
-            "push": 0.0,
-            "away_covers": 0.4729
-          },
-          "0.0": {
-            "home_covers": 0.5271,
-            "push": 0.2812,
-            "away_covers": 0.1916
-          },
-          "0.5": {
-            "home_covers": 0.8084,
-            "push": 0.0,
-            "away_covers": 0.1916
-          },
-          "1.0": {
-            "home_covers": 0.8084,
-            "push": 0.1303,
-            "away_covers": 0.0613
-          },
-          "1.5": {
-            "home_covers": 0.9387,
-            "push": 0.0,
-            "away_covers": 0.0613
-          },
-          "2.0": {
-            "home_covers": 0.9387,
-            "push": 0.0472,
-            "away_covers": 0.0141
-          }
-        },
-        "provisional_teams": []
-      },
-      "fair_odds": {
-        "home_win_american": -111,
-        "draw_american": 256,
-        "away_win_american": 422,
-        "home_win_decimal": 1.897,
-        "draw_decimal": 3.556,
-        "away_win_decimal": 5.219,
-        "over_2_5_decimal": 2.486,
-        "under_2_5_decimal": 1.673
-      },
-      "value_bets": [],
-      "market_comparison": {},
-      "generated_at": "2026-12-07T21:47:39.642816",
-      "market_odds": {},
-      "confidence": "MEDIUM",
-      "bet_recommendation": "No value identified"
-    },
-    {
-      "home_team": "Millwall FC",
-      "away_team": "Sheffield United FC",
-      "neutral": false,
-      "league": "championship",
-      "match_meta": {
-        "date": "2026-12-08",
-        "time": "19:45",
-        "matchday": 20,
-        "venue": "",
-        "fixture_id": 561993
-      },
-      "model": {
-        "source": "dixon_coles",
-        "lambda_home": 1.2099,
-        "lambda_away": 1.3345,
-        "expected_total": 2.5444,
-        "p_home_win": 0.3275,
-        "p_draw": 0.2862,
-        "p_away_win": 0.3864,
-        "p_over_2_5": 0.4675,
-        "p_under_2_5": 0.5325,
-        "p_over_3_5": 0.2519,
-        "p_btts": 0.5267,
-        "p_no_btts": 0.4733,
-        "most_likely_score": "1-1",
-        "top_scorelines": [
-          {
-            "score": "1-1",
-            "probability": 0.1366
-          },
-          {
-            "score": "0-1",
-            "probability": 0.095
-          },
-          {
-            "score": "0-0",
-            "probability": 0.0883
-          },
-          {
-            "score": "1-0",
-            "probability": 0.0853
-          },
-          {
-            "score": "1-2",
-            "probability": 0.0846
-          },
-          {
-            "score": "2-1",
-            "probability": 0.0767
-          }
-        ],
-        "asian_handicap": {
-          "-2.0": {
-            "home_covers": 0.0465,
-            "push": 0.0954,
-            "away_covers": 0.8582
-          },
-          "-1.5": {
-            "home_covers": 0.1418,
-            "push": 0.0,
-            "away_covers": 0.8582
-          },
-          "-1.0": {
-            "home_covers": 0.1418,
-            "push": 0.1856,
-            "away_covers": 0.6725
-          },
-          "-0.5": {
-            "home_covers": 0.3275,
-            "push": 0.0,
-            "away_covers": 0.6725
-          },
-          "0.0": {
-            "home_covers": 0.3275,
-            "push": 0.2862,
-            "away_covers": 0.3864
-          },
-          "0.5": {
-            "home_covers": 0.6136,
-            "push": 0.0,
-            "away_covers": 0.3864
-          },
-          "1.0": {
-            "home_covers": 0.6136,
-            "push": 0.2057,
-            "away_covers": 0.1806
-          },
-          "1.5": {
-            "home_covers": 0.8194,
-            "push": 0.0,
-            "away_covers": 0.1806
-          },
-          "2.0": {
-            "home_covers": 0.8194,
-            "push": 0.116,
-            "away_covers": 0.0646
-          }
-        },
-        "provisional_teams": []
-      },
-      "fair_odds": {
-        "home_win_american": 205,
-        "draw_american": 249,
-        "away_win_american": 159,
-        "home_win_decimal": 3.053,
-        "draw_decimal": 3.494,
-        "away_win_decimal": 2.588,
-        "over_2_5_decimal": 2.139,
-        "under_2_5_decimal": 1.878
-      },
-      "value_bets": [],
-      "market_comparison": {},
-      "generated_at": "2026-12-07T21:47:39.645621",
-      "market_odds": {},
-      "confidence": "LOW",
-      "bet_recommendation": "No value identified"
-    },
-    {
-      "home_team": "Swansea City AFC",
-      "away_team": "Bolton Wanderers FC",
-      "neutral": false,
-      "league": "championship",
-      "match_meta": {
-        "date": "2026-12-08",
-        "time": "19:45",
-        "matchday": 20,
-        "venue": "",
-        "fixture_id": 561994
-      },
-      "model": {
-        "source": "dixon_coles",
-        "lambda_home": 3.4036,
-        "lambda_away": 1.8071,
-        "expected_total": 5.2107,
-        "p_home_win": 0.6733,
-        "p_draw": 0.1522,
-        "p_away_win": 0.1745,
-        "p_over_2_5": 0.8894,
-        "p_under_2_5": 0.1106,
-        "p_over_3_5": 0.7575,
-        "p_btts": 0.81,
-        "p_no_btts": 0.19,
-        "most_likely_score": "3-1",
-        "top_scorelines": [
-          {
-            "score": "3-1",
-            "probability": 0.0664
-          },
-          {
-            "score": "3-2",
-            "probability": 0.06
-          },
-          {
-            "score": "2-1",
-            "probability": 0.0585
-          },
-          {
-            "score": "4-1",
-            "probability": 0.0565
-          },
-          {
-            "score": "2-2",
-            "probability": 0.0529
-          },
-          {
-            "score": "4-2",
-            "probability": 0.051
-          }
-        ],
-        "asian_handicap": {
-          "-2.0": {
-            "home_covers": 0.3189,
-            "push": 0.1771,
-            "away_covers": 0.5041
-          },
-          "-1.5": {
-            "home_covers": 0.4959,
-            "push": 0.0,
-            "away_covers": 0.5041
-          },
-          "-1.0": {
-            "home_covers": 0.4959,
-            "push": 0.1773,
-            "away_covers": 0.3267
-          },
-          "-0.5": {
-            "home_covers": 0.6733,
-            "push": 0.0,
-            "away_covers": 0.3267
-          },
-          "0.0": {
-            "home_covers": 0.6733,
-            "push": 0.1522,
-            "away_covers": 0.1745
-          },
-          "0.5": {
-            "home_covers": 0.8255,
-            "push": 0.0,
-            "away_covers": 0.1745
-          },
-          "1.0": {
-            "home_covers": 0.8255,
-            "push": 0.0929,
-            "away_covers": 0.0816
-          },
-          "1.5": {
-            "home_covers": 0.9184,
-            "push": 0.0,
-            "away_covers": 0.0816
-          },
-          "2.0": {
-            "home_covers": 0.9184,
-            "push": 0.0499,
-            "away_covers": 0.0317
-          }
-        },
-        "provisional_teams": []
-      },
-      "fair_odds": {
-        "home_win_american": -206,
-        "draw_american": 557,
-        "away_win_american": 473,
-        "home_win_decimal": 1.485,
-        "draw_decimal": 6.57,
-        "away_win_decimal": 5.731,
-        "over_2_5_decimal": 1.124,
-        "under_2_5_decimal": 9.042
-      },
-      "value_bets": [],
-      "market_comparison": {},
-      "generated_at": "2026-12-07T21:47:39.648410",
-      "market_odds": {},
-      "confidence": "HIGH",
-      "bet_recommendation": "No value identified"
-    },
-    {
-      "home_team": "Queens Park Rangers FC",
-      "away_team": "Wolverhampton Wanderers FC",
-      "neutral": false,
-      "league": "championship",
-      "match_meta": {
-        "date": "2026-12-08",
-        "time": "19:45",
-        "matchday": 20,
-        "venue": "",
-        "fixture_id": 561995
-      },
-      "model": {
-        "source": "dixon_coles",
-        "lambda_home": 0.862,
-        "lambda_away": 1.4735,
-        "expected_total": 2.3355,
-        "p_home_win": 0.2107,
-        "p_draw": 0.2836,
-        "p_away_win": 0.5057,
-        "p_over_2_5": 0.4133,
-        "p_under_2_5": 0.5867,
-        "p_over_3_5": 0.2078,
-        "p_btts": 0.4548,
-        "p_no_btts": 0.5452,
-        "most_likely_score": "0-1",
-        "top_scorelines": [
-          {
-            "score": "0-1",
-            "probability": 0.1331
-          },
-          {
-            "score": "1-1",
-            "probability": 0.1324
-          },
-          {
-            "score": "0-0",
-            "probability": 0.1062
-          },
-          {
-            "score": "0-2",
-            "probability": 0.1051
-          },
-          {
-            "score": "1-2",
-            "probability": 0.0906
-          },
-          {
-            "score": "1-0",
-            "probability": 0.074
-          }
-        ],
-        "asian_handicap": {
-          "-2.0": {
-            "home_covers": 0.0175,
-            "push": 0.0538,
-            "away_covers": 0.9287
-          },
-          "-1.5": {
-            "home_covers": 0.0713,
-            "push": 0.0,
-            "away_covers": 0.9287
-          },
-          "-1.0": {
-            "home_covers": 0.0713,
-            "push": 0.1394,
-            "away_covers": 0.7893
-          },
-          "-0.5": {
-            "home_covers": 0.2107,
-            "push": 0.0,
-            "away_covers": 0.7893
-          },
-          "0.0": {
-            "home_covers": 0.2107,
-            "push": 0.2836,
-            "away_covers": 0.5057
-          },
-          "0.5": {
-            "home_covers": 0.4943,
-            "push": 0.0,
-            "away_covers": 0.5057
-          },
-          "1.0": {
-            "home_covers": 0.4943,
-            "push": 0.245,
-            "away_covers": 0.2606
-          },
-          "1.5": {
-            "home_covers": 0.7394,
-            "push": 0.0,
-            "away_covers": 0.2606
-          },
-          "2.0": {
-            "home_covers": 0.7394,
-            "push": 0.1572,
-            "away_covers": 0.1034
-          }
-        },
-        "provisional_teams": []
-      },
-      "fair_odds": {
-        "home_win_american": 375,
-        "draw_american": 253,
-        "away_win_american": -102,
-        "home_win_decimal": 4.746,
-        "draw_decimal": 3.526,
-        "away_win_decimal": 1.977,
-        "over_2_5_decimal": 2.42,
-        "under_2_5_decimal": 1.704
-      },
-      "value_bets": [],
-      "market_comparison": {},
-      "generated_at": "2026-12-07T21:47:39.651269",
-      "market_odds": {},
-      "confidence": "MEDIUM",
-      "bet_recommendation": "No value identified"
-    },
-    {
-      "home_team": "West Ham United FC",
-      "away_team": "Middlesbrough FC",
-      "neutral": false,
-      "league": "championship",
-      "match_meta": {
-        "date": "2026-12-08",
-        "time": "20:00",
-        "matchday": 20,
-        "venue": "",
-        "fixture_id": 561989
-      },
-      "model": {
-        "source": "dixon_coles",
-        "lambda_home": 1.0277,
-        "lambda_away": 1.594,
-        "expected_total": 2.6216,
-        "p_home_win": 0.2353,
-        "p_draw": 0.2687,
-        "p_away_win": 0.496,
-        "p_over_2_5": 0.4869,
-        "p_under_2_5": 0.5131,
-        "p_over_3_5": 0.2685,
-        "p_btts": 0.5209,
-        "p_no_btts": 0.4791,
-        "most_likely_score": "1-1",
-        "top_scorelines": [
-          {
-            "score": "1-1",
-            "probability": 0.1283
-          },
-          {
-            "score": "0-1",
-            "probability": 0.1067
-          },
-          {
-            "score": "1-2",
-            "probability": 0.0949
-          },
-          {
-            "score": "0-2",
-            "probability": 0.0924
-          },
-          {
-            "score": "0-0",
-            "probability": 0.0819
-          },
-          {
-            "score": "1-0",
-            "probability": 0.0656
-          }
-        ],
-        "asian_handicap": {
-          "-2.0": {
-            "home_covers": 0.0252,
-            "push": 0.0641,
-            "away_covers": 0.9106
-          },
-          "-1.5": {
-            "home_covers": 0.0894,
-            "push": 0.0,
-            "away_covers": 0.9106
-          },
-          "-1.0": {
-            "home_covers": 0.0894,
-            "push": 0.1459,
-            "away_covers": 0.7647
-          },
-          "-0.5": {
-            "home_covers": 0.2353,
-            "push": 0.0,
-            "away_covers": 0.7647
-          },
-          "0.0": {
-            "home_covers": 0.2353,
-            "push": 0.2687,
-            "away_covers": 0.496
-          },
-          "0.5": {
-            "home_covers": 0.504,
-            "push": 0.0,
-            "away_covers": 0.496
-          },
-          "1.0": {
-            "home_covers": 0.504,
-            "push": 0.2314,
-            "away_covers": 0.2646
-          },
-          "1.5": {
-            "home_covers": 0.7354,
-            "push": 0.0,
-            "away_covers": 0.2646
-          },
-          "2.0": {
-            "home_covers": 0.7354,
-            "push": 0.1543,
-            "away_covers": 0.1102
-          }
-        },
-        "provisional_teams": []
-      },
-      "fair_odds": {
-        "home_win_american": 325,
-        "draw_american": 272,
-        "away_win_american": 102,
-        "home_win_decimal": 4.25,
-        "draw_decimal": 3.722,
-        "away_win_decimal": 2.016,
-        "over_2_5_decimal": 2.054,
-        "under_2_5_decimal": 1.949
-      },
-      "value_bets": [],
-      "market_comparison": {},
-      "generated_at": "2026-12-07T21:47:39.654080",
-      "market_odds": {},
-      "confidence": "MEDIUM",
-      "bet_recommendation": "No value identified"
-    },
-    {
-      "home_team": "Birmingham City FC",
-      "away_team": "Watford FC",
-      "neutral": false,
-      "league": "championship",
-      "match_meta": {
-        "date": "2026-12-08",
-        "time": "20:00",
-        "matchday": 20,
-        "venue": "",
-        "fixture_id": 561996
-      },
-      "model": {
-        "source": "dixon_coles",
-        "lambda_home": 1.5303,
-        "lambda_away": 0.6932,
-        "expected_total": 2.2235,
-        "p_home_win": 0.5655,
-        "p_draw": 0.2751,
-        "p_away_win": 0.1595,
-        "p_over_2_5": 0.3835,
-        "p_under_2_5": 0.6165,
-        "p_over_3_5": 0.1851,
-        "p_btts": 0.4006,
-        "p_no_btts": 0.5994,
-        "most_likely_score": "1-0",
-        "top_scorelines": [
-          {
-            "score": "1-0",
-            "probability": 0.1568
-          },
-          {
-            "score": "2-0",
-            "probability": 0.1267
-          },
-          {
-            "score": "1-1",
-            "probability": 0.1237
-          },
-          {
-            "score": "0-0",
-            "probability": 0.1171
-          },
-          {
-            "score": "2-1",
-            "probability": 0.0879
-          },
-          {
-            "score": "0-1",
-            "probability": 0.0662
-          }
-        ],
-        "asian_handicap": {
-          "-2.0": {
-            "home_covers": 0.1259,
-            "push": 0.1779,
-            "away_covers": 0.6962
-          },
-          "-1.5": {
-            "home_covers": 0.3038,
-            "push": 0.0,
-            "away_covers": 0.6962
-          },
-          "-1.0": {
-            "home_covers": 0.3038,
-            "push": 0.2617,
-            "away_covers": 0.4345
-          },
-          "-0.5": {
-            "home_covers": 0.5655,
-            "push": 0.0,
-            "away_covers": 0.4345
-          },
-          "0.0": {
-            "home_covers": 0.5655,
-            "push": 0.2751,
-            "away_covers": 0.1595
-          },
-          "0.5": {
-            "home_covers": 0.8405,
-            "push": 0.0,
-            "away_covers": 0.1595
-          },
-          "1.0": {
-            "home_covers": 0.8405,
-            "push": 0.1137,
-            "away_covers": 0.0458
-          },
-          "1.5": {
-            "home_covers": 0.9542,
-            "push": 0.0,
-            "away_covers": 0.0458
-          },
-          "2.0": {
-            "home_covers": 0.9542,
-            "push": 0.0365,
-            "away_covers": 0.0093
-          }
-        },
-        "provisional_teams": []
-      },
-      "fair_odds": {
-        "home_win_american": -130,
-        "draw_american": 264,
-        "away_win_american": 527,
-        "home_win_decimal": 1.768,
-        "draw_decimal": 3.635,
-        "away_win_decimal": 6.27,
-        "over_2_5_decimal": 2.608,
-        "under_2_5_decimal": 1.622
-      },
-      "value_bets": [],
-      "market_comparison": {},
-      "generated_at": "2026-12-07T21:47:39.656888",
-      "market_odds": {},
-      "confidence": "MEDIUM",
-      "bet_recommendation": "No value identified"
-    },
     {
       "home_team": "Preston North End FC",
       "away_team": "Portsmouth FC",
@@ -966,7 +22,7 @@
         "lambda_away": 0.8921,
         "expected_total": 2.1809,
         "p_home_win": 0.4468,
-        "p_draw": 0.3053,
+        "p_draw": 0.3052,
         "p_away_win": 0.2479,
         "p_over_2_5": 0.3721,
         "p_under_2_5": 0.6279,
@@ -1023,7 +79,7 @@
           },
           "0.0": {
             "home_covers": 0.4468,
-            "push": 0.3053,
+            "push": 0.3052,
             "away_covers": 0.2479
           },
           "0.5": {
@@ -1054,14 +110,14 @@
         "draw_american": 228,
         "away_win_american": 303,
         "home_win_decimal": 2.238,
-        "draw_decimal": 3.275,
+        "draw_decimal": 3.277,
         "away_win_decimal": 4.034,
         "over_2_5_decimal": 2.687,
         "under_2_5_decimal": 1.593
       },
       "value_bets": [],
       "market_comparison": {},
-      "generated_at": "2026-12-07T21:47:39.659693",
+      "generated_at": "2026-12-08T20:45:22.772224",
       "market_odds": {},
       "confidence": "LOW",
       "bet_recommendation": "No value identified"
@@ -1179,7 +235,7 @@
       },
       "value_bets": [],
       "market_comparison": {},
-      "generated_at": "2026-12-07T21:47:39.662501",
+      "generated_at": "2026-12-08T20:45:22.779363",
       "market_odds": {},
       "confidence": "MEDIUM",
       "bet_recommendation": "No value identified"
@@ -1297,7 +353,7 @@
       },
       "value_bets": [],
       "market_comparison": {},
-      "generated_at": "2026-12-07T21:47:39.665286",
+      "generated_at": "2026-12-08T20:45:22.786612",
       "market_odds": {},
       "confidence": "MEDIUM",
       "bet_recommendation": "No value identified"
@@ -1415,7 +471,7 @@
       },
       "value_bets": [],
       "market_comparison": {},
-      "generated_at": "2026-12-07T21:47:39.668087",
+      "generated_at": "2026-12-08T20:45:22.793609",
       "market_odds": {},
       "confidence": "HIGH",
       "bet_recommendation": "No value identified"
@@ -1533,7 +589,7 @@
       },
       "value_bets": [],
       "market_comparison": {},
-      "generated_at": "2026-12-07T21:47:39.670875",
+      "generated_at": "2026-12-08T20:45:22.800560",
       "market_odds": {},
       "confidence": "MEDIUM",
       "bet_recommendation": "No value identified"
@@ -1651,7 +707,7 @@
       },
       "value_bets": [],
       "market_comparison": {},
-      "generated_at": "2026-12-07T21:47:39.673661",
+      "generated_at": "2026-12-08T20:45:22.807611",
       "market_odds": {},
       "confidence": "LOW",
       "bet_recommendation": "No value identified"
@@ -1769,7 +825,7 @@
       },
       "value_bets": [],
       "market_comparison": {},
-      "generated_at": "2026-12-07T21:47:39.676424",
+      "generated_at": "2026-12-08T20:45:22.814634",
       "market_odds": {},
       "confidence": "MEDIUM",
       "bet_recommendation": "No value identified"
@@ -1887,7 +943,7 @@
       },
       "value_bets": [],
       "market_comparison": {},
-      "generated_at": "2026-12-07T21:47:39.679202",
+      "generated_at": "2026-12-08T20:45:22.821672",
       "market_odds": {},
       "confidence": "LOW",
       "bet_recommendation": "No value identified"
@@ -1908,7 +964,7 @@
         "source": "dixon_coles",
         "lambda_home": 1.3476,
         "lambda_away": 1.4404,
-        "expected_total": 2.788,
+        "expected_total": 2.7879,
         "p_home_win": 0.3432,
         "p_draw": 0.2716,
         "p_away_win": 0.3853,
@@ -2005,7 +1061,7 @@
       },
       "value_bets": [],
       "market_comparison": {},
-      "generated_at": "2026-12-07T21:47:39.681983",
+      "generated_at": "2026-12-08T20:45:22.828718",
       "market_odds": {},
       "confidence": "LOW",
       "bet_recommendation": "No value identified"
@@ -2123,7 +1179,7 @@
       },
       "value_bets": [],
       "market_comparison": {},
-      "generated_at": "2026-12-07T21:47:39.684798",
+      "generated_at": "2026-12-08T20:45:22.835719",
       "market_odds": {},
       "confidence": "MEDIUM",
       "bet_recommendation": "No value identified"
@@ -2183,7 +1239,7 @@
         "asian_handicap": {
           "-2.0": {
             "home_covers": 0.0694,
-            "push": 0.127,
+            "push": 0.1271,
             "away_covers": 0.8036
           },
           "-1.5": {
@@ -2241,7 +1297,7 @@
       },
       "value_bets": [],
       "market_comparison": {},
-      "generated_at": "2026-12-07T21:47:39.687608",
+      "generated_at": "2026-12-08T20:45:22.842745",
       "market_odds": {},
       "confidence": "LOW",
       "bet_recommendation": "No value identified"
@@ -2359,7 +1415,7 @@
       },
       "value_bets": [],
       "market_comparison": {},
-      "generated_at": "2026-12-07T21:47:39.690406",
+      "generated_at": "2026-12-08T20:45:22.849842",
       "market_odds": {},
       "confidence": "LOW",
       "bet_recommendation": "No value identified"
@@ -2477,7 +1533,7 @@
       },
       "value_bets": [],
       "market_comparison": {},
-      "generated_at": "2026-12-07T21:47:39.693213",
+      "generated_at": "2026-12-08T20:45:22.856820",
       "market_odds": {},
       "confidence": "HIGH",
       "bet_recommendation": "No value identified"
@@ -2595,7 +1651,7 @@
       },
       "value_bets": [],
       "market_comparison": {},
-      "generated_at": "2026-12-07T21:47:39.696021",
+      "generated_at": "2026-12-08T20:45:22.863882",
       "market_odds": {},
       "confidence": "HIGH",
       "bet_recommendation": "No value identified"
@@ -2713,7 +1769,7 @@
       },
       "value_bets": [],
       "market_comparison": {},
-      "generated_at": "2026-12-07T21:47:39.698817",
+      "generated_at": "2026-12-08T20:45:22.870743",
       "market_odds": {},
       "confidence": "HIGH",
       "bet_recommendation": "No value identified"
@@ -2831,7 +1887,7 @@
       },
       "value_bets": [],
       "market_comparison": {},
-      "generated_at": "2026-12-07T21:47:39.701605",
+      "generated_at": "2026-12-08T20:45:22.877882",
       "market_odds": {},
       "confidence": "HIGH",
       "bet_recommendation": "No value identified"
@@ -2949,7 +2005,7 @@
       },
       "value_bets": [],
       "market_comparison": {},
-      "generated_at": "2026-12-07T21:47:39.704402",
+      "generated_at": "2026-12-08T20:45:22.885583",
       "market_odds": {},
       "confidence": "MEDIUM",
       "bet_recommendation": "No value identified"
@@ -3067,7 +2123,7 @@
       },
       "value_bets": [],
       "market_comparison": {},
-      "generated_at": "2026-12-07T21:47:39.707229",
+      "generated_at": "2026-12-08T20:45:22.892780",
       "market_odds": {},
       "confidence": "MEDIUM",
       "bet_recommendation": "No value identified"
@@ -3185,7 +2241,7 @@
       },
       "value_bets": [],
       "market_comparison": {},
-      "generated_at": "2026-12-07T21:47:39.710038",
+      "generated_at": "2026-12-08T20:45:22.899942",
       "market_odds": {},
       "confidence": "LOW",
       "bet_recommendation": "No value identified"
@@ -3303,7 +2359,7 @@
       },
       "value_bets": [],
       "market_comparison": {},
-      "generated_at": "2026-12-07T21:47:39.712843",
+      "generated_at": "2026-12-08T20:45:22.906951",
       "market_odds": {},
       "confidence": "MEDIUM",
       "bet_recommendation": "No value identified"
@@ -3421,7 +2477,7 @@
       },
       "value_bets": [],
       "market_comparison": {},
-      "generated_at": "2026-12-07T21:47:39.715679",
+      "generated_at": "2026-12-08T20:45:22.914041",
       "market_odds": {},
       "confidence": "MEDIUM",
       "bet_recommendation": "No value identified"
@@ -3539,7 +2595,7 @@
       },
       "value_bets": [],
       "market_comparison": {},
-      "generated_at": "2026-12-07T21:47:39.718488",
+      "generated_at": "2026-12-08T20:45:22.920989",
       "market_odds": {},
       "confidence": "LOW",
       "bet_recommendation": "No value identified"
@@ -3657,7 +2713,7 @@
       },
       "value_bets": [],
       "market_comparison": {},
-      "generated_at": "2026-12-07T21:47:39.721294",
+      "generated_at": "2026-12-08T20:45:22.927976",
       "market_odds": {},
       "confidence": "MEDIUM",
       "bet_recommendation": "No value identified"
@@ -3775,7 +2831,7 @@
       },
       "value_bets": [],
       "market_comparison": {},
-      "generated_at": "2026-12-07T21:47:39.724087",
+      "generated_at": "2026-12-08T20:45:22.934898",
       "market_odds": {},
       "confidence": "LOW",
       "bet_recommendation": "No value identified"
@@ -3893,7 +2949,7 @@
       },
       "value_bets": [],
       "market_comparison": {},
-      "generated_at": "2026-12-07T21:47:39.726867",
+      "generated_at": "2026-12-08T20:45:22.941867",
       "market_odds": {},
       "confidence": "LOW",
       "bet_recommendation": "No value identified"
@@ -4011,7 +3067,7 @@
       },
       "value_bets": [],
       "market_comparison": {},
-      "generated_at": "2026-12-07T21:47:39.729691",
+      "generated_at": "2026-12-08T20:45:22.948772",
       "market_odds": {},
       "confidence": "HIGH",
       "bet_recommendation": "No value identified"
@@ -4129,7 +3185,7 @@
       },
       "value_bets": [],
       "market_comparison": {},
-      "generated_at": "2026-12-07T21:47:39.732471",
+      "generated_at": "2026-12-08T20:45:22.955651",
       "market_odds": {},
       "confidence": "MEDIUM",
       "bet_recommendation": "No value identified"
@@ -4247,7 +3303,7 @@
       },
       "value_bets": [],
       "market_comparison": {},
-      "generated_at": "2026-12-07T21:47:39.735265",
+      "generated_at": "2026-12-08T20:45:22.962656",
       "market_odds": {},
       "confidence": "HIGH",
       "bet_recommendation": "No value identified"
@@ -4365,7 +3421,7 @@
       },
       "value_bets": [],
       "market_comparison": {},
-      "generated_at": "2026-12-07T21:47:39.738058",
+      "generated_at": "2026-12-08T20:45:22.969596",
       "market_odds": {},
       "confidence": "MEDIUM",
       "bet_recommendation": "No value identified"
@@ -4483,7 +3539,7 @@
       },
       "value_bets": [],
       "market_comparison": {},
-      "generated_at": "2026-12-07T21:47:39.740865",
+      "generated_at": "2026-12-08T20:45:22.976562",
       "market_odds": {},
       "confidence": "LOW",
       "bet_recommendation": "No value identified"
@@ -4508,8 +3564,8 @@
         "p_home_win": 0.5073,
         "p_draw": 0.3068,
         "p_away_win": 0.1859,
-        "p_over_2_5": 0.3228,
-        "p_under_2_5": 0.6772,
+        "p_over_2_5": 0.3229,
+        "p_under_2_5": 0.6771,
         "p_over_3_5": 0.1425,
         "p_btts": 0.3723,
         "p_no_btts": 0.6277,
@@ -4596,12 +3652,12 @@
         "home_win_decimal": 1.971,
         "draw_decimal": 3.259,
         "away_win_decimal": 5.379,
-        "over_2_5_decimal": 3.098,
+        "over_2_5_decimal": 3.097,
         "under_2_5_decimal": 1.477
       },
       "value_bets": [],
       "market_comparison": {},
-      "generated_at": "2026-12-07T21:47:39.743653",
+      "generated_at": "2026-12-08T20:45:22.983574",
       "market_odds": {},
       "confidence": "MEDIUM",
       "bet_recommendation": "No value identified"
@@ -4719,7 +3775,7 @@
       },
       "value_bets": [],
       "market_comparison": {},
-      "generated_at": "2026-12-07T21:47:39.746471",
+      "generated_at": "2026-12-08T20:45:22.990546",
       "market_odds": {},
       "confidence": "LOW",
       "bet_recommendation": "No value identified"
@@ -4837,7 +3893,7 @@
       },
       "value_bets": [],
       "market_comparison": {},
-      "generated_at": "2026-12-07T21:47:39.749289",
+      "generated_at": "2026-12-08T20:45:22.997509",
       "market_odds": {},
       "confidence": "MEDIUM",
       "bet_recommendation": "No value identified"
@@ -4955,7 +4011,7 @@
       },
       "value_bets": [],
       "market_comparison": {},
-      "generated_at": "2026-12-07T21:47:39.752100",
+      "generated_at": "2026-12-08T20:45:23.004439",
       "market_odds": {},
       "confidence": "HIGH",
       "bet_recommendation": "No value identified"
@@ -5073,7 +4129,7 @@
       },
       "value_bets": [],
       "market_comparison": {},
-      "generated_at": "2026-12-07T21:47:39.754890",
+      "generated_at": "2026-12-08T20:45:23.011398",
       "market_odds": {},
       "confidence": "MEDIUM",
       "bet_recommendation": "No value identified"
@@ -5191,7 +4247,7 @@
       },
       "value_bets": [],
       "market_comparison": {},
-      "generated_at": "2026-12-07T21:47:39.757703",
+      "generated_at": "2026-12-08T20:45:23.018362",
       "market_odds": {},
       "confidence": "LOW",
       "bet_recommendation": "No value identified"
@@ -5309,7 +4365,7 @@
       },
       "value_bets": [],
       "market_comparison": {},
-      "generated_at": "2026-12-07T21:47:39.760487",
+      "generated_at": "2026-12-08T20:45:23.025282",
       "market_odds": {},
       "confidence": "LOW",
       "bet_recommendation": "No value identified"
@@ -5427,7 +4483,7 @@
       },
       "value_bets": [],
       "market_comparison": {},
-      "generated_at": "2026-12-07T21:47:39.763290",
+      "generated_at": "2026-12-08T20:45:23.032256",
       "market_odds": {},
       "confidence": "HIGH",
       "bet_recommendation": "No value identified"
@@ -5545,7 +4601,7 @@
       },
       "value_bets": [],
       "market_comparison": {},
-      "generated_at": "2026-12-07T21:47:39.766093",
+      "generated_at": "2026-12-08T20:45:23.039181",
       "market_odds": {},
       "confidence": "MEDIUM",
       "bet_recommendation": "No value identified"
@@ -5663,7 +4719,7 @@
       },
       "value_bets": [],
       "market_comparison": {},
-      "generated_at": "2026-12-07T21:47:39.768892",
+      "generated_at": "2026-12-08T20:45:23.046198",
       "market_odds": {},
       "confidence": "MEDIUM",
       "bet_recommendation": "No value identified"
@@ -5781,7 +4837,7 @@
       },
       "value_bets": [],
       "market_comparison": {},
-      "generated_at": "2026-12-07T21:47:39.771697",
+      "generated_at": "2026-12-08T20:45:23.053165",
       "market_odds": {},
       "confidence": "MEDIUM",
       "bet_recommendation": "No value identified"
@@ -5899,7 +4955,7 @@
       },
       "value_bets": [],
       "market_comparison": {},
-      "generated_at": "2026-12-07T21:47:39.774491",
+      "generated_at": "2026-12-08T20:45:23.060150",
       "market_odds": {},
       "confidence": "MEDIUM",
       "bet_recommendation": "No value identified"
@@ -6017,7 +5073,7 @@
       },
       "value_bets": [],
       "market_comparison": {},
-      "generated_at": "2026-12-07T21:47:39.777282",
+      "generated_at": "2026-12-08T20:45:23.067104",
       "market_odds": {},
       "confidence": "LOW",
       "bet_recommendation": "No value identified"
@@ -6135,7 +5191,7 @@
       },
       "value_bets": [],
       "market_comparison": {},
-      "generated_at": "2026-12-07T21:47:39.780081",
+      "generated_at": "2026-12-08T20:45:23.074073",
       "market_odds": {},
       "confidence": "MEDIUM",
       "bet_recommendation": "No value identified"
@@ -6253,7 +5309,7 @@
       },
       "value_bets": [],
       "market_comparison": {},
-      "generated_at": "2026-12-07T21:47:39.782900",
+      "generated_at": "2026-12-08T20:45:23.081063",
       "market_odds": {},
       "confidence": "HIGH",
       "bet_recommendation": "No value identified"
@@ -6371,7 +5427,7 @@
       },
       "value_bets": [],
       "market_comparison": {},
-      "generated_at": "2026-12-07T21:47:39.785704",
+      "generated_at": "2026-12-08T20:45:23.087987",
       "market_odds": {},
       "confidence": "HIGH",
       "bet_recommendation": "No value identified"
@@ -6391,7 +5447,7 @@
       "model": {
         "source": "dixon_coles",
         "lambda_home": 2.0073,
-        "lambda_away": 1.0363,
+        "lambda_away": 1.0364,
         "expected_total": 3.0437,
         "p_home_win": 0.5905,
         "p_draw": 0.2275,
@@ -6489,7 +5545,7 @@
       },
       "value_bets": [],
       "market_comparison": {},
-      "generated_at": "2026-12-07T21:47:39.788495",
+      "generated_at": "2026-12-08T20:45:23.095165",
       "market_odds": {},
       "confidence": "MEDIUM",
       "bet_recommendation": "No value identified"
@@ -6508,7 +5564,7 @@
       },
       "model": {
         "source": "dixon_coles",
-        "lambda_home": 3.0466,
+        "lambda_home": 3.0467,
         "lambda_away": 1.206,
         "expected_total": 4.2526,
         "p_home_win": 0.7347,
@@ -6607,7 +5663,7 @@
       },
       "value_bets": [],
       "market_comparison": {},
-      "generated_at": "2026-12-07T21:47:39.791289",
+      "generated_at": "2026-12-08T20:45:23.102248",
       "market_odds": {},
       "confidence": "HIGH",
       "bet_recommendation": "No value identified"
@@ -6725,7 +5781,7 @@
       },
       "value_bets": [],
       "market_comparison": {},
-      "generated_at": "2026-12-07T21:47:39.794081",
+      "generated_at": "2026-12-08T20:45:23.109172",
       "market_odds": {},
       "confidence": "LOW",
       "bet_recommendation": "No value identified"
@@ -6843,7 +5899,7 @@
       },
       "value_bets": [],
       "market_comparison": {},
-      "generated_at": "2026-12-07T21:47:39.796865",
+      "generated_at": "2026-12-08T20:45:23.116178",
       "market_odds": {},
       "confidence": "LOW",
       "bet_recommendation": "No value identified"
@@ -6961,7 +6017,7 @@
       },
       "value_bets": [],
       "market_comparison": {},
-      "generated_at": "2026-12-07T21:47:39.799661",
+      "generated_at": "2026-12-08T20:45:23.123160",
       "market_odds": {},
       "confidence": "HIGH",
       "bet_recommendation": "No value identified"
@@ -7079,7 +6135,7 @@
       },
       "value_bets": [],
       "market_comparison": {},
-      "generated_at": "2026-12-07T21:47:39.802452",
+      "generated_at": "2026-12-08T20:45:23.130215",
       "market_odds": {},
       "confidence": "HIGH",
       "bet_recommendation": "No value identified"
@@ -7197,7 +6253,7 @@
       },
       "value_bets": [],
       "market_comparison": {},
-      "generated_at": "2026-12-07T21:47:39.805249",
+      "generated_at": "2026-12-08T20:45:23.137194",
       "market_odds": {},
       "confidence": "MEDIUM",
       "bet_recommendation": "No value identified"
@@ -7257,7 +6313,7 @@
         "asian_handicap": {
           "-2.0": {
             "home_covers": 0.5386,
-            "push": 0.1835,
+            "push": 0.1834,
             "away_covers": 0.2779
           },
           "-1.5": {
@@ -7315,7 +6371,7 @@
       },
       "value_bets": [],
       "market_comparison": {},
-      "generated_at": "2026-12-07T21:47:39.808645",
+      "generated_at": "2026-12-08T20:45:23.144219",
       "market_odds": {},
       "confidence": "HIGH",
       "bet_recommendation": "No value identified"
@@ -7433,7 +6489,7 @@
       },
       "value_bets": [],
       "market_comparison": {},
-      "generated_at": "2026-12-07T21:47:39.811449",
+      "generated_at": "2026-12-08T20:45:23.151224",
       "market_odds": {},
       "confidence": "LOW",
       "bet_recommendation": "No value identified"
@@ -7551,7 +6607,7 @@
       },
       "value_bets": [],
       "market_comparison": {},
-      "generated_at": "2026-12-07T21:47:39.814260",
+      "generated_at": "2026-12-08T20:45:23.158263",
       "market_odds": {},
       "confidence": "MEDIUM",
       "bet_recommendation": "No value identified"
@@ -7669,7 +6725,7 @@
       },
       "value_bets": [],
       "market_comparison": {},
-      "generated_at": "2026-12-07T21:47:39.817080",
+      "generated_at": "2026-12-08T20:45:23.165274",
       "market_odds": {},
       "confidence": "LOW",
       "bet_recommendation": "No value identified"
@@ -7690,7 +6746,7 @@
         "source": "dixon_coles",
         "lambda_home": 1.2766,
         "lambda_away": 0.8637,
-        "expected_total": 2.1402,
+        "expected_total": 2.1403,
         "p_home_win": 0.4504,
         "p_draw": 0.3077,
         "p_away_win": 0.2419,
@@ -7787,7 +6843,7 @@
       },
       "value_bets": [],
       "market_comparison": {},
-      "generated_at": "2026-12-07T21:47:39.819942",
+      "generated_at": "2026-12-08T20:45:23.172246",
       "market_odds": {},
       "confidence": "MEDIUM",
       "bet_recommendation": "No value identified"
@@ -7905,7 +6961,7 @@
       },
       "value_bets": [],
       "market_comparison": {},
-      "generated_at": "2026-12-07T21:47:39.822846",
+      "generated_at": "2026-12-08T20:45:23.179355",
       "market_odds": {},
       "confidence": "MEDIUM",
       "bet_recommendation": "No value identified"
@@ -8023,7 +7079,7 @@
       },
       "value_bets": [],
       "market_comparison": {},
-      "generated_at": "2026-12-07T21:47:39.825704",
+      "generated_at": "2026-12-08T20:45:23.186366",
       "market_odds": {},
       "confidence": "HIGH",
       "bet_recommendation": "No value identified"
@@ -8141,7 +7197,7 @@
       },
       "value_bets": [],
       "market_comparison": {},
-      "generated_at": "2026-12-07T21:47:39.828528",
+      "generated_at": "2026-12-08T20:45:23.193415",
       "market_odds": {},
       "confidence": "MEDIUM",
       "bet_recommendation": "No value identified"
@@ -8259,7 +7315,7 @@
       },
       "value_bets": [],
       "market_comparison": {},
-      "generated_at": "2026-12-07T21:47:39.831311",
+      "generated_at": "2026-12-08T20:45:23.200960",
       "market_odds": {},
       "confidence": "HIGH",
       "bet_recommendation": "No value identified"
@@ -8377,7 +7433,7 @@
       },
       "value_bets": [],
       "market_comparison": {},
-      "generated_at": "2026-12-07T21:47:39.834107",
+      "generated_at": "2026-12-08T20:45:23.207909",
       "market_odds": {},
       "confidence": "MEDIUM",
       "bet_recommendation": "No value identified"
@@ -8495,7 +7551,7 @@
       },
       "value_bets": [],
       "market_comparison": {},
-      "generated_at": "2026-12-07T21:47:39.836912",
+      "generated_at": "2026-12-08T20:45:23.214850",
       "market_odds": {},
       "confidence": "LOW",
       "bet_recommendation": "No value identified"
@@ -8613,7 +7669,7 @@
       },
       "value_bets": [],
       "market_comparison": {},
-      "generated_at": "2026-12-07T21:47:39.839715",
+      "generated_at": "2026-12-08T20:45:23.221857",
       "market_odds": {},
       "confidence": "LOW",
       "bet_recommendation": "No value identified"
@@ -8731,7 +7787,7 @@
       },
       "value_bets": [],
       "market_comparison": {},
-      "generated_at": "2026-12-07T21:47:39.842523",
+      "generated_at": "2026-12-08T20:45:23.228964",
       "market_odds": {},
       "confidence": "MEDIUM",
       "bet_recommendation": "No value identified"
@@ -8849,7 +7905,7 @@
       },
       "value_bets": [],
       "market_comparison": {},
-      "generated_at": "2026-12-07T21:47:39.845327",
+      "generated_at": "2026-12-08T20:45:23.235912",
       "market_odds": {},
       "confidence": "HIGH",
       "bet_recommendation": "No value identified"
@@ -8967,7 +8023,7 @@
       },
       "value_bets": [],
       "market_comparison": {},
-      "generated_at": "2026-12-07T21:47:39.848104",
+      "generated_at": "2026-12-08T20:45:23.242902",
       "market_odds": {},
       "confidence": "LOW",
       "bet_recommendation": "No value identified"
@@ -9085,7 +8141,7 @@
       },
       "value_bets": [],
       "market_comparison": {},
-      "generated_at": "2026-12-07T21:47:39.851015",
+      "generated_at": "2026-12-08T20:45:23.249887",
       "market_odds": {},
       "confidence": "HIGH",
       "bet_recommendation": "No value identified"
@@ -9203,7 +8259,7 @@
       },
       "value_bets": [],
       "market_comparison": {},
-      "generated_at": "2026-12-07T21:47:39.853826",
+      "generated_at": "2026-12-08T20:45:23.256887",
       "market_odds": {},
       "confidence": "MEDIUM",
       "bet_recommendation": "No value identified"
@@ -9224,7 +8280,7 @@
         "source": "dixon_coles",
         "lambda_home": 1.0567,
         "lambda_away": 1.3821,
-        "expected_total": 2.4388,
+        "expected_total": 2.4389,
         "p_home_win": 0.2774,
         "p_draw": 0.2892,
         "p_away_win": 0.4334,
@@ -9321,7 +8377,7 @@
       },
       "value_bets": [],
       "market_comparison": {},
-      "generated_at": "2026-12-07T21:47:39.856602",
+      "generated_at": "2026-12-08T20:45:23.263914",
       "market_odds": {},
       "confidence": "LOW",
       "bet_recommendation": "No value identified"
@@ -9439,7 +8495,7 @@
       },
       "value_bets": [],
       "market_comparison": {},
-      "generated_at": "2026-12-07T21:47:39.859418",
+      "generated_at": "2026-12-08T20:45:23.270892",
       "market_odds": {},
       "confidence": "LOW",
       "bet_recommendation": "No value identified"
@@ -9557,7 +8613,7 @@
       },
       "value_bets": [],
       "market_comparison": {},
-      "generated_at": "2026-12-07T21:47:39.862227",
+      "generated_at": "2026-12-08T20:45:23.277888",
       "market_odds": {},
       "confidence": "HIGH",
       "bet_recommendation": "No value identified"
@@ -9577,7 +8633,7 @@
       "model": {
         "source": "dixon_coles",
         "lambda_home": 1.7816,
-        "lambda_away": 3.1718,
+        "lambda_away": 3.1719,
         "expected_total": 4.9535,
         "p_home_win": 0.192,
         "p_draw": 0.1634,
@@ -9675,7 +8731,7 @@
       },
       "value_bets": [],
       "market_comparison": {},
-      "generated_at": "2026-12-07T21:47:39.865020",
+      "generated_at": "2026-12-08T20:45:23.284785",
       "market_odds": {},
       "confidence": "HIGH",
       "bet_recommendation": "No value identified"
@@ -9793,7 +8849,7 @@
       },
       "value_bets": [],
       "market_comparison": {},
-      "generated_at": "2026-12-07T21:47:39.867822",
+      "generated_at": "2026-12-08T20:45:23.291725",
       "market_odds": {},
       "confidence": "LOW",
       "bet_recommendation": "No value identified"
@@ -9911,7 +8967,7 @@
       },
       "value_bets": [],
       "market_comparison": {},
-      "generated_at": "2026-12-07T21:47:39.870613",
+      "generated_at": "2026-12-08T20:45:23.298662",
       "market_odds": {},
       "confidence": "MEDIUM",
       "bet_recommendation": "No value identified"
@@ -10029,7 +9085,7 @@
       },
       "value_bets": [],
       "market_comparison": {},
-      "generated_at": "2026-12-07T21:47:39.873411",
+      "generated_at": "2026-12-08T20:45:23.305536",
       "market_odds": {},
       "confidence": "LOW",
       "bet_recommendation": "No value identified"
@@ -10147,7 +9203,7 @@
       },
       "value_bets": [],
       "market_comparison": {},
-      "generated_at": "2026-12-07T21:47:39.876210",
+      "generated_at": "2026-12-08T20:45:23.312438",
       "market_odds": {},
       "confidence": "LOW",
       "bet_recommendation": "No value identified"
@@ -10265,7 +9321,7 @@
       },
       "value_bets": [],
       "market_comparison": {},
-      "generated_at": "2026-12-07T21:47:39.879028",
+      "generated_at": "2026-12-08T20:45:23.319357",
       "market_odds": {},
       "confidence": "MEDIUM",
       "bet_recommendation": "No value identified"
@@ -10356,15 +9412,15 @@
           "1.0": {
             "home_covers": 0.6917,
             "push": 0.1468,
-            "away_covers": 0.1615
+            "away_covers": 0.1614
           },
           "1.5": {
-            "home_covers": 0.8385,
+            "home_covers": 0.8386,
             "push": 0.0,
-            "away_covers": 0.1615
+            "away_covers": 0.1614
           },
           "2.0": {
-            "home_covers": 0.8385,
+            "home_covers": 0.8386,
             "push": 0.0918,
             "away_covers": 0.0697
           }
@@ -10383,7 +9439,7 @@
       },
       "value_bets": [],
       "market_comparison": {},
-      "generated_at": "2026-12-07T21:47:39.881859",
+      "generated_at": "2026-12-08T20:45:23.326298",
       "market_odds": {},
       "confidence": "MEDIUM",
       "bet_recommendation": "No value identified"
@@ -10501,7 +9557,7 @@
       },
       "value_bets": [],
       "market_comparison": {},
-      "generated_at": "2026-12-07T21:47:39.884696",
+      "generated_at": "2026-12-08T20:45:23.333363",
       "market_odds": {},
       "confidence": "LOW",
       "bet_recommendation": "No value identified"
@@ -10619,7 +9675,7 @@
       },
       "value_bets": [],
       "market_comparison": {},
-      "generated_at": "2026-12-07T21:47:39.887526",
+      "generated_at": "2026-12-08T20:45:23.340312",
       "market_odds": {},
       "confidence": "MEDIUM",
       "bet_recommendation": "No value identified"
@@ -10737,7 +9793,7 @@
       },
       "value_bets": [],
       "market_comparison": {},
-      "generated_at": "2026-12-07T21:47:39.890316",
+      "generated_at": "2026-12-08T20:45:23.347272",
       "market_odds": {},
       "confidence": "LOW",
       "bet_recommendation": "No value identified"
@@ -10855,7 +9911,7 @@
       },
       "value_bets": [],
       "market_comparison": {},
-      "generated_at": "2026-12-07T21:47:39.893114",
+      "generated_at": "2026-12-08T20:45:23.354210",
       "market_odds": {},
       "confidence": "HIGH",
       "bet_recommendation": "No value identified"
@@ -10973,7 +10029,7 @@
       },
       "value_bets": [],
       "market_comparison": {},
-      "generated_at": "2026-12-07T21:47:39.895893",
+      "generated_at": "2026-12-08T20:45:23.361259",
       "market_odds": {},
       "confidence": "MEDIUM",
       "bet_recommendation": "No value identified"
@@ -11091,7 +10147,7 @@
       },
       "value_bets": [],
       "market_comparison": {},
-      "generated_at": "2026-12-07T21:47:39.898672",
+      "generated_at": "2026-12-08T20:45:23.368231",
       "market_odds": {},
       "confidence": "HIGH",
       "bet_recommendation": "No value identified"
@@ -11192,7 +10248,7 @@
           "2.0": {
             "home_covers": 0.8187,
             "push": 0.1144,
-            "away_covers": 0.0669
+            "away_covers": 0.0668
           }
         },
         "provisional_teams": []
@@ -11209,7 +10265,7 @@
       },
       "value_bets": [],
       "market_comparison": {},
-      "generated_at": "2026-12-07T21:47:39.901446",
+      "generated_at": "2026-12-08T20:45:23.375298",
       "market_odds": {},
       "confidence": "LOW",
       "bet_recommendation": "No value identified"
@@ -11327,7 +10383,7 @@
       },
       "value_bets": [],
       "market_comparison": {},
-      "generated_at": "2026-12-07T21:47:39.904225",
+      "generated_at": "2026-12-08T20:45:23.382273",
       "market_odds": {},
       "confidence": "HIGH",
       "bet_recommendation": "No value identified"
@@ -11445,7 +10501,7 @@
       },
       "value_bets": [],
       "market_comparison": {},
-      "generated_at": "2026-12-07T21:47:39.907023",
+      "generated_at": "2026-12-08T20:45:23.389355",
       "market_odds": {},
       "confidence": "MEDIUM",
       "bet_recommendation": "No value identified"
@@ -11563,7 +10619,7 @@
       },
       "value_bets": [],
       "market_comparison": {},
-      "generated_at": "2026-12-07T21:47:39.909798",
+      "generated_at": "2026-12-08T20:45:23.396362",
       "market_odds": {},
       "confidence": "HIGH",
       "bet_recommendation": "No value identified"
@@ -11601,7 +10657,7 @@
           },
           {
             "score": "0-0",
-            "probability": 0.1148
+            "probability": 0.1147
           },
           {
             "score": "0-1",
@@ -11681,7 +10737,7 @@
       },
       "value_bets": [],
       "market_comparison": {},
-      "generated_at": "2026-12-07T21:47:39.912598",
+      "generated_at": "2026-12-08T20:45:23.403269",
       "market_odds": {},
       "confidence": "LOW",
       "bet_recommendation": "No value identified"
@@ -11799,7 +10855,7 @@
       },
       "value_bets": [],
       "market_comparison": {},
-      "generated_at": "2026-12-07T21:47:39.915363",
+      "generated_at": "2026-12-08T20:45:23.410228",
       "market_odds": {},
       "confidence": "MEDIUM",
       "bet_recommendation": "No value identified"
@@ -11917,7 +10973,7 @@
       },
       "value_bets": [],
       "market_comparison": {},
-      "generated_at": "2026-12-07T21:47:39.918131",
+      "generated_at": "2026-12-08T20:45:23.417190",
       "market_odds": {},
       "confidence": "MEDIUM",
       "bet_recommendation": "No value identified"
@@ -12035,7 +11091,7 @@
       },
       "value_bets": [],
       "market_comparison": {},
-      "generated_at": "2026-12-07T21:47:39.920929",
+      "generated_at": "2026-12-08T20:45:23.424140",
       "market_odds": {},
       "confidence": "LOW",
       "bet_recommendation": "No value identified"
@@ -12153,7 +11209,7 @@
       },
       "value_bets": [],
       "market_comparison": {},
-      "generated_at": "2026-12-07T21:47:39.923724",
+      "generated_at": "2026-12-08T20:45:23.431118",
       "market_odds": {},
       "confidence": "MEDIUM",
       "bet_recommendation": "No value identified"
@@ -12271,7 +11327,7 @@
       },
       "value_bets": [],
       "market_comparison": {},
-      "generated_at": "2026-12-07T21:47:39.928225",
+      "generated_at": "2026-12-08T20:45:23.438038",
       "market_odds": {},
       "confidence": "LOW",
       "bet_recommendation": "No value identified"
@@ -12389,7 +11445,7 @@
       },
       "value_bets": [],
       "market_comparison": {},
-      "generated_at": "2026-12-07T21:47:39.931689",
+      "generated_at": "2026-12-08T20:45:23.445037",
       "market_odds": {},
       "confidence": "HIGH",
       "bet_recommendation": "No value identified"
@@ -12507,7 +11563,7 @@
       },
       "value_bets": [],
       "market_comparison": {},
-      "generated_at": "2026-12-07T21:47:39.934499",
+      "generated_at": "2026-12-08T20:45:23.452042",
       "market_odds": {},
       "confidence": "MEDIUM",
       "bet_recommendation": "No value identified"
@@ -12625,7 +11681,7 @@
       },
       "value_bets": [],
       "market_comparison": {},
-      "generated_at": "2026-12-07T21:47:39.937324",
+      "generated_at": "2026-12-08T20:45:23.458997",
       "market_odds": {},
       "confidence": "MEDIUM",
       "bet_recommendation": "No value identified"
@@ -12743,7 +11799,7 @@
       },
       "value_bets": [],
       "market_comparison": {},
-      "generated_at": "2026-12-07T21:47:39.940127",
+      "generated_at": "2026-12-08T20:45:23.465909",
       "market_odds": {},
       "confidence": "MEDIUM",
       "bet_recommendation": "No value identified"
@@ -12861,7 +11917,7 @@
       },
       "value_bets": [],
       "market_comparison": {},
-      "generated_at": "2026-12-07T21:47:39.942920",
+      "generated_at": "2026-12-08T20:45:23.472887",
       "market_odds": {},
       "confidence": "MEDIUM",
       "bet_recommendation": "No value identified"
@@ -12979,7 +12035,7 @@
       },
       "value_bets": [],
       "market_comparison": {},
-      "generated_at": "2026-12-07T21:47:39.945747",
+      "generated_at": "2026-12-08T20:45:23.479889",
       "market_odds": {},
       "confidence": "MEDIUM",
       "bet_recommendation": "No value identified"
@@ -13097,7 +12153,7 @@
       },
       "value_bets": [],
       "market_comparison": {},
-      "generated_at": "2026-12-07T21:47:39.948529",
+      "generated_at": "2026-12-08T20:45:23.486818",
       "market_odds": {},
       "confidence": "MEDIUM",
       "bet_recommendation": "No value identified"
@@ -13215,7 +12271,7 @@
       },
       "value_bets": [],
       "market_comparison": {},
-      "generated_at": "2026-12-07T21:47:39.951318",
+      "generated_at": "2026-12-08T20:45:23.498966",
       "market_odds": {},
       "confidence": "HIGH",
       "bet_recommendation": "No value identified"
@@ -13333,7 +12389,7 @@
       },
       "value_bets": [],
       "market_comparison": {},
-      "generated_at": "2026-12-07T21:47:39.954139",
+      "generated_at": "2026-12-08T20:45:23.506700",
       "market_odds": {},
       "confidence": "LOW",
       "bet_recommendation": "No value identified"
@@ -13451,7 +12507,7 @@
       },
       "value_bets": [],
       "market_comparison": {},
-      "generated_at": "2026-12-07T21:47:39.956960",
+      "generated_at": "2026-12-08T20:45:23.513652",
       "market_odds": {},
       "confidence": "MEDIUM",
       "bet_recommendation": "No value identified"
@@ -13541,7 +12597,7 @@
           },
           "1.0": {
             "home_covers": 0.7633,
-            "push": 0.162,
+            "push": 0.1619,
             "away_covers": 0.0747
           },
           "1.5": {
@@ -13569,7 +12625,7 @@
       },
       "value_bets": [],
       "market_comparison": {},
-      "generated_at": "2026-12-07T21:47:39.959807",
+      "generated_at": "2026-12-08T20:45:23.520608",
       "market_odds": {},
       "confidence": "LOW",
       "bet_recommendation": "No value identified"
@@ -13660,15 +12716,15 @@
           "1.0": {
             "home_covers": 0.6718,
             "push": 0.1551,
-            "away_covers": 0.1731
+            "away_covers": 0.1732
           },
           "1.5": {
-            "home_covers": 0.8269,
+            "home_covers": 0.8268,
             "push": 0.0,
-            "away_covers": 0.1731
+            "away_covers": 0.1732
           },
           "2.0": {
-            "home_covers": 0.8269,
+            "home_covers": 0.8268,
             "push": 0.0982,
             "away_covers": 0.0749
           }
@@ -13687,7 +12743,7 @@
       },
       "value_bets": [],
       "market_comparison": {},
-      "generated_at": "2026-12-07T21:47:39.962666",
+      "generated_at": "2026-12-08T20:45:23.527584",
       "market_odds": {},
       "confidence": "MEDIUM",
       "bet_recommendation": "No value identified"
@@ -13805,7 +12861,7 @@
       },
       "value_bets": [],
       "market_comparison": {},
-      "generated_at": "2026-12-07T21:47:39.965444",
+      "generated_at": "2026-12-08T20:45:23.534580",
       "market_odds": {},
       "confidence": "LOW",
       "bet_recommendation": "No value identified"
@@ -13923,7 +12979,7 @@
       },
       "value_bets": [],
       "market_comparison": {},
-      "generated_at": "2026-12-07T21:47:39.968285",
+      "generated_at": "2026-12-08T20:45:23.541665",
       "market_odds": {},
       "confidence": "HIGH",
       "bet_recommendation": "No value identified"
@@ -14041,7 +13097,7 @@
       },
       "value_bets": [],
       "market_comparison": {},
-      "generated_at": "2026-12-07T21:47:39.971093",
+      "generated_at": "2026-12-08T20:45:23.548684",
       "market_odds": {},
       "confidence": "MEDIUM",
       "bet_recommendation": "No value identified"
@@ -14159,7 +13215,7 @@
       },
       "value_bets": [],
       "market_comparison": {},
-      "generated_at": "2026-12-07T21:47:39.973950",
+      "generated_at": "2026-12-08T20:45:23.555721",
       "market_odds": {},
       "confidence": "HIGH",
       "bet_recommendation": "No value identified"
@@ -14277,7 +13333,7 @@
       },
       "value_bets": [],
       "market_comparison": {},
-      "generated_at": "2026-12-07T21:47:39.977100",
+      "generated_at": "2026-12-08T20:45:23.562702",
       "market_odds": {},
       "confidence": "MEDIUM",
       "bet_recommendation": "No value identified"
@@ -14395,7 +13451,7 @@
       },
       "value_bets": [],
       "market_comparison": {},
-      "generated_at": "2026-12-07T21:47:39.979970",
+      "generated_at": "2026-12-08T20:45:23.569763",
       "market_odds": {},
       "confidence": "MEDIUM",
       "bet_recommendation": "No value identified"
@@ -14513,7 +13569,7 @@
       },
       "value_bets": [],
       "market_comparison": {},
-      "generated_at": "2026-12-07T21:47:39.982789",
+      "generated_at": "2026-12-08T20:45:23.576772",
       "market_odds": {},
       "confidence": "MEDIUM",
       "bet_recommendation": "No value identified"
@@ -14631,7 +13687,7 @@
       },
       "value_bets": [],
       "market_comparison": {},
-      "generated_at": "2026-12-07T21:47:39.985592",
+      "generated_at": "2026-12-08T20:45:23.583914",
       "market_odds": {},
       "confidence": "MEDIUM",
       "bet_recommendation": "No value identified"
@@ -14749,7 +13805,7 @@
       },
       "value_bets": [],
       "market_comparison": {},
-      "generated_at": "2026-12-07T21:47:39.988388",
+      "generated_at": "2026-12-08T20:45:23.591142",
       "market_odds": {},
       "confidence": "MEDIUM",
       "bet_recommendation": "No value identified"
@@ -14768,7 +13824,7 @@
       },
       "model": {
         "source": "dixon_coles",
-        "lambda_home": 2.2348,
+        "lambda_home": 2.2349,
         "lambda_away": 1.4907,
         "expected_total": 3.7255,
         "p_home_win": 0.5375,
@@ -14867,7 +13923,7 @@
       },
       "value_bets": [],
       "market_comparison": {},
-      "generated_at": "2026-12-07T21:47:39.991157",
+      "generated_at": "2026-12-08T20:45:23.598391",
       "market_odds": {},
       "confidence": "MEDIUM",
       "bet_recommendation": "No value identified"
@@ -14928,15 +13984,15 @@
           "-2.0": {
             "home_covers": 0.0927,
             "push": 0.1433,
-            "away_covers": 0.7639
+            "away_covers": 0.764
           },
           "-1.5": {
-            "home_covers": 0.2361,
+            "home_covers": 0.236,
             "push": 0.0,
-            "away_covers": 0.7639
+            "away_covers": 0.764
           },
           "-1.0": {
-            "home_covers": 0.2361,
+            "home_covers": 0.236,
             "push": 0.2284,
             "away_covers": 0.5355
           },
@@ -14985,7 +14041,7 @@
       },
       "value_bets": [],
       "market_comparison": {},
-      "generated_at": "2026-12-07T21:47:39.993961",
+      "generated_at": "2026-12-08T20:45:23.605370",
       "market_odds": {},
       "confidence": "MEDIUM",
       "bet_recommendation": "No value identified"
@@ -15103,7 +14159,7 @@
       },
       "value_bets": [],
       "market_comparison": {},
-      "generated_at": "2026-12-07T21:47:39.996753",
+      "generated_at": "2026-12-08T20:45:23.612352",
       "market_odds": {},
       "confidence": "MEDIUM",
       "bet_recommendation": "No value identified"
@@ -15221,7 +14277,7 @@
       },
       "value_bets": [],
       "market_comparison": {},
-      "generated_at": "2026-12-07T21:47:39.999731",
+      "generated_at": "2026-12-08T20:45:23.619200",
       "market_odds": {},
       "confidence": "HIGH",
       "bet_recommendation": "No value identified"
@@ -15339,7 +14395,7 @@
       },
       "value_bets": [],
       "market_comparison": {},
-      "generated_at": "2026-12-07T21:47:40.002528",
+      "generated_at": "2026-12-08T20:45:23.626130",
       "market_odds": {},
       "confidence": "HIGH",
       "bet_recommendation": "No value identified"
@@ -15457,7 +14513,7 @@
       },
       "value_bets": [],
       "market_comparison": {},
-      "generated_at": "2026-12-07T21:47:40.005318",
+      "generated_at": "2026-12-08T20:45:23.633150",
       "market_odds": {},
       "confidence": "LOW",
       "bet_recommendation": "No value identified"
@@ -15575,7 +14631,7 @@
       },
       "value_bets": [],
       "market_comparison": {},
-      "generated_at": "2026-12-07T21:47:40.008640",
+      "generated_at": "2026-12-08T20:45:23.640102",
       "market_odds": {},
       "confidence": "MEDIUM",
       "bet_recommendation": "No value identified"
@@ -15693,7 +14749,7 @@
       },
       "value_bets": [],
       "market_comparison": {},
-      "generated_at": "2026-12-07T21:47:40.011476",
+      "generated_at": "2026-12-08T20:45:23.647076",
       "market_odds": {},
       "confidence": "MEDIUM",
       "bet_recommendation": "No value identified"
@@ -15811,7 +14867,7 @@
       },
       "value_bets": [],
       "market_comparison": {},
-      "generated_at": "2026-12-07T21:47:40.014321",
+      "generated_at": "2026-12-08T20:45:23.654024",
       "market_odds": {},
       "confidence": "MEDIUM",
       "bet_recommendation": "No value identified"
@@ -15929,7 +14985,7 @@
       },
       "value_bets": [],
       "market_comparison": {},
-      "generated_at": "2026-12-07T21:47:40.017128",
+      "generated_at": "2026-12-08T20:45:23.661162",
       "market_odds": {},
       "confidence": "LOW",
       "bet_recommendation": "No value identified"
@@ -16047,7 +15103,7 @@
       },
       "value_bets": [],
       "market_comparison": {},
-      "generated_at": "2026-12-07T21:47:40.019926",
+      "generated_at": "2026-12-08T20:45:23.668094",
       "market_odds": {},
       "confidence": "MEDIUM",
       "bet_recommendation": "No value identified"
@@ -16165,7 +15221,7 @@
       },
       "value_bets": [],
       "market_comparison": {},
-      "generated_at": "2026-12-07T21:47:40.022785",
+      "generated_at": "2026-12-08T20:45:23.675194",
       "market_odds": {},
       "confidence": "LOW",
       "bet_recommendation": "No value identified"
@@ -16283,7 +15339,7 @@
       },
       "value_bets": [],
       "market_comparison": {},
-      "generated_at": "2026-12-07T21:47:40.025605",
+      "generated_at": "2026-12-08T20:45:23.682335",
       "market_odds": {},
       "confidence": "MEDIUM",
       "bet_recommendation": "No value identified"
@@ -16302,7 +15358,7 @@
       },
       "model": {
         "source": "dixon_coles",
-        "lambda_home": 1.3593,
+        "lambda_home": 1.3594,
         "lambda_away": 0.614,
         "expected_total": 1.9734,
         "p_home_win": 0.5412,
@@ -16401,7 +15457,7 @@
       },
       "value_bets": [],
       "market_comparison": {},
-      "generated_at": "2026-12-07T21:47:40.028391",
+      "generated_at": "2026-12-08T20:45:23.689398",
       "market_odds": {},
       "confidence": "MEDIUM",
       "bet_recommendation": "No value identified"
@@ -16519,7 +15575,7 @@
       },
       "value_bets": [],
       "market_comparison": {},
-      "generated_at": "2026-12-07T21:47:40.031191",
+      "generated_at": "2026-12-08T20:45:23.696482",
       "market_odds": {},
       "confidence": "MEDIUM",
       "bet_recommendation": "No value identified"
@@ -16543,7 +15599,7 @@
         "expected_total": 3.3163,
         "p_home_win": 0.2992,
         "p_draw": 0.2407,
-        "p_away_win": 0.4601,
+        "p_away_win": 0.46,
         "p_over_2_5": 0.6436,
         "p_under_2_5": 0.3564,
         "p_over_3_5": 0.4228,
@@ -16600,15 +15656,15 @@
           "0.0": {
             "home_covers": 0.2992,
             "push": 0.2407,
-            "away_covers": 0.4601
+            "away_covers": 0.46
           },
           "0.5": {
-            "home_covers": 0.5399,
+            "home_covers": 0.54,
             "push": 0.0,
-            "away_covers": 0.4601
+            "away_covers": 0.46
           },
           "1.0": {
-            "home_covers": 0.5399,
+            "home_covers": 0.54,
             "push": 0.2027,
             "away_covers": 0.2573
           },
@@ -16631,13 +15687,13 @@
         "away_win_american": 117,
         "home_win_decimal": 3.342,
         "draw_decimal": 4.155,
-        "away_win_decimal": 2.173,
+        "away_win_decimal": 2.174,
         "over_2_5_decimal": 1.554,
         "under_2_5_decimal": 2.806
       },
       "value_bets": [],
       "market_comparison": {},
-      "generated_at": "2026-12-07T21:47:40.034003",
+      "generated_at": "2026-12-08T20:45:23.703510",
       "market_odds": {},
       "confidence": "MEDIUM",
       "bet_recommendation": "No value identified"
@@ -16755,7 +15811,7 @@
       },
       "value_bets": [],
       "market_comparison": {},
-      "generated_at": "2026-12-07T21:47:40.036804",
+      "generated_at": "2026-12-08T20:45:23.710495",
       "market_odds": {},
       "confidence": "LOW",
       "bet_recommendation": "No value identified"
@@ -16873,7 +15929,7 @@
       },
       "value_bets": [],
       "market_comparison": {},
-      "generated_at": "2026-12-07T21:47:40.039592",
+      "generated_at": "2026-12-08T20:45:23.717491",
       "market_odds": {},
       "confidence": "LOW",
       "bet_recommendation": "No value identified"
@@ -16991,7 +16047,7 @@
       },
       "value_bets": [],
       "market_comparison": {},
-      "generated_at": "2026-12-07T21:47:40.042401",
+      "generated_at": "2026-12-08T20:45:23.724668",
       "market_odds": {},
       "confidence": "LOW",
       "bet_recommendation": "No value identified"
@@ -17109,7 +16165,7 @@
       },
       "value_bets": [],
       "market_comparison": {},
-      "generated_at": "2026-12-07T21:47:40.045222",
+      "generated_at": "2026-12-08T20:45:23.731616",
       "market_odds": {},
       "confidence": "MEDIUM",
       "bet_recommendation": "No value identified"
@@ -17227,7 +16283,7 @@
       },
       "value_bets": [],
       "market_comparison": {},
-      "generated_at": "2026-12-07T21:47:40.048059",
+      "generated_at": "2026-12-08T20:45:23.738610",
       "market_odds": {},
       "confidence": "MEDIUM",
       "bet_recommendation": "No value identified"
@@ -17345,7 +16401,7 @@
       },
       "value_bets": [],
       "market_comparison": {},
-      "generated_at": "2026-12-07T21:47:40.050864",
+      "generated_at": "2026-12-08T20:45:23.745611",
       "market_odds": {},
       "confidence": "HIGH",
       "bet_recommendation": "No value identified"
@@ -17463,7 +16519,7 @@
       },
       "value_bets": [],
       "market_comparison": {},
-      "generated_at": "2026-12-07T21:47:40.053649",
+      "generated_at": "2026-12-08T20:45:23.752576",
       "market_odds": {},
       "confidence": "MEDIUM",
       "bet_recommendation": "No value identified"
@@ -17581,7 +16637,7 @@
       },
       "value_bets": [],
       "market_comparison": {},
-      "generated_at": "2026-12-07T21:47:40.056418",
+      "generated_at": "2026-12-08T20:45:23.759613",
       "market_odds": {},
       "confidence": "LOW",
       "bet_recommendation": "No value identified"
@@ -17699,7 +16755,7 @@
       },
       "value_bets": [],
       "market_comparison": {},
-      "generated_at": "2026-12-07T21:47:40.059226",
+      "generated_at": "2026-12-08T20:45:23.766627",
       "market_odds": {},
       "confidence": "MEDIUM",
       "bet_recommendation": "No value identified"
@@ -17817,7 +16873,7 @@
       },
       "value_bets": [],
       "market_comparison": {},
-      "generated_at": "2026-12-07T21:47:40.062053",
+      "generated_at": "2026-12-08T20:45:23.773607",
       "market_odds": {},
       "confidence": "LOW",
       "bet_recommendation": "No value identified"
@@ -17935,7 +16991,7 @@
       },
       "value_bets": [],
       "market_comparison": {},
-      "generated_at": "2026-12-07T21:47:40.064915",
+      "generated_at": "2026-12-08T20:45:23.780612",
       "market_odds": {},
       "confidence": "MEDIUM",
       "bet_recommendation": "No value identified"
@@ -17960,8 +17016,8 @@
         "p_home_win": 0.4677,
         "p_draw": 0.2501,
         "p_away_win": 0.2822,
-        "p_over_2_5": 0.5945,
-        "p_under_2_5": 0.4055,
+        "p_over_2_5": 0.5946,
+        "p_under_2_5": 0.4054,
         "p_over_3_5": 0.3706,
         "p_btts": 0.6156,
         "p_no_btts": 0.3844,
@@ -18049,11 +17105,11 @@
         "draw_decimal": 3.998,
         "away_win_decimal": 3.544,
         "over_2_5_decimal": 1.682,
-        "under_2_5_decimal": 2.466
+        "under_2_5_decimal": 2.467
       },
       "value_bets": [],
       "market_comparison": {},
-      "generated_at": "2026-12-07T21:47:40.067739",
+      "generated_at": "2026-12-08T20:45:23.787711",
       "market_odds": {},
       "confidence": "MEDIUM",
       "bet_recommendation": "No value identified"
@@ -18171,7 +17227,7 @@
       },
       "value_bets": [],
       "market_comparison": {},
-      "generated_at": "2026-12-07T21:47:40.070585",
+      "generated_at": "2026-12-08T20:45:23.794737",
       "market_odds": {},
       "confidence": "HIGH",
       "bet_recommendation": "No value identified"
@@ -18289,7 +17345,7 @@
       },
       "value_bets": [],
       "market_comparison": {},
-      "generated_at": "2026-12-07T21:47:40.073411",
+      "generated_at": "2026-12-08T20:45:23.801770",
       "market_odds": {},
       "confidence": "MEDIUM",
       "bet_recommendation": "No value identified"
@@ -18407,7 +17463,7 @@
       },
       "value_bets": [],
       "market_comparison": {},
-      "generated_at": "2026-12-07T21:47:40.076229",
+      "generated_at": "2026-12-08T20:45:23.808693",
       "market_odds": {},
       "confidence": "MEDIUM",
       "bet_recommendation": "No value identified"
@@ -18525,7 +17581,7 @@
       },
       "value_bets": [],
       "market_comparison": {},
-      "generated_at": "2026-12-07T21:47:40.079074",
+      "generated_at": "2026-12-08T20:45:23.815701",
       "market_odds": {},
       "confidence": "MEDIUM",
       "bet_recommendation": "No value identified"
@@ -18643,7 +17699,7 @@
       },
       "value_bets": [],
       "market_comparison": {},
-      "generated_at": "2026-12-07T21:47:40.081902",
+      "generated_at": "2026-12-08T20:45:23.822631",
       "market_odds": {},
       "confidence": "MEDIUM",
       "bet_recommendation": "No value identified"
@@ -18662,7 +17718,7 @@
       },
       "model": {
         "source": "dixon_coles",
-        "lambda_home": 2.222,
+        "lambda_home": 2.2221,
         "lambda_away": 1.2226,
         "expected_total": 3.4447,
         "p_home_win": 0.5925,
@@ -18761,7 +17817,7 @@
       },
       "value_bets": [],
       "market_comparison": {},
-      "generated_at": "2026-12-07T21:47:40.084765",
+      "generated_at": "2026-12-08T20:45:23.829663",
       "market_odds": {},
       "confidence": "MEDIUM",
       "bet_recommendation": "No value identified"
@@ -18879,7 +17935,7 @@
       },
       "value_bets": [],
       "market_comparison": {},
-      "generated_at": "2026-12-07T21:47:40.087606",
+      "generated_at": "2026-12-08T20:45:23.836658",
       "market_odds": {},
       "confidence": "HIGH",
       "bet_recommendation": "No value identified"
@@ -18997,7 +18053,7 @@
       },
       "value_bets": [],
       "market_comparison": {},
-      "generated_at": "2026-12-07T21:47:40.090432",
+      "generated_at": "2026-12-08T20:45:23.843703",
       "market_odds": {},
       "confidence": "MEDIUM",
       "bet_recommendation": "No value identified"
@@ -19115,7 +18171,7 @@
       },
       "value_bets": [],
       "market_comparison": {},
-      "generated_at": "2026-12-07T21:47:40.093300",
+      "generated_at": "2026-12-08T20:45:23.850685",
       "market_odds": {},
       "confidence": "LOW",
       "bet_recommendation": "No value identified"
@@ -19233,7 +18289,7 @@
       },
       "value_bets": [],
       "market_comparison": {},
-      "generated_at": "2026-12-07T21:47:40.096122",
+      "generated_at": "2026-12-08T20:45:23.857611",
       "market_odds": {},
       "confidence": "MEDIUM",
       "bet_recommendation": "No value identified"
@@ -19351,7 +18407,7 @@
       },
       "value_bets": [],
       "market_comparison": {},
-      "generated_at": "2026-12-07T21:47:40.098961",
+      "generated_at": "2026-12-08T20:45:23.864605",
       "market_odds": {},
       "confidence": "LOW",
       "bet_recommendation": "No value identified"
@@ -19469,7 +18525,7 @@
       },
       "value_bets": [],
       "market_comparison": {},
-      "generated_at": "2026-12-07T21:47:40.101814",
+      "generated_at": "2026-12-08T20:45:23.871591",
       "market_odds": {},
       "confidence": "LOW",
       "bet_recommendation": "No value identified"
@@ -19587,7 +18643,7 @@
       },
       "value_bets": [],
       "market_comparison": {},
-      "generated_at": "2026-12-07T21:47:40.104651",
+      "generated_at": "2026-12-08T20:45:23.878824",
       "market_odds": {},
       "confidence": "MEDIUM",
       "bet_recommendation": "No value identified"
@@ -19705,7 +18761,7 @@
       },
       "value_bets": [],
       "market_comparison": {},
-      "generated_at": "2026-12-07T21:47:40.107476",
+      "generated_at": "2026-12-08T20:45:23.886262",
       "market_odds": {},
       "confidence": "LOW",
       "bet_recommendation": "No value identified"
@@ -19823,7 +18879,7 @@
       },
       "value_bets": [],
       "market_comparison": {},
-      "generated_at": "2026-12-07T21:47:40.110340",
+      "generated_at": "2026-12-08T20:45:23.893459",
       "market_odds": {},
       "confidence": "LOW",
       "bet_recommendation": "No value identified"
@@ -19941,7 +18997,7 @@
       },
       "value_bets": [],
       "market_comparison": {},
-      "generated_at": "2026-12-07T21:47:40.113183",
+      "generated_at": "2026-12-08T20:45:23.900533",
       "market_odds": {},
       "confidence": "LOW",
       "bet_recommendation": "No value identified"
@@ -20059,7 +19115,7 @@
       },
       "value_bets": [],
       "market_comparison": {},
-      "generated_at": "2026-12-07T21:47:40.116006",
+      "generated_at": "2026-12-08T20:45:23.907573",
       "market_odds": {},
       "confidence": "MEDIUM",
       "bet_recommendation": "No value identified"
@@ -20177,7 +19233,7 @@
       },
       "value_bets": [],
       "market_comparison": {},
-      "generated_at": "2026-12-07T21:47:40.118875",
+      "generated_at": "2026-12-08T20:45:23.914565",
       "market_odds": {},
       "confidence": "MEDIUM",
       "bet_recommendation": "No value identified"
@@ -20295,7 +19351,7 @@
       },
       "value_bets": [],
       "market_comparison": {},
-      "generated_at": "2026-12-07T21:47:40.121712",
+      "generated_at": "2026-12-08T20:45:23.921533",
       "market_odds": {},
       "confidence": "MEDIUM",
       "bet_recommendation": "No value identified"
@@ -20413,7 +19469,7 @@
       },
       "value_bets": [],
       "market_comparison": {},
-      "generated_at": "2026-12-07T21:47:40.124530",
+      "generated_at": "2026-12-08T20:45:23.928490",
       "market_odds": {},
       "confidence": "MEDIUM",
       "bet_recommendation": "No value identified"
@@ -20531,7 +19587,7 @@
       },
       "value_bets": [],
       "market_comparison": {},
-      "generated_at": "2026-12-07T21:47:40.127375",
+      "generated_at": "2026-12-08T20:45:23.935517",
       "market_odds": {},
       "confidence": "MEDIUM",
       "bet_recommendation": "No value identified"
@@ -20649,7 +19705,7 @@
       },
       "value_bets": [],
       "market_comparison": {},
-      "generated_at": "2026-12-07T21:47:40.130225",
+      "generated_at": "2026-12-08T20:45:23.942452",
       "market_odds": {},
       "confidence": "LOW",
       "bet_recommendation": "No value identified"
@@ -20767,7 +19823,7 @@
       },
       "value_bets": [],
       "market_comparison": {},
-      "generated_at": "2026-12-07T21:47:40.133087",
+      "generated_at": "2026-12-08T20:45:23.949423",
       "market_odds": {},
       "confidence": "HIGH",
       "bet_recommendation": "No value identified"
@@ -20885,7 +19941,7 @@
       },
       "value_bets": [],
       "market_comparison": {},
-      "generated_at": "2026-12-07T21:47:40.135908",
+      "generated_at": "2026-12-08T20:45:23.956414",
       "market_odds": {},
       "confidence": "MEDIUM",
       "bet_recommendation": "No value identified"
@@ -21003,7 +20059,7 @@
       },
       "value_bets": [],
       "market_comparison": {},
-      "generated_at": "2026-12-07T21:47:40.138712",
+      "generated_at": "2026-12-08T20:45:23.963297",
       "market_odds": {},
       "confidence": "LOW",
       "bet_recommendation": "No value identified"
@@ -21121,7 +20177,7 @@
       },
       "value_bets": [],
       "market_comparison": {},
-      "generated_at": "2026-12-07T21:47:40.141528",
+      "generated_at": "2026-12-08T20:45:23.970215",
       "market_odds": {},
       "confidence": "LOW",
       "bet_recommendation": "No value identified"
@@ -21222,7 +20278,7 @@
           "2.0": {
             "home_covers": 0.7444,
             "push": 0.1512,
-            "away_covers": 0.1044
+            "away_covers": 0.1045
           }
         },
         "provisional_teams": []
@@ -21239,7 +20295,7 @@
       },
       "value_bets": [],
       "market_comparison": {},
-      "generated_at": "2026-12-07T21:47:40.144359",
+      "generated_at": "2026-12-08T20:45:23.977197",
       "market_odds": {},
       "confidence": "MEDIUM",
       "bet_recommendation": "No value identified"
@@ -21357,7 +20413,7 @@
       },
       "value_bets": [],
       "market_comparison": {},
-      "generated_at": "2026-12-07T21:47:40.147183",
+      "generated_at": "2026-12-08T20:45:23.984135",
       "market_odds": {},
       "confidence": "MEDIUM",
       "bet_recommendation": "No value identified"
@@ -21376,7 +20432,7 @@
       },
       "model": {
         "source": "dixon_coles",
-        "lambda_home": 1.9092,
+        "lambda_home": 1.9093,
         "lambda_away": 0.893,
         "expected_total": 2.8023,
         "p_home_win": 0.6039,
@@ -21475,7 +20531,7 @@
       },
       "value_bets": [],
       "market_comparison": {},
-      "generated_at": "2026-12-07T21:47:40.150007",
+      "generated_at": "2026-12-08T20:45:23.991145",
       "market_odds": {},
       "confidence": "HIGH",
       "bet_recommendation": "No value identified"
@@ -21593,7 +20649,7 @@
       },
       "value_bets": [],
       "market_comparison": {},
-      "generated_at": "2026-12-07T21:47:40.152870",
+      "generated_at": "2026-12-08T20:45:23.998113",
       "market_odds": {},
       "confidence": "MEDIUM",
       "bet_recommendation": "No value identified"
@@ -21711,7 +20767,7 @@
       },
       "value_bets": [],
       "market_comparison": {},
-      "generated_at": "2026-12-07T21:47:40.155756",
+      "generated_at": "2026-12-08T20:45:24.005072",
       "market_odds": {},
       "confidence": "MEDIUM",
       "bet_recommendation": "No value identified"
@@ -21829,7 +20885,7 @@
       },
       "value_bets": [],
       "market_comparison": {},
-      "generated_at": "2026-12-07T21:47:40.158587",
+      "generated_at": "2026-12-08T20:45:24.012042",
       "market_odds": {},
       "confidence": "MEDIUM",
       "bet_recommendation": "No value identified"
@@ -21947,7 +21003,7 @@
       },
       "value_bets": [],
       "market_comparison": {},
-      "generated_at": "2026-12-07T21:47:40.161405",
+      "generated_at": "2026-12-08T20:45:24.018968",
       "market_odds": {},
       "confidence": "LOW",
       "bet_recommendation": "No value identified"
@@ -22065,7 +21121,7 @@
       },
       "value_bets": [],
       "market_comparison": {},
-      "generated_at": "2026-12-07T21:47:40.164304",
+      "generated_at": "2026-12-08T20:45:24.025883",
       "market_odds": {},
       "confidence": "LOW",
       "bet_recommendation": "No value identified"
@@ -22183,7 +21239,7 @@
       },
       "value_bets": [],
       "market_comparison": {},
-      "generated_at": "2026-12-07T21:47:40.167121",
+      "generated_at": "2026-12-08T20:45:24.032902",
       "market_odds": {},
       "confidence": "LOW",
       "bet_recommendation": "No value identified"
@@ -22301,7 +21357,7 @@
       },
       "value_bets": [],
       "market_comparison": {},
-      "generated_at": "2026-12-07T21:47:40.169935",
+      "generated_at": "2026-12-08T20:45:24.039869",
       "market_odds": {},
       "confidence": "HIGH",
       "bet_recommendation": "No value identified"
@@ -22419,7 +21475,7 @@
       },
       "value_bets": [],
       "market_comparison": {},
-      "generated_at": "2026-12-07T21:47:40.172813",
+      "generated_at": "2026-12-08T20:45:24.046899",
       "market_odds": {},
       "confidence": "HIGH",
       "bet_recommendation": "No value identified"
@@ -22537,7 +21593,7 @@
       },
       "value_bets": [],
       "market_comparison": {},
-      "generated_at": "2026-12-07T21:47:40.175636",
+      "generated_at": "2026-12-08T20:45:24.054071",
       "market_odds": {},
       "confidence": "MEDIUM",
       "bet_recommendation": "No value identified"
@@ -22655,7 +21711,7 @@
       },
       "value_bets": [],
       "market_comparison": {},
-      "generated_at": "2026-12-07T21:47:40.178432",
+      "generated_at": "2026-12-08T20:45:24.061084",
       "market_odds": {},
       "confidence": "LOW",
       "bet_recommendation": "No value identified"
@@ -22773,7 +21829,7 @@
       },
       "value_bets": [],
       "market_comparison": {},
-      "generated_at": "2026-12-07T21:47:40.181233",
+      "generated_at": "2026-12-08T20:45:24.068109",
       "market_odds": {},
       "confidence": "LOW",
       "bet_recommendation": "No value identified"
@@ -22891,7 +21947,7 @@
       },
       "value_bets": [],
       "market_comparison": {},
-      "generated_at": "2026-12-07T21:47:40.184127",
+      "generated_at": "2026-12-08T20:45:24.075138",
       "market_odds": {},
       "confidence": "MEDIUM",
       "bet_recommendation": "No value identified"
@@ -23009,7 +22065,7 @@
       },
       "value_bets": [],
       "market_comparison": {},
-      "generated_at": "2026-12-07T21:47:40.186933",
+      "generated_at": "2026-12-08T20:45:24.082126",
       "market_odds": {},
       "confidence": "HIGH",
       "bet_recommendation": "No value identified"
@@ -23127,7 +22183,7 @@
       },
       "value_bets": [],
       "market_comparison": {},
-      "generated_at": "2026-12-07T21:47:40.189739",
+      "generated_at": "2026-12-08T20:45:24.089193",
       "market_odds": {},
       "confidence": "HIGH",
       "bet_recommendation": "No value identified"
@@ -23151,7 +22207,7 @@
         "expected_total": 2.5651,
         "p_home_win": 0.4583,
         "p_draw": 0.2781,
-        "p_away_win": 0.2635,
+        "p_away_win": 0.2636,
         "p_over_2_5": 0.4727,
         "p_under_2_5": 0.5273,
         "p_over_3_5": 0.2563,
@@ -23208,15 +22264,15 @@
           "0.0": {
             "home_covers": 0.4583,
             "push": 0.2781,
-            "away_covers": 0.2635
+            "away_covers": 0.2636
           },
           "0.5": {
-            "home_covers": 0.7365,
+            "home_covers": 0.7364,
             "push": 0.0,
-            "away_covers": 0.2635
+            "away_covers": 0.2636
           },
           "1.0": {
-            "home_covers": 0.7365,
+            "home_covers": 0.7364,
             "push": 0.1596,
             "away_covers": 0.104
           },
@@ -23236,16 +22292,16 @@
       "fair_odds": {
         "home_win_american": 118,
         "draw_american": 260,
-        "away_win_american": 280,
+        "away_win_american": 279,
         "home_win_decimal": 2.182,
         "draw_decimal": 3.596,
-        "away_win_decimal": 3.795,
+        "away_win_decimal": 3.794,
         "over_2_5_decimal": 2.116,
         "under_2_5_decimal": 1.896
       },
       "value_bets": [],
       "market_comparison": {},
-      "generated_at": "2026-12-07T21:47:40.192578",
+      "generated_at": "2026-12-08T20:45:24.096341",
       "market_odds": {},
       "confidence": "MEDIUM",
       "bet_recommendation": "No value identified"
@@ -23267,7 +22323,7 @@
         "lambda_home": 2.6317,
         "lambda_away": 1.5548,
         "expected_total": 4.1865,
-        "p_home_win": 0.5999,
+        "p_home_win": 0.6,
         "p_draw": 0.1894,
         "p_away_win": 0.2107,
         "p_over_2_5": 0.7867,
@@ -23316,15 +22372,15 @@
           "-1.0": {
             "home_covers": 0.4024,
             "push": 0.1975,
-            "away_covers": 0.4001
+            "away_covers": 0.4
           },
           "-0.5": {
-            "home_covers": 0.5999,
+            "home_covers": 0.6,
             "push": 0.0,
-            "away_covers": 0.4001
+            "away_covers": 0.4
           },
           "0.0": {
-            "home_covers": 0.5999,
+            "home_covers": 0.6,
             "push": 0.1894,
             "away_covers": 0.2107
           },
@@ -23363,7 +22419,7 @@
       },
       "value_bets": [],
       "market_comparison": {},
-      "generated_at": "2026-12-07T21:47:40.195389",
+      "generated_at": "2026-12-08T20:45:24.103350",
       "market_odds": {},
       "confidence": "MEDIUM",
       "bet_recommendation": "No value identified"
@@ -23481,7 +22537,7 @@
       },
       "value_bets": [],
       "market_comparison": {},
-      "generated_at": "2026-12-07T21:47:40.198210",
+      "generated_at": "2026-12-08T20:45:24.110266",
       "market_odds": {},
       "confidence": "HIGH",
       "bet_recommendation": "No value identified"
@@ -23599,7 +22655,7 @@
       },
       "value_bets": [],
       "market_comparison": {},
-      "generated_at": "2026-12-07T21:47:40.201012",
+      "generated_at": "2026-12-08T20:45:24.117264",
       "market_odds": {},
       "confidence": "MEDIUM",
       "bet_recommendation": "No value identified"
@@ -23717,7 +22773,7 @@
       },
       "value_bets": [],
       "market_comparison": {},
-      "generated_at": "2026-12-07T21:47:40.203809",
+      "generated_at": "2026-12-08T20:45:24.124235",
       "market_odds": {},
       "confidence": "MEDIUM",
       "bet_recommendation": "No value identified"
@@ -23835,7 +22891,7 @@
       },
       "value_bets": [],
       "market_comparison": {},
-      "generated_at": "2026-12-07T21:47:40.206649",
+      "generated_at": "2026-12-08T20:45:24.131171",
       "market_odds": {},
       "confidence": "LOW",
       "bet_recommendation": "No value identified"
@@ -23869,7 +22925,7 @@
         "top_scorelines": [
           {
             "score": "1-1",
-            "probability": 0.1366
+            "probability": 0.1365
           },
           {
             "score": "1-0",
@@ -23953,7 +23009,7 @@
       },
       "value_bets": [],
       "market_comparison": {},
-      "generated_at": "2026-12-07T21:47:40.209426",
+      "generated_at": "2026-12-08T20:45:24.138128",
       "market_odds": {},
       "confidence": "LOW",
       "bet_recommendation": "No value identified"
@@ -24071,7 +23127,7 @@
       },
       "value_bets": [],
       "market_comparison": {},
-      "generated_at": "2026-12-07T21:47:40.212205",
+      "generated_at": "2026-12-08T20:45:24.145121",
       "market_odds": {},
       "confidence": "MEDIUM",
       "bet_recommendation": "No value identified"
@@ -24189,7 +23245,7 @@
       },
       "value_bets": [],
       "market_comparison": {},
-      "generated_at": "2026-12-07T21:47:40.215002",
+      "generated_at": "2026-12-08T20:45:24.152095",
       "market_odds": {},
       "confidence": "LOW",
       "bet_recommendation": "No value identified"
@@ -24209,7 +23265,7 @@
       "model": {
         "source": "dixon_coles",
         "lambda_home": 1.305,
-        "lambda_away": 1.3142,
+        "lambda_away": 1.3143,
         "expected_total": 2.6192,
         "p_home_win": 0.3568,
         "p_draw": 0.282,
@@ -24307,7 +23363,7 @@
       },
       "value_bets": [],
       "market_comparison": {},
-      "generated_at": "2026-12-07T21:47:40.217787",
+      "generated_at": "2026-12-08T20:45:24.159128",
       "market_odds": {},
       "confidence": "LOW",
       "bet_recommendation": "No value identified"
@@ -24328,7 +23384,7 @@
         "source": "dixon_coles",
         "lambda_home": 1.008,
         "lambda_away": 1.0556,
-        "expected_total": 2.0636,
+        "expected_total": 2.0637,
         "p_home_win": 0.326,
         "p_draw": 0.3234,
         "p_away_win": 0.3506,
@@ -24425,7 +23481,7 @@
       },
       "value_bets": [],
       "market_comparison": {},
-      "generated_at": "2026-12-07T21:47:40.220583",
+      "generated_at": "2026-12-08T20:45:24.166171",
       "market_odds": {},
       "confidence": "LOW",
       "bet_recommendation": "No value identified"
@@ -24543,7 +23599,7 @@
       },
       "value_bets": [],
       "market_comparison": {},
-      "generated_at": "2026-12-07T21:47:40.223375",
+      "generated_at": "2026-12-08T20:45:24.173198",
       "market_odds": {},
       "confidence": "LOW",
       "bet_recommendation": "No value identified"
@@ -24661,7 +23717,7 @@
       },
       "value_bets": [],
       "market_comparison": {},
-      "generated_at": "2026-12-07T21:47:40.226170",
+      "generated_at": "2026-12-08T20:45:24.180231",
       "market_odds": {},
       "confidence": "MEDIUM",
       "bet_recommendation": "No value identified"
@@ -24779,7 +23835,7 @@
       },
       "value_bets": [],
       "market_comparison": {},
-      "generated_at": "2026-12-07T21:47:40.229050",
+      "generated_at": "2026-12-08T20:45:24.187342",
       "market_odds": {},
       "confidence": "MEDIUM",
       "bet_recommendation": "No value identified"
@@ -24897,7 +23953,7 @@
       },
       "value_bets": [],
       "market_comparison": {},
-      "generated_at": "2026-12-07T21:47:40.231877",
+      "generated_at": "2026-12-08T20:45:24.194428",
       "market_odds": {},
       "confidence": "LOW",
       "bet_recommendation": "No value identified"
@@ -25015,7 +24071,7 @@
       },
       "value_bets": [],
       "market_comparison": {},
-      "generated_at": "2026-12-07T21:47:40.234685",
+      "generated_at": "2026-12-08T20:45:24.201462",
       "market_odds": {},
       "confidence": "MEDIUM",
       "bet_recommendation": "No value identified"
@@ -25133,7 +24189,7 @@
       },
       "value_bets": [],
       "market_comparison": {},
-      "generated_at": "2026-12-07T21:47:40.237470",
+      "generated_at": "2026-12-08T20:45:24.208500",
       "market_odds": {},
       "confidence": "MEDIUM",
       "bet_recommendation": "No value identified"
@@ -25251,7 +24307,7 @@
       },
       "value_bets": [],
       "market_comparison": {},
-      "generated_at": "2026-12-07T21:47:40.240268",
+      "generated_at": "2026-12-08T20:45:24.215547",
       "market_odds": {},
       "confidence": "MEDIUM",
       "bet_recommendation": "No value identified"
@@ -25272,7 +24328,7 @@
         "source": "dixon_coles",
         "lambda_home": 1.9262,
         "lambda_away": 2.0371,
-        "expected_total": 3.9633,
+        "expected_total": 3.9634,
         "p_home_win": 0.3688,
         "p_draw": 0.2197,
         "p_away_win": 0.4115,
@@ -25369,7 +24425,7 @@
       },
       "value_bets": [],
       "market_comparison": {},
-      "generated_at": "2026-12-07T21:47:40.243060",
+      "generated_at": "2026-12-08T20:45:24.222663",
       "market_odds": {},
       "confidence": "LOW",
       "bet_recommendation": "No value identified"
@@ -25388,7 +24444,7 @@
       },
       "model": {
         "source": "dixon_coles",
-        "lambda_home": 2.7964,
+        "lambda_home": 2.7965,
         "lambda_away": 0.4588,
         "expected_total": 3.2552,
         "p_home_win": 0.8498,
@@ -25487,7 +24543,7 @@
       },
       "value_bets": [],
       "market_comparison": {},
-      "generated_at": "2026-12-07T21:47:40.247532",
+      "generated_at": "2026-12-08T20:45:24.229755",
       "market_odds": {},
       "confidence": "HIGH",
       "bet_recommendation": "No value identified"
@@ -25506,7 +24562,7 @@
       },
       "model": {
         "source": "dixon_coles",
-        "lambda_home": 1.8313,
+        "lambda_home": 1.8314,
         "lambda_away": 0.9853,
         "expected_total": 2.8167,
         "p_home_win": 0.5637,
@@ -25605,7 +24661,7 @@
       },
       "value_bets": [],
       "market_comparison": {},
-      "generated_at": "2026-12-07T21:47:40.250994",
+      "generated_at": "2026-12-08T20:45:24.236738",
       "market_odds": {},
       "confidence": "MEDIUM",
       "bet_recommendation": "No value identified"
@@ -25723,7 +24779,7 @@
       },
       "value_bets": [],
       "market_comparison": {},
-      "generated_at": "2026-12-07T21:47:40.253810",
+      "generated_at": "2026-12-08T20:45:24.243819",
       "market_odds": {},
       "confidence": "HIGH",
       "bet_recommendation": "No value identified"
@@ -25841,7 +24897,7 @@
       },
       "value_bets": [],
       "market_comparison": {},
-      "generated_at": "2026-12-07T21:47:40.256622",
+      "generated_at": "2026-12-08T20:45:24.250807",
       "market_odds": {},
       "confidence": "LOW",
       "bet_recommendation": "No value identified"
@@ -25862,7 +24918,7 @@
         "source": "dixon_coles",
         "lambda_home": 1.485,
         "lambda_away": 0.6754,
-        "expected_total": 2.1603,
+        "expected_total": 2.1604,
         "p_home_win": 0.5585,
         "p_draw": 0.2812,
         "p_away_win": 0.1603,
@@ -25900,7 +24956,7 @@
         ],
         "asian_handicap": {
           "-2.0": {
-            "home_covers": 0.1193,
+            "home_covers": 0.1194,
             "push": 0.1753,
             "away_covers": 0.7053
           },
@@ -25959,7 +25015,7 @@
       },
       "value_bets": [],
       "market_comparison": {},
-      "generated_at": "2026-12-07T21:47:40.259425",
+      "generated_at": "2026-12-08T20:45:24.257852",
       "market_odds": {},
       "confidence": "MEDIUM",
       "bet_recommendation": "No value identified"
@@ -26077,7 +25133,7 @@
       },
       "value_bets": [],
       "market_comparison": {},
-      "generated_at": "2026-12-07T21:47:40.262230",
+      "generated_at": "2026-12-08T20:45:24.264786",
       "market_odds": {},
       "confidence": "LOW",
       "bet_recommendation": "No value identified"
@@ -26195,7 +25251,7 @@
       },
       "value_bets": [],
       "market_comparison": {},
-      "generated_at": "2026-12-07T21:47:40.265014",
+      "generated_at": "2026-12-08T20:45:24.271760",
       "market_odds": {},
       "confidence": "LOW",
       "bet_recommendation": "No value identified"
@@ -26313,7 +25369,7 @@
       },
       "value_bets": [],
       "market_comparison": {},
-      "generated_at": "2026-12-07T21:47:40.267811",
+      "generated_at": "2026-12-08T20:45:24.278709",
       "market_odds": {},
       "confidence": "MEDIUM",
       "bet_recommendation": "No value identified"
@@ -26334,7 +25390,7 @@
         "source": "dixon_coles",
         "lambda_home": 1.2503,
         "lambda_away": 1.2292,
-        "expected_total": 2.4795,
+        "expected_total": 2.4794,
         "p_home_win": 0.3594,
         "p_draw": 0.2912,
         "p_away_win": 0.3494,
@@ -26431,7 +25487,7 @@
       },
       "value_bets": [],
       "market_comparison": {},
-      "generated_at": "2026-12-07T21:47:40.270616",
+      "generated_at": "2026-12-08T20:45:24.290621",
       "market_odds": {},
       "confidence": "LOW",
       "bet_recommendation": "No value identified"
@@ -26452,7 +25508,7 @@
         "source": "dixon_coles",
         "lambda_home": 1.2986,
         "lambda_away": 1.69,
-        "expected_total": 2.9885,
+        "expected_total": 2.9886,
         "p_home_win": 0.2866,
         "p_draw": 0.2556,
         "p_away_win": 0.4578,
@@ -26549,7 +25605,7 @@
       },
       "value_bets": [],
       "market_comparison": {},
-      "generated_at": "2026-12-07T21:47:40.273398",
+      "generated_at": "2026-12-08T20:45:24.297761",
       "market_odds": {},
       "confidence": "MEDIUM",
       "bet_recommendation": "No value identified"
@@ -26667,7 +25723,7 @@
       },
       "value_bets": [],
       "market_comparison": {},
-      "generated_at": "2026-12-07T21:47:40.276185",
+      "generated_at": "2026-12-08T20:45:24.304809",
       "market_odds": {},
       "confidence": "MEDIUM",
       "bet_recommendation": "No value identified"
@@ -26785,7 +25841,7 @@
       },
       "value_bets": [],
       "market_comparison": {},
-      "generated_at": "2026-12-07T21:47:40.278985",
+      "generated_at": "2026-12-08T20:45:24.311929",
       "market_odds": {},
       "confidence": "MEDIUM",
       "bet_recommendation": "No value identified"
@@ -26876,15 +25932,15 @@
           "1.0": {
             "home_covers": 0.776,
             "push": 0.147,
-            "away_covers": 0.077
+            "away_covers": 0.0771
           },
           "1.5": {
-            "home_covers": 0.923,
+            "home_covers": 0.9229,
             "push": 0.0,
-            "away_covers": 0.077
+            "away_covers": 0.0771
           },
           "2.0": {
-            "home_covers": 0.923,
+            "home_covers": 0.9229,
             "push": 0.0578,
             "away_covers": 0.0192
           }
@@ -26903,7 +25959,7 @@
       },
       "value_bets": [],
       "market_comparison": {},
-      "generated_at": "2026-12-07T21:47:40.281806",
+      "generated_at": "2026-12-08T20:45:24.319011",
       "market_odds": {},
       "confidence": "MEDIUM",
       "bet_recommendation": "No value identified"
@@ -27021,7 +26077,7 @@
       },
       "value_bets": [],
       "market_comparison": {},
-      "generated_at": "2026-12-07T21:47:40.284638",
+      "generated_at": "2026-12-08T20:45:24.326061",
       "market_odds": {},
       "confidence": "MEDIUM",
       "bet_recommendation": "No value identified"
@@ -27139,7 +26195,7 @@
       },
       "value_bets": [],
       "market_comparison": {},
-      "generated_at": "2026-12-07T21:47:40.287491",
+      "generated_at": "2026-12-08T20:45:24.333222",
       "market_odds": {},
       "confidence": "HIGH",
       "bet_recommendation": "No value identified"
@@ -27257,7 +26313,7 @@
       },
       "value_bets": [],
       "market_comparison": {},
-      "generated_at": "2026-12-07T21:47:40.290323",
+      "generated_at": "2026-12-08T20:45:24.340281",
       "market_odds": {},
       "confidence": "LOW",
       "bet_recommendation": "No value identified"
@@ -27278,7 +26334,7 @@
         "source": "dixon_coles",
         "lambda_home": 1.3221,
         "lambda_away": 1.3789,
-        "expected_total": 2.701,
+        "expected_total": 2.7009,
         "p_home_win": 0.3485,
         "p_draw": 0.2769,
         "p_away_win": 0.3746,
@@ -27375,7 +26431,7 @@
       },
       "value_bets": [],
       "market_comparison": {},
-      "generated_at": "2026-12-07T21:47:40.293146",
+      "generated_at": "2026-12-08T20:45:24.347412",
       "market_odds": {},
       "confidence": "LOW",
       "bet_recommendation": "No value identified"
@@ -27493,7 +26549,7 @@
       },
       "value_bets": [],
       "market_comparison": {},
-      "generated_at": "2026-12-07T21:47:40.297129",
+      "generated_at": "2026-12-08T20:45:24.354489",
       "market_odds": {},
       "confidence": "LOW",
       "bet_recommendation": "No value identified"
@@ -27611,7 +26667,7 @@
       },
       "value_bets": [],
       "market_comparison": {},
-      "generated_at": "2026-12-07T21:47:40.300502",
+      "generated_at": "2026-12-08T20:45:24.361605",
       "market_odds": {},
       "confidence": "HIGH",
       "bet_recommendation": "No value identified"
@@ -27729,7 +26785,7 @@
       },
       "value_bets": [],
       "market_comparison": {},
-      "generated_at": "2026-12-07T21:47:40.303359",
+      "generated_at": "2026-12-08T20:45:24.368790",
       "market_odds": {},
       "confidence": "MEDIUM",
       "bet_recommendation": "No value identified"
@@ -27847,7 +26903,7 @@
       },
       "value_bets": [],
       "market_comparison": {},
-      "generated_at": "2026-12-07T21:47:40.306189",
+      "generated_at": "2026-12-08T20:45:24.375902",
       "market_odds": {},
       "confidence": "MEDIUM",
       "bet_recommendation": "No value identified"
@@ -27965,7 +27021,7 @@
       },
       "value_bets": [],
       "market_comparison": {},
-      "generated_at": "2026-12-07T21:47:40.309002",
+      "generated_at": "2026-12-08T20:45:24.382963",
       "market_odds": {},
       "confidence": "MEDIUM",
       "bet_recommendation": "No value identified"
@@ -28083,7 +27139,7 @@
       },
       "value_bets": [],
       "market_comparison": {},
-      "generated_at": "2026-12-07T21:47:40.311820",
+      "generated_at": "2026-12-08T20:45:24.390643",
       "market_odds": {},
       "confidence": "HIGH",
       "bet_recommendation": "No value identified"
@@ -28102,7 +27158,7 @@
       },
       "model": {
         "source": "dixon_coles",
-        "lambda_home": 2.4177,
+        "lambda_home": 2.4178,
         "lambda_away": 0.9585,
         "expected_total": 3.3763,
         "p_home_win": 0.6884,
@@ -28153,7 +27209,7 @@
           },
           "-1.0": {
             "home_covers": 0.4704,
-            "push": 0.2181,
+            "push": 0.218,
             "away_covers": 0.3116
           },
           "-0.5": {
@@ -28201,7 +27257,7 @@
       },
       "value_bets": [],
       "market_comparison": {},
-      "generated_at": "2026-12-07T21:47:40.314720",
+      "generated_at": "2026-12-08T20:45:24.397674",
       "market_odds": {},
       "confidence": "HIGH",
       "bet_recommendation": "No value identified"
@@ -28319,7 +27375,7 @@
       },
       "value_bets": [],
       "market_comparison": {},
-      "generated_at": "2026-12-07T21:47:40.317512",
+      "generated_at": "2026-12-08T20:45:24.404902",
       "market_odds": {},
       "confidence": "LOW",
       "bet_recommendation": "No value identified"
@@ -28437,7 +27493,7 @@
       },
       "value_bets": [],
       "market_comparison": {},
-      "generated_at": "2026-12-07T21:47:40.320307",
+      "generated_at": "2026-12-08T20:45:24.412046",
       "market_odds": {},
       "confidence": "MEDIUM",
       "bet_recommendation": "No value identified"
@@ -28555,7 +27611,7 @@
       },
       "value_bets": [],
       "market_comparison": {},
-      "generated_at": "2026-12-07T21:47:40.323121",
+      "generated_at": "2026-12-08T20:45:24.419047",
       "market_odds": {},
       "confidence": "LOW",
       "bet_recommendation": "No value identified"
@@ -28673,7 +27729,7 @@
       },
       "value_bets": [],
       "market_comparison": {},
-      "generated_at": "2026-12-07T21:47:40.325932",
+      "generated_at": "2026-12-08T20:45:24.426054",
       "market_odds": {},
       "confidence": "LOW",
       "bet_recommendation": "No value identified"
@@ -28791,7 +27847,7 @@
       },
       "value_bets": [],
       "market_comparison": {},
-      "generated_at": "2026-12-07T21:47:40.328769",
+      "generated_at": "2026-12-08T20:45:24.433012",
       "market_odds": {},
       "confidence": "MEDIUM",
       "bet_recommendation": "No value identified"
@@ -28909,7 +27965,7 @@
       },
       "value_bets": [],
       "market_comparison": {},
-      "generated_at": "2026-12-07T21:47:40.331576",
+      "generated_at": "2026-12-08T20:45:24.440027",
       "market_odds": {},
       "confidence": "LOW",
       "bet_recommendation": "No value identified"
@@ -29027,7 +28083,7 @@
       },
       "value_bets": [],
       "market_comparison": {},
-      "generated_at": "2026-12-07T21:47:40.334355",
+      "generated_at": "2026-12-08T20:45:24.447049",
       "market_odds": {},
       "confidence": "LOW",
       "bet_recommendation": "No value identified"
@@ -29145,7 +28201,7 @@
       },
       "value_bets": [],
       "market_comparison": {},
-      "generated_at": "2026-12-07T21:47:40.337193",
+      "generated_at": "2026-12-08T20:45:24.454081",
       "market_odds": {},
       "confidence": "MEDIUM",
       "bet_recommendation": "No value identified"
@@ -29263,7 +28319,7 @@
       },
       "value_bets": [],
       "market_comparison": {},
-      "generated_at": "2026-12-07T21:47:40.340011",
+      "generated_at": "2026-12-08T20:45:24.461096",
       "market_odds": {},
       "confidence": "MEDIUM",
       "bet_recommendation": "No value identified"
@@ -29381,7 +28437,7 @@
       },
       "value_bets": [],
       "market_comparison": {},
-      "generated_at": "2026-12-07T21:47:40.342802",
+      "generated_at": "2026-12-08T20:45:24.468107",
       "market_odds": {},
       "confidence": "LOW",
       "bet_recommendation": "No value identified"
@@ -29499,7 +28555,7 @@
       },
       "value_bets": [],
       "market_comparison": {},
-      "generated_at": "2026-12-07T21:47:40.345582",
+      "generated_at": "2026-12-08T20:45:24.475115",
       "market_odds": {},
       "confidence": "MEDIUM",
       "bet_recommendation": "No value identified"
@@ -29617,7 +28673,7 @@
       },
       "value_bets": [],
       "market_comparison": {},
-      "generated_at": "2026-12-07T21:47:40.348354",
+      "generated_at": "2026-12-08T20:45:24.482031",
       "market_odds": {},
       "confidence": "LOW",
       "bet_recommendation": "No value identified"
@@ -29735,7 +28791,7 @@
       },
       "value_bets": [],
       "market_comparison": {},
-      "generated_at": "2026-12-07T21:47:40.351244",
+      "generated_at": "2026-12-08T20:45:24.488894",
       "market_odds": {},
       "confidence": "LOW",
       "bet_recommendation": "No value identified"
@@ -29853,7 +28909,7 @@
       },
       "value_bets": [],
       "market_comparison": {},
-      "generated_at": "2026-12-07T21:47:40.354030",
+      "generated_at": "2026-12-08T20:45:24.495799",
       "market_odds": {},
       "confidence": "LOW",
       "bet_recommendation": "No value identified"
@@ -29971,7 +29027,7 @@
       },
       "value_bets": [],
       "market_comparison": {},
-      "generated_at": "2026-12-07T21:47:40.356832",
+      "generated_at": "2026-12-08T20:45:24.502694",
       "market_odds": {},
       "confidence": "LOW",
       "bet_recommendation": "No value identified"
@@ -30089,7 +29145,7 @@
       },
       "value_bets": [],
       "market_comparison": {},
-      "generated_at": "2026-12-07T21:47:40.359638",
+      "generated_at": "2026-12-08T20:45:24.509605",
       "market_odds": {},
       "confidence": "MEDIUM",
       "bet_recommendation": "No value identified"
@@ -30207,7 +29263,7 @@
       },
       "value_bets": [],
       "market_comparison": {},
-      "generated_at": "2026-12-07T21:47:40.362497",
+      "generated_at": "2026-12-08T20:45:24.516560",
       "market_odds": {},
       "confidence": "MEDIUM",
       "bet_recommendation": "No value identified"
@@ -30325,7 +29381,7 @@
       },
       "value_bets": [],
       "market_comparison": {},
-      "generated_at": "2026-12-07T21:47:40.365379",
+      "generated_at": "2026-12-08T20:45:24.523498",
       "market_odds": {},
       "confidence": "HIGH",
       "bet_recommendation": "No value identified"
@@ -30443,7 +29499,7 @@
       },
       "value_bets": [],
       "market_comparison": {},
-      "generated_at": "2026-12-07T21:47:40.368229",
+      "generated_at": "2026-12-08T20:45:24.530346",
       "market_odds": {},
       "confidence": "MEDIUM",
       "bet_recommendation": "No value identified"
@@ -30561,7 +29617,7 @@
       },
       "value_bets": [],
       "market_comparison": {},
-      "generated_at": "2026-12-07T21:47:40.371035",
+      "generated_at": "2026-12-08T20:45:24.537268",
       "market_odds": {},
       "confidence": "LOW",
       "bet_recommendation": "No value identified"
@@ -30679,7 +29735,7 @@
       },
       "value_bets": [],
       "market_comparison": {},
-      "generated_at": "2026-12-07T21:47:40.373881",
+      "generated_at": "2026-12-08T20:45:24.544190",
       "market_odds": {},
       "confidence": "MEDIUM",
       "bet_recommendation": "No value identified"
@@ -30704,8 +29760,8 @@
         "p_home_win": 0.563,
         "p_draw": 0.2735,
         "p_away_win": 0.1635,
-        "p_over_2_5": 0.3934,
-        "p_under_2_5": 0.6066,
+        "p_over_2_5": 0.3935,
+        "p_under_2_5": 0.6065,
         "p_over_3_5": 0.1926,
         "p_btts": 0.4111,
         "p_no_btts": 0.5889,
@@ -30792,12 +29848,12 @@
         "home_win_decimal": 1.776,
         "draw_decimal": 3.656,
         "away_win_decimal": 6.116,
-        "over_2_5_decimal": 2.542,
+        "over_2_5_decimal": 2.541,
         "under_2_5_decimal": 1.649
       },
       "value_bets": [],
       "market_comparison": {},
-      "generated_at": "2026-12-07T21:47:40.376720",
+      "generated_at": "2026-12-08T20:45:24.551077",
       "market_odds": {},
       "confidence": "MEDIUM",
       "bet_recommendation": "No value identified"
@@ -30915,7 +29971,7 @@
       },
       "value_bets": [],
       "market_comparison": {},
-      "generated_at": "2026-12-07T21:47:40.379542",
+      "generated_at": "2026-12-08T20:45:24.557920",
       "market_odds": {},
       "confidence": "HIGH",
       "bet_recommendation": "No value identified"
@@ -31033,7 +30089,7 @@
       },
       "value_bets": [],
       "market_comparison": {},
-      "generated_at": "2026-12-07T21:47:40.382362",
+      "generated_at": "2026-12-08T20:45:24.564797",
       "market_odds": {},
       "confidence": "LOW",
       "bet_recommendation": "No value identified"
@@ -31151,7 +30207,7 @@
       },
       "value_bets": [],
       "market_comparison": {},
-      "generated_at": "2026-12-07T21:47:40.385208",
+      "generated_at": "2026-12-08T20:45:24.571669",
       "market_odds": {},
       "confidence": "MEDIUM",
       "bet_recommendation": "No value identified"
@@ -31269,7 +30325,7 @@
       },
       "value_bets": [],
       "market_comparison": {},
-      "generated_at": "2026-12-07T21:47:40.388021",
+      "generated_at": "2026-12-08T20:45:24.578560",
       "market_odds": {},
       "confidence": "MEDIUM",
       "bet_recommendation": "No value identified"
@@ -31387,7 +30443,7 @@
       },
       "value_bets": [],
       "market_comparison": {},
-      "generated_at": "2026-12-07T21:47:40.390817",
+      "generated_at": "2026-12-08T20:45:24.585419",
       "market_odds": {},
       "confidence": "HIGH",
       "bet_recommendation": "No value identified"
@@ -31505,7 +30561,7 @@
       },
       "value_bets": [],
       "market_comparison": {},
-      "generated_at": "2026-12-07T21:47:40.393621",
+      "generated_at": "2026-12-08T20:45:24.592794",
       "market_odds": {},
       "confidence": "MEDIUM",
       "bet_recommendation": "No value identified"
@@ -31623,7 +30679,7 @@
       },
       "value_bets": [],
       "market_comparison": {},
-      "generated_at": "2026-12-07T21:47:40.396435",
+      "generated_at": "2026-12-08T20:45:24.599855",
       "market_odds": {},
       "confidence": "LOW",
       "bet_recommendation": "No value identified"
@@ -31741,7 +30797,7 @@
       },
       "value_bets": [],
       "market_comparison": {},
-      "generated_at": "2026-12-07T21:47:40.399239",
+      "generated_at": "2026-12-08T20:45:24.606884",
       "market_odds": {},
       "confidence": "LOW",
       "bet_recommendation": "No value identified"
@@ -31859,7 +30915,7 @@
       },
       "value_bets": [],
       "market_comparison": {},
-      "generated_at": "2026-12-07T21:47:40.402034",
+      "generated_at": "2026-12-08T20:45:24.613886",
       "market_odds": {},
       "confidence": "MEDIUM",
       "bet_recommendation": "No value identified"
@@ -31909,7 +30965,7 @@
           },
           {
             "score": "0-0",
-            "probability": 0.088
+            "probability": 0.0879
           },
           {
             "score": "3-0",
@@ -31977,7 +31033,7 @@
       },
       "value_bets": [],
       "market_comparison": {},
-      "generated_at": "2026-12-07T21:47:40.404838",
+      "generated_at": "2026-12-08T20:45:24.620954",
       "market_odds": {},
       "confidence": "MEDIUM",
       "bet_recommendation": "No value identified"
@@ -32095,7 +31151,7 @@
       },
       "value_bets": [],
       "market_comparison": {},
-      "generated_at": "2026-12-07T21:47:40.407647",
+      "generated_at": "2026-12-08T20:45:24.627992",
       "market_odds": {},
       "confidence": "LOW",
       "bet_recommendation": "No value identified"
@@ -32213,7 +31269,7 @@
       },
       "value_bets": [],
       "market_comparison": {},
-      "generated_at": "2026-12-07T21:47:40.410472",
+      "generated_at": "2026-12-08T20:45:24.635059",
       "market_odds": {},
       "confidence": "HIGH",
       "bet_recommendation": "No value identified"
@@ -32331,7 +31387,7 @@
       },
       "value_bets": [],
       "market_comparison": {},
-      "generated_at": "2026-12-07T21:47:40.413274",
+      "generated_at": "2026-12-08T20:45:24.642049",
       "market_odds": {},
       "confidence": "LOW",
       "bet_recommendation": "No value identified"
@@ -32352,7 +31408,7 @@
         "source": "dixon_coles",
         "lambda_home": 1.6779,
         "lambda_away": 1.2163,
-        "expected_total": 2.8942,
+        "expected_total": 2.8941,
         "p_home_win": 0.473,
         "p_draw": 0.2583,
         "p_away_win": 0.2687,
@@ -32449,7 +31505,7 @@
       },
       "value_bets": [],
       "market_comparison": {},
-      "generated_at": "2026-12-07T21:47:40.416079",
+      "generated_at": "2026-12-08T20:45:24.649019",
       "market_odds": {},
       "confidence": "MEDIUM",
       "bet_recommendation": "No value identified"
@@ -32470,7 +31526,7 @@
         "source": "dixon_coles",
         "lambda_home": 1.6244,
         "lambda_away": 1.1702,
-        "expected_total": 2.7945,
+        "expected_total": 2.7946,
         "p_home_win": 0.4703,
         "p_draw": 0.2637,
         "p_away_win": 0.266,
@@ -32567,7 +31623,7 @@
       },
       "value_bets": [],
       "market_comparison": {},
-      "generated_at": "2026-12-07T21:47:40.418879",
+      "generated_at": "2026-12-08T20:45:24.655988",
       "market_odds": {},
       "confidence": "MEDIUM",
       "bet_recommendation": "No value identified"
@@ -32685,7 +31741,7 @@
       },
       "value_bets": [],
       "market_comparison": {},
-      "generated_at": "2026-12-07T21:47:40.421724",
+      "generated_at": "2026-12-08T20:45:24.662991",
       "market_odds": {},
       "confidence": "MEDIUM",
       "bet_recommendation": "No value identified"
@@ -32776,15 +31832,15 @@
           "1.0": {
             "home_covers": 0.7633,
             "push": 0.1523,
-            "away_covers": 0.0845
+            "away_covers": 0.0844
           },
           "1.5": {
-            "home_covers": 0.9155,
+            "home_covers": 0.9156,
             "push": 0.0,
-            "away_covers": 0.0845
+            "away_covers": 0.0844
           },
           "2.0": {
-            "home_covers": 0.9155,
+            "home_covers": 0.9156,
             "push": 0.0625,
             "away_covers": 0.022
           }
@@ -32803,7 +31859,7 @@
       },
       "value_bets": [],
       "market_comparison": {},
-      "generated_at": "2026-12-07T21:47:40.424518",
+      "generated_at": "2026-12-08T20:45:24.669967",
       "market_odds": {},
       "confidence": "MEDIUM",
       "bet_recommendation": "No value identified"
@@ -32921,7 +31977,7 @@
       },
       "value_bets": [],
       "market_comparison": {},
-      "generated_at": "2026-12-07T21:47:40.427314",
+      "generated_at": "2026-12-08T20:45:24.677025",
       "market_odds": {},
       "confidence": "LOW",
       "bet_recommendation": "No value identified"
@@ -33039,7 +32095,7 @@
       },
       "value_bets": [],
       "market_comparison": {},
-      "generated_at": "2026-12-07T21:47:40.430141",
+      "generated_at": "2026-12-08T20:45:24.683968",
       "market_odds": {},
       "confidence": "MEDIUM",
       "bet_recommendation": "No value identified"
@@ -33157,7 +32213,7 @@
       },
       "value_bets": [],
       "market_comparison": {},
-      "generated_at": "2026-12-07T21:47:40.432946",
+      "generated_at": "2026-12-08T20:45:24.690940",
       "market_odds": {},
       "confidence": "MEDIUM",
       "bet_recommendation": "No value identified"
@@ -33275,7 +32331,7 @@
       },
       "value_bets": [],
       "market_comparison": {},
-      "generated_at": "2026-12-07T21:47:40.435753",
+      "generated_at": "2026-12-08T20:45:24.697879",
       "market_odds": {},
       "confidence": "LOW",
       "bet_recommendation": "No value identified"
@@ -33336,15 +32392,15 @@
           "-2.0": {
             "home_covers": 0.0971,
             "push": 0.1492,
-            "away_covers": 0.7537
+            "away_covers": 0.7538
           },
           "-1.5": {
-            "home_covers": 0.2463,
+            "home_covers": 0.2462,
             "push": 0.0,
-            "away_covers": 0.7537
+            "away_covers": 0.7538
           },
           "-1.0": {
-            "home_covers": 0.2463,
+            "home_covers": 0.2462,
             "push": 0.2357,
             "away_covers": 0.5181
           },
@@ -33393,7 +32449,7 @@
       },
       "value_bets": [],
       "market_comparison": {},
-      "generated_at": "2026-12-07T21:47:40.438544",
+      "generated_at": "2026-12-08T20:45:24.704874",
       "market_odds": {},
       "confidence": "MEDIUM",
       "bet_recommendation": "No value identified"
@@ -33435,7 +32491,7 @@
           },
           {
             "score": "2-0",
-            "probability": 0.0989
+            "probability": 0.099
           },
           {
             "score": "0-0",
@@ -33511,7 +32567,7 @@
       },
       "value_bets": [],
       "market_comparison": {},
-      "generated_at": "2026-12-07T21:47:40.441344",
+      "generated_at": "2026-12-08T20:45:24.711932",
       "market_odds": {},
       "confidence": "MEDIUM",
       "bet_recommendation": "No value identified"
@@ -33532,7 +32588,7 @@
         "source": "dixon_coles",
         "lambda_home": 1.1672,
         "lambda_away": 1.964,
-        "expected_total": 3.1311,
+        "expected_total": 3.1312,
         "p_home_win": 0.2156,
         "p_draw": 0.2337,
         "p_away_win": 0.5507,
@@ -33629,7 +32685,7 @@
       },
       "value_bets": [],
       "market_comparison": {},
-      "generated_at": "2026-12-07T21:47:40.444158",
+      "generated_at": "2026-12-08T20:45:24.718958",
       "market_odds": {},
       "confidence": "MEDIUM",
       "bet_recommendation": "No value identified"
@@ -33747,7 +32803,7 @@
       },
       "value_bets": [],
       "market_comparison": {},
-      "generated_at": "2026-12-07T21:47:40.446997",
+      "generated_at": "2026-12-08T20:45:24.726017",
       "market_odds": {},
       "confidence": "MEDIUM",
       "bet_recommendation": "No value identified"
@@ -33865,7 +32921,7 @@
       },
       "value_bets": [],
       "market_comparison": {},
-      "generated_at": "2026-12-07T21:47:40.449845",
+      "generated_at": "2026-12-08T20:45:24.732991",
       "market_odds": {},
       "confidence": "MEDIUM",
       "bet_recommendation": "No value identified"
@@ -33983,7 +33039,7 @@
       },
       "value_bets": [],
       "market_comparison": {},
-      "generated_at": "2026-12-07T21:47:40.452649",
+      "generated_at": "2026-12-08T20:45:24.739923",
       "market_odds": {},
       "confidence": "HIGH",
       "bet_recommendation": "No value identified"
@@ -34101,7 +33157,7 @@
       },
       "value_bets": [],
       "market_comparison": {},
-      "generated_at": "2026-12-07T21:47:40.455439",
+      "generated_at": "2026-12-08T20:45:24.746907",
       "market_odds": {},
       "confidence": "MEDIUM",
       "bet_recommendation": "No value identified"
@@ -34219,7 +33275,7 @@
       },
       "value_bets": [],
       "market_comparison": {},
-      "generated_at": "2026-12-07T21:47:40.458234",
+      "generated_at": "2026-12-08T20:45:24.753842",
       "market_odds": {},
       "confidence": "MEDIUM",
       "bet_recommendation": "No value identified"
@@ -34337,7 +33393,7 @@
       },
       "value_bets": [],
       "market_comparison": {},
-      "generated_at": "2026-12-07T21:47:40.461057",
+      "generated_at": "2026-12-08T20:45:24.760722",
       "market_odds": {},
       "confidence": "HIGH",
       "bet_recommendation": "No value identified"
@@ -34455,7 +33511,7 @@
       },
       "value_bets": [],
       "market_comparison": {},
-      "generated_at": "2026-12-07T21:47:40.463904",
+      "generated_at": "2026-12-08T20:45:24.768628",
       "market_odds": {},
       "confidence": "LOW",
       "bet_recommendation": "No value identified"
@@ -34573,7 +33629,7 @@
       },
       "value_bets": [],
       "market_comparison": {},
-      "generated_at": "2026-12-07T21:47:40.466747",
+      "generated_at": "2026-12-08T20:45:24.775547",
       "market_odds": {},
       "confidence": "HIGH",
       "bet_recommendation": "No value identified"
@@ -34592,7 +33648,7 @@
       },
       "model": {
         "source": "dixon_coles",
-        "lambda_home": 1.4582,
+        "lambda_home": 1.4583,
         "lambda_away": 0.8519,
         "expected_total": 2.3101,
         "p_home_win": 0.5042,
@@ -34691,7 +33747,7 @@
       },
       "value_bets": [],
       "market_comparison": {},
-      "generated_at": "2026-12-07T21:47:40.469560",
+      "generated_at": "2026-12-08T20:45:24.782533",
       "market_odds": {},
       "confidence": "MEDIUM",
       "bet_recommendation": "No value identified"
@@ -34809,7 +33865,7 @@
       },
       "value_bets": [],
       "market_comparison": {},
-      "generated_at": "2026-12-07T21:47:40.472351",
+      "generated_at": "2026-12-08T20:45:24.789415",
       "market_odds": {},
       "confidence": "HIGH",
       "bet_recommendation": "No value identified"
@@ -34830,7 +33886,7 @@
         "source": "dixon_coles",
         "lambda_home": 0.8778,
         "lambda_away": 1.2833,
-        "expected_total": 2.1611,
+        "expected_total": 2.161,
         "p_home_win": 0.2448,
         "p_draw": 0.3064,
         "p_away_win": 0.4488,
@@ -34927,7 +33983,7 @@
       },
       "value_bets": [],
       "market_comparison": {},
-      "generated_at": "2026-12-07T21:47:40.475154",
+      "generated_at": "2026-12-08T20:45:24.796370",
       "market_odds": {},
       "confidence": "LOW",
       "bet_recommendation": "No value identified"
@@ -35045,7 +34101,7 @@
       },
       "value_bets": [],
       "market_comparison": {},
-      "generated_at": "2026-12-07T21:47:40.478321",
+      "generated_at": "2026-12-08T20:45:24.803292",
       "market_odds": {},
       "confidence": "LOW",
       "bet_recommendation": "No value identified"
@@ -35066,12 +34122,12 @@
         "source": "dixon_coles",
         "lambda_home": 1.819,
         "lambda_away": 0.785,
-        "expected_total": 2.6039,
+        "expected_total": 2.604,
         "p_home_win": 0.6111,
         "p_draw": 0.2403,
         "p_away_win": 0.1486,
-        "p_over_2_5": 0.4822,
-        "p_under_2_5": 0.5178,
+        "p_over_2_5": 0.4823,
+        "p_under_2_5": 0.5177,
         "p_over_3_5": 0.2644,
         "p_btts": 0.4637,
         "p_no_btts": 0.5363,
@@ -35158,12 +34214,12 @@
         "home_win_decimal": 1.636,
         "draw_decimal": 4.161,
         "away_win_decimal": 6.729,
-        "over_2_5_decimal": 2.074,
-        "under_2_5_decimal": 1.931
+        "over_2_5_decimal": 2.073,
+        "under_2_5_decimal": 1.932
       },
       "value_bets": [],
       "market_comparison": {},
-      "generated_at": "2026-12-07T21:47:40.481155",
+      "generated_at": "2026-12-08T20:45:24.810207",
       "market_odds": {},
       "confidence": "HIGH",
       "bet_recommendation": "No value identified"
@@ -35281,7 +34337,7 @@
       },
       "value_bets": [],
       "market_comparison": {},
-      "generated_at": "2026-12-07T21:47:40.483983",
+      "generated_at": "2026-12-08T20:45:24.817132",
       "market_odds": {},
       "confidence": "MEDIUM",
       "bet_recommendation": "No value identified"
@@ -35399,7 +34455,7 @@
       },
       "value_bets": [],
       "market_comparison": {},
-      "generated_at": "2026-12-07T21:47:40.486804",
+      "generated_at": "2026-12-08T20:45:24.824068",
       "market_odds": {},
       "confidence": "MEDIUM",
       "bet_recommendation": "No value identified"
@@ -35517,7 +34573,7 @@
       },
       "value_bets": [],
       "market_comparison": {},
-      "generated_at": "2026-12-07T21:47:40.489642",
+      "generated_at": "2026-12-08T20:45:24.831099",
       "market_odds": {},
       "confidence": "LOW",
       "bet_recommendation": "No value identified"
@@ -35536,7 +34592,7 @@
       },
       "model": {
         "source": "dixon_coles",
-        "lambda_home": 2.0396,
+        "lambda_home": 2.0397,
         "lambda_away": 0.8031,
         "expected_total": 2.8428,
         "p_home_win": 0.6539,
@@ -35635,7 +34691,7 @@
       },
       "value_bets": [],
       "market_comparison": {},
-      "generated_at": "2026-12-07T21:47:40.492434",
+      "generated_at": "2026-12-08T20:45:24.838014",
       "market_odds": {},
       "confidence": "HIGH",
       "bet_recommendation": "No value identified"
@@ -35753,7 +34809,7 @@
       },
       "value_bets": [],
       "market_comparison": {},
-      "generated_at": "2026-12-07T21:47:40.495222",
+      "generated_at": "2026-12-08T20:45:24.844914",
       "market_odds": {},
       "confidence": "HIGH",
       "bet_recommendation": "No value identified"
@@ -35871,7 +34927,7 @@
       },
       "value_bets": [],
       "market_comparison": {},
-      "generated_at": "2026-12-07T21:47:40.497985",
+      "generated_at": "2026-12-08T20:45:24.851852",
       "market_odds": {},
       "confidence": "HIGH",
       "bet_recommendation": "No value identified"
@@ -35989,7 +35045,7 @@
       },
       "value_bets": [],
       "market_comparison": {},
-      "generated_at": "2026-12-07T21:47:40.500864",
+      "generated_at": "2026-12-08T20:45:24.858749",
       "market_odds": {},
       "confidence": "MEDIUM",
       "bet_recommendation": "No value identified"
@@ -36107,7 +35163,7 @@
       },
       "value_bets": [],
       "market_comparison": {},
-      "generated_at": "2026-12-07T21:47:40.503639",
+      "generated_at": "2026-12-08T20:45:24.865671",
       "market_odds": {},
       "confidence": "MEDIUM",
       "bet_recommendation": "No value identified"
@@ -36225,7 +35281,7 @@
       },
       "value_bets": [],
       "market_comparison": {},
-      "generated_at": "2026-12-07T21:47:40.506401",
+      "generated_at": "2026-12-08T20:45:24.872596",
       "market_odds": {},
       "confidence": "HIGH",
       "bet_recommendation": "No value identified"
@@ -36343,7 +35399,7 @@
       },
       "value_bets": [],
       "market_comparison": {},
-      "generated_at": "2026-12-07T21:47:40.509176",
+      "generated_at": "2026-12-08T20:45:24.879705",
       "market_odds": {},
       "confidence": "LOW",
       "bet_recommendation": "No value identified"
@@ -36461,7 +35517,7 @@
       },
       "value_bets": [],
       "market_comparison": {},
-      "generated_at": "2026-12-07T21:47:40.511954",
+      "generated_at": "2026-12-08T20:45:24.886628",
       "market_odds": {},
       "confidence": "LOW",
       "bet_recommendation": "No value identified"
@@ -36579,7 +35635,7 @@
       },
       "value_bets": [],
       "market_comparison": {},
-      "generated_at": "2026-12-07T21:47:40.514736",
+      "generated_at": "2026-12-08T20:45:24.893758",
       "market_odds": {},
       "confidence": "HIGH",
       "bet_recommendation": "No value identified"
@@ -36697,7 +35753,7 @@
       },
       "value_bets": [],
       "market_comparison": {},
-      "generated_at": "2026-12-07T21:47:40.517630",
+      "generated_at": "2026-12-08T20:45:24.900813",
       "market_odds": {},
       "confidence": "HIGH",
       "bet_recommendation": "No value identified"
@@ -36815,7 +35871,7 @@
       },
       "value_bets": [],
       "market_comparison": {},
-      "generated_at": "2026-12-07T21:47:40.520441",
+      "generated_at": "2026-12-08T20:45:24.907651",
       "market_odds": {},
       "confidence": "LOW",
       "bet_recommendation": "No value identified"
@@ -36933,7 +35989,7 @@
       },
       "value_bets": [],
       "market_comparison": {},
-      "generated_at": "2026-12-07T21:47:40.523259",
+      "generated_at": "2026-12-08T20:45:24.914729",
       "market_odds": {},
       "confidence": "LOW",
       "bet_recommendation": "No value identified"
@@ -37051,7 +36107,7 @@
       },
       "value_bets": [],
       "market_comparison": {},
-      "generated_at": "2026-12-07T21:47:40.526101",
+      "generated_at": "2026-12-08T20:45:24.921698",
       "market_odds": {},
       "confidence": "LOW",
       "bet_recommendation": "No value identified"
@@ -37070,7 +36126,7 @@
       },
       "model": {
         "source": "dixon_coles",
-        "lambda_home": 3.0323,
+        "lambda_home": 3.0324,
         "lambda_away": 1.1771,
         "expected_total": 4.2094,
         "p_home_win": 0.7383,
@@ -37169,7 +36225,7 @@
       },
       "value_bets": [],
       "market_comparison": {},
-      "generated_at": "2026-12-07T21:47:40.528906",
+      "generated_at": "2026-12-08T20:45:24.928767",
       "market_odds": {},
       "confidence": "HIGH",
       "bet_recommendation": "No value identified"
@@ -37287,7 +36343,7 @@
       },
       "value_bets": [],
       "market_comparison": {},
-      "generated_at": "2026-12-07T21:47:40.531701",
+      "generated_at": "2026-12-08T20:45:24.935783",
       "market_odds": {},
       "confidence": "MEDIUM",
       "bet_recommendation": "No value identified"
@@ -37405,7 +36461,7 @@
       },
       "value_bets": [],
       "market_comparison": {},
-      "generated_at": "2026-12-07T21:47:40.534488",
+      "generated_at": "2026-12-08T20:45:24.942743",
       "market_odds": {},
       "confidence": "MEDIUM",
       "bet_recommendation": "No value identified"
@@ -37523,7 +36579,7 @@
       },
       "value_bets": [],
       "market_comparison": {},
-      "generated_at": "2026-12-07T21:47:40.537312",
+      "generated_at": "2026-12-08T20:45:24.949737",
       "market_odds": {},
       "confidence": "LOW",
       "bet_recommendation": "No value identified"
@@ -37641,7 +36697,7 @@
       },
       "value_bets": [],
       "market_comparison": {},
-      "generated_at": "2026-12-07T21:47:40.540108",
+      "generated_at": "2026-12-08T20:45:24.956816",
       "market_odds": {},
       "confidence": "MEDIUM",
       "bet_recommendation": "No value identified"
@@ -37759,7 +36815,7 @@
       },
       "value_bets": [],
       "market_comparison": {},
-      "generated_at": "2026-12-07T21:47:40.543050",
+      "generated_at": "2026-12-08T20:45:24.963788",
       "market_odds": {},
       "confidence": "MEDIUM",
       "bet_recommendation": "No value identified"
@@ -37877,7 +36933,7 @@
       },
       "value_bets": [],
       "market_comparison": {},
-      "generated_at": "2026-12-07T21:47:40.545890",
+      "generated_at": "2026-12-08T20:45:24.970779",
       "market_odds": {},
       "confidence": "MEDIUM",
       "bet_recommendation": "No value identified"
@@ -37901,7 +36957,7 @@
         "expected_total": 3.7294,
         "p_home_win": 0.6732,
         "p_draw": 0.1814,
-        "p_away_win": 0.1455,
+        "p_away_win": 0.1454,
         "p_over_2_5": 0.7181,
         "p_under_2_5": 0.2819,
         "p_over_3_5": 0.5095,
@@ -37958,15 +37014,15 @@
           "0.0": {
             "home_covers": 0.6732,
             "push": 0.1814,
-            "away_covers": 0.1455
+            "away_covers": 0.1454
           },
           "0.5": {
-            "home_covers": 0.8545,
+            "home_covers": 0.8546,
             "push": 0.0,
-            "away_covers": 0.1455
+            "away_covers": 0.1454
           },
           "1.0": {
-            "home_covers": 0.8545,
+            "home_covers": 0.8546,
             "push": 0.09,
             "away_covers": 0.0554
           },
@@ -37986,16 +37042,16 @@
       "fair_odds": {
         "home_win_american": -206,
         "draw_american": 451,
-        "away_win_american": 587,
+        "away_win_american": 588,
         "home_win_decimal": 1.485,
         "draw_decimal": 5.513,
-        "away_win_decimal": 6.873,
+        "away_win_decimal": 6.878,
         "over_2_5_decimal": 1.393,
         "under_2_5_decimal": 3.547
       },
       "value_bets": [],
       "market_comparison": {},
-      "generated_at": "2026-12-07T21:47:40.548910",
+      "generated_at": "2026-12-08T20:45:24.977802",
       "market_odds": {},
       "confidence": "HIGH",
       "bet_recommendation": "No value identified"
@@ -38113,7 +37169,7 @@
       },
       "value_bets": [],
       "market_comparison": {},
-      "generated_at": "2026-12-07T21:47:40.551823",
+      "generated_at": "2026-12-08T20:45:24.984781",
       "market_odds": {},
       "confidence": "MEDIUM",
       "bet_recommendation": "No value identified"
@@ -38231,7 +37287,7 @@
       },
       "value_bets": [],
       "market_comparison": {},
-      "generated_at": "2026-12-07T21:47:40.554660",
+      "generated_at": "2026-12-08T20:45:24.991731",
       "market_odds": {},
       "confidence": "LOW",
       "bet_recommendation": "No value identified"
