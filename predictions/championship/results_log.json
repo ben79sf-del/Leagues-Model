@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-13T00:09:49.221474",
+  "last_updated": "2026-12-14T00:00:39.068474",
   "matches_scored": [
     561761,
     561762,
@@ -246,6 +246,7 @@
     562003,
     562004,
     562005,
+    562006,
     562008,
     562009,
     562010,
@@ -9317,17 +9318,52 @@
       },
       "value_bets_results": [],
       "scored_at": "2026-12-13T00:09:49.221443"
+    },
+    {
+      "fixture_id": 562006,
+      "date": "2026-12-11",
+      "home_team": "Bolton Wanderers FC",
+      "away_team": "Wrexham AFC",
+      "score": "1-0",
+      "matchday": 21,
+      "scored_1x2": {
+        "predicted_outcome": "A",
+        "actual_outcome": "H",
+        "correct": false,
+        "brier_score": 0.6912,
+        "model_probs": {
+          "home": 0.3327,
+          "draw": 0.2258,
+          "away": 0.4415
+        }
+      },
+      "scored_totals": {
+        "line": 2.5,
+        "predicted": "Over",
+        "actual": "Under",
+        "correct": false,
+        "p_over": 0.7107,
+        "actual_total_goals": 1
+      },
+      "scored_btts": {
+        "predicted": "Yes",
+        "actual": "No",
+        "correct": false,
+        "p_btts": 0.7097
+      },
+      "value_bets_results": [],
+      "scored_at": "2026-12-14T00:00:39.068435"
     }
   ],
   "summary": {
-    "total_matches": 250,
+    "total_matches": 251,
     "1x2_correct": 107,
-    "1x2_accuracy": 0.428,
-    "avg_brier_score": 0.6645,
+    "1x2_accuracy": 0.4263,
+    "avg_brier_score": 0.6646,
     "totals_correct": 111,
-    "totals_accuracy": 0.444,
+    "totals_accuracy": 0.4422,
     "btts_correct": 139,
-    "btts_accuracy": 0.556,
+    "btts_accuracy": 0.5538,
     "value_bets": {
       "total_bets": 35,
       "wins": 10,
@@ -9440,17 +9476,11 @@
         "correct": 4
       },
       "21": {
-        "n": 10,
+        "n": 11,
         "correct": 4
       }
     },
     "last_5_results": [
-      {
-        "match": "Blackburn Rovers FC 0-1 Derby County FC",
-        "predicted": "H",
-        "actual": "A",
-        "correct": false
-      },
       {
         "match": "Portsmouth FC 0-1 Birmingham City FC",
         "predicted": "H",
@@ -9471,6 +9501,12 @@
       },
       {
         "match": "Cardiff City FC 4-1 Southampton FC",
+        "predicted": "A",
+        "actual": "H",
+        "correct": false
+      },
+      {
+        "match": "Bolton Wanderers FC 1-0 Wrexham AFC",
         "predicted": "A",
         "actual": "H",
         "correct": false
