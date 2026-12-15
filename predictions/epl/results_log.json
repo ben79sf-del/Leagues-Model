@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-13T00:09:34.846225",
+  "last_updated": "2026-12-15T04:57:13.316938",
   "matches_scored": [
     560542,
     560543,
@@ -141,7 +141,12 @@
     560679,
     560680,
     560681,
+    560682,
+    560683,
+    560685,
     560686,
+    560687,
+    560688,
     560689,
     560690,
     560691
@@ -5366,17 +5371,192 @@
       },
       "value_bets_results": [],
       "scored_at": "2026-12-13T00:09:34.846189"
+    },
+    {
+      "fixture_id": 560682,
+      "date": "2026-12-13",
+      "home_team": "Sunderland AFC",
+      "away_team": "Nottingham Forest FC",
+      "score": "2-2",
+      "matchday": 15,
+      "scored_1x2": {
+        "predicted_outcome": "A",
+        "actual_outcome": "D",
+        "correct": false,
+        "brier_score": 0.6542,
+        "model_probs": {
+          "home": 0.3053,
+          "draw": 0.3402,
+          "away": 0.3545
+        }
+      },
+      "scored_totals": {
+        "line": 2.5,
+        "predicted": "Under",
+        "actual": "Over",
+        "correct": false,
+        "p_over": 0.3163,
+        "actual_total_goals": 4
+      },
+      "scored_btts": {
+        "predicted": "No",
+        "actual": "Yes",
+        "correct": false,
+        "p_btts": 0.4076
+      },
+      "value_bets_results": [],
+      "scored_at": "2026-12-15T04:57:10.420235"
+    },
+    {
+      "fixture_id": 560685,
+      "date": "2026-12-13",
+      "home_team": "Brighton & Hove Albion FC",
+      "away_team": "Everton FC",
+      "score": "2-1",
+      "matchday": 15,
+      "scored_1x2": {
+        "predicted_outcome": "H",
+        "actual_outcome": "H",
+        "correct": true,
+        "brier_score": 0.2754,
+        "model_probs": {
+          "home": 0.5763,
+          "draw": 0.2671,
+          "away": 0.1566
+        }
+      },
+      "scored_totals": {
+        "line": 2.5,
+        "predicted": "Under",
+        "actual": "Over",
+        "correct": false,
+        "p_over": 0.4334,
+        "actual_total_goals": 3
+      },
+      "scored_btts": {
+        "predicted": "No",
+        "actual": "Yes",
+        "correct": false,
+        "p_btts": 0.4418
+      },
+      "value_bets_results": [],
+      "scored_at": "2026-12-15T04:57:11.152246"
+    },
+    {
+      "fixture_id": 560688,
+      "date": "2026-12-13",
+      "home_team": "Arsenal FC",
+      "away_team": "AFC Bournemouth",
+      "score": "4-1",
+      "matchday": 15,
+      "scored_1x2": {
+        "predicted_outcome": "H",
+        "actual_outcome": "H",
+        "correct": true,
+        "brier_score": 0.2506,
+        "model_probs": {
+          "home": 0.5965,
+          "draw": 0.2584,
+          "away": 0.1451
+        }
+      },
+      "scored_totals": {
+        "line": 2.5,
+        "predicted": "Under",
+        "actual": "Over",
+        "correct": false,
+        "p_over": 0.4443,
+        "actual_total_goals": 5
+      },
+      "scored_btts": {
+        "predicted": "No",
+        "actual": "Yes",
+        "correct": false,
+        "p_btts": 0.4399
+      },
+      "value_bets_results": [],
+      "scored_at": "2026-12-15T04:57:11.857254"
+    },
+    {
+      "fixture_id": 560687,
+      "date": "2026-12-13",
+      "home_team": "Coventry City FC",
+      "away_team": "Aston Villa FC",
+      "score": "0-6",
+      "matchday": 15,
+      "scored_1x2": {
+        "predicted_outcome": "A",
+        "actual_outcome": "A",
+        "correct": true,
+        "brier_score": 0.3719,
+        "model_probs": {
+          "home": 0.263,
+          "draw": 0.2347,
+          "away": 0.5024
+        }
+      },
+      "scored_totals": {
+        "line": 2.5,
+        "predicted": "Over",
+        "actual": "Over",
+        "correct": true,
+        "p_over": 0.6742,
+        "actual_total_goals": 6
+      },
+      "scored_btts": {
+        "predicted": "Yes",
+        "actual": "No",
+        "correct": false,
+        "p_btts": 0.6735
+      },
+      "value_bets_results": [],
+      "scored_at": "2026-12-15T04:57:12.607765"
+    },
+    {
+      "fixture_id": 560683,
+      "date": "2026-12-13",
+      "home_team": "Crystal Palace FC",
+      "away_team": "Manchester United FC",
+      "score": "2-1",
+      "matchday": 15,
+      "scored_1x2": {
+        "predicted_outcome": "A",
+        "actual_outcome": "H",
+        "correct": false,
+        "brier_score": 0.656,
+        "model_probs": {
+          "home": 0.3463,
+          "draw": 0.2399,
+          "away": 0.4137
+        }
+      },
+      "scored_totals": {
+        "line": 2.5,
+        "predicted": "Over",
+        "actual": "Over",
+        "correct": true,
+        "p_over": 0.6902,
+        "actual_total_goals": 3
+      },
+      "scored_btts": {
+        "predicted": "Yes",
+        "actual": "Yes",
+        "correct": true,
+        "p_btts": 0.7001
+      },
+      "value_bets_results": [],
+      "scored_at": "2026-12-15T04:57:13.316913"
     }
   ],
   "summary": {
-    "total_matches": 144,
-    "1x2_correct": 66,
-    "1x2_accuracy": 0.4583,
-    "avg_brier_score": 0.623,
-    "totals_correct": 81,
-    "totals_accuracy": 0.5625,
-    "btts_correct": 72,
-    "btts_accuracy": 0.5,
+    "total_matches": 149,
+    "1x2_correct": 69,
+    "1x2_accuracy": 0.4631,
+    "avg_brier_score": 0.617,
+    "totals_correct": 83,
+    "totals_accuracy": 0.557,
+    "btts_correct": 73,
+    "btts_accuracy": 0.4899,
     "value_bets": {
       "total_bets": 20,
       "wins": 8,
@@ -5465,39 +5645,39 @@
         "correct": 2
       },
       "15": {
-        "n": 4,
-        "correct": 2
+        "n": 9,
+        "correct": 5
       }
     },
     "last_5_results": [
       {
-        "match": "Tottenham Hotspur FC 1-1 Arsenal FC",
+        "match": "Sunderland AFC 2-2 Nottingham Forest FC",
         "predicted": "A",
         "actual": "D",
         "correct": false
       },
       {
-        "match": "Ipswich Town FC 0-3 Newcastle United FC",
+        "match": "Brighton & Hove Albion FC 2-1 Everton FC",
+        "predicted": "H",
+        "actual": "H",
+        "correct": true
+      },
+      {
+        "match": "Arsenal FC 4-1 AFC Bournemouth",
+        "predicted": "H",
+        "actual": "H",
+        "correct": true
+      },
+      {
+        "match": "Coventry City FC 0-6 Aston Villa FC",
         "predicted": "A",
         "actual": "A",
         "correct": true
       },
       {
-        "match": "Liverpool FC 0-0 Leeds United FC",
-        "predicted": "H",
-        "actual": "D",
-        "correct": false
-      },
-      {
-        "match": "Fulham FC 0-2 Brentford FC",
+        "match": "Crystal Palace FC 2-1 Manchester United FC",
         "predicted": "A",
-        "actual": "A",
-        "correct": true
-      },
-      {
-        "match": "Manchester City FC 3-3 Chelsea FC",
-        "predicted": "H",
-        "actual": "D",
+        "actual": "H",
         "correct": false
       }
     ]
