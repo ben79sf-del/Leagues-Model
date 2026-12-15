@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-14T00:00:39.068474",
+  "last_updated": "2026-12-15T04:57:17.050257",
   "matches_scored": [
     561761,
     561762,
@@ -247,6 +247,7 @@
     562004,
     562005,
     562006,
+    562007,
     562008,
     562009,
     562010,
@@ -9353,17 +9354,52 @@
       },
       "value_bets_results": [],
       "scored_at": "2026-12-14T00:00:39.068435"
+    },
+    {
+      "fixture_id": 562007,
+      "date": "2026-12-13",
+      "home_team": "Lincoln City FC",
+      "away_team": "Norwich City FC",
+      "score": "2-2",
+      "matchday": 21,
+      "scored_1x2": {
+        "predicted_outcome": "A",
+        "actual_outcome": "D",
+        "correct": false,
+        "brier_score": 0.9703,
+        "model_probs": {
+          "home": 0.1989,
+          "draw": 0.2257,
+          "away": 0.5755
+        }
+      },
+      "scored_totals": {
+        "line": 2.5,
+        "predicted": "Over",
+        "actual": "Over",
+        "correct": true,
+        "p_over": 0.6039,
+        "actual_total_goals": 4
+      },
+      "scored_btts": {
+        "predicted": "Yes",
+        "actual": "Yes",
+        "correct": true,
+        "p_btts": 0.5876
+      },
+      "value_bets_results": [],
+      "scored_at": "2026-12-15T04:57:17.050229"
     }
   ],
   "summary": {
-    "total_matches": 251,
+    "total_matches": 252,
     "1x2_correct": 107,
-    "1x2_accuracy": 0.4263,
-    "avg_brier_score": 0.6646,
-    "totals_correct": 111,
-    "totals_accuracy": 0.4422,
-    "btts_correct": 139,
-    "btts_accuracy": 0.5538,
+    "1x2_accuracy": 0.4246,
+    "avg_brier_score": 0.6658,
+    "totals_correct": 112,
+    "totals_accuracy": 0.4444,
+    "btts_correct": 140,
+    "btts_accuracy": 0.5556,
     "value_bets": {
       "total_bets": 35,
       "wins": 10,
@@ -9476,17 +9512,11 @@
         "correct": 4
       },
       "21": {
-        "n": 11,
+        "n": 12,
         "correct": 4
       }
     },
     "last_5_results": [
-      {
-        "match": "Portsmouth FC 0-1 Birmingham City FC",
-        "predicted": "H",
-        "actual": "A",
-        "correct": false
-      },
       {
         "match": "Sheffield United FC 3-0 Burnley FC",
         "predicted": "H",
@@ -9509,6 +9539,12 @@
         "match": "Bolton Wanderers FC 1-0 Wrexham AFC",
         "predicted": "A",
         "actual": "H",
+        "correct": false
+      },
+      {
+        "match": "Lincoln City FC 2-2 Norwich City FC",
+        "predicted": "A",
+        "actual": "D",
         "correct": false
       }
     ]
