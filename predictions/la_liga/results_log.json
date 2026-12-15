@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-14T00:00:47.321871",
+  "last_updated": "2026-12-15T04:57:20.560405",
   "matches_scored": [
     564628,
     564629,
@@ -151,6 +151,7 @@
     564775,
     564776,
     564777,
+    564778,
     564779,
     564780,
     564781,
@@ -5924,17 +5925,52 @@
       },
       "value_bets_results": [],
       "scored_at": "2026-12-14T00:00:47.321838"
+    },
+    {
+      "fixture_id": 564778,
+      "date": "2026-12-14",
+      "home_team": "RCD Espanyol de Barcelona",
+      "away_team": "RC Celta de Vigo",
+      "score": "1-1",
+      "matchday": 16,
+      "scored_1x2": {
+        "predicted_outcome": "H",
+        "actual_outcome": "D",
+        "correct": false,
+        "brier_score": 0.6729,
+        "model_probs": {
+          "home": 0.3606,
+          "draw": 0.3309,
+          "away": 0.3085
+        }
+      },
+      "scored_totals": {
+        "line": 2.5,
+        "predicted": "Under",
+        "actual": "Under",
+        "correct": true,
+        "p_over": 0.3193,
+        "actual_total_goals": 2
+      },
+      "scored_btts": {
+        "predicted": "No",
+        "actual": "Yes",
+        "correct": false,
+        "p_btts": 0.406
+      },
+      "value_bets_results": [],
+      "scored_at": "2026-12-15T04:57:20.560377"
     }
   ],
   "summary": {
-    "total_matches": 161,
+    "total_matches": 162,
     "1x2_correct": 86,
-    "1x2_accuracy": 0.5342,
-    "avg_brier_score": 0.568,
-    "totals_correct": 99,
-    "totals_accuracy": 0.6149,
+    "1x2_accuracy": 0.5309,
+    "avg_brier_score": 0.5687,
+    "totals_correct": 100,
+    "totals_accuracy": 0.6173,
     "btts_correct": 92,
-    "btts_accuracy": 0.5714,
+    "btts_accuracy": 0.5679,
     "value_bets": {
       "total_bets": 14,
       "wins": 6,
@@ -6024,17 +6060,11 @@
         "correct": 5
       },
       "16": {
-        "n": 9,
+        "n": 10,
         "correct": 4
       }
     },
     "last_5_results": [
-      {
-        "match": "Elche CF 0-0 Sevilla FC",
-        "predicted": "H",
-        "actual": "D",
-        "correct": false
-      },
       {
         "match": "Club Atl\u00e9tico de Madrid 2-2 Valencia CF",
         "predicted": "H",
@@ -6058,6 +6088,12 @@
         "predicted": "H",
         "actual": "H",
         "correct": true
+      },
+      {
+        "match": "RCD Espanyol de Barcelona 1-1 RC Celta de Vigo",
+        "predicted": "H",
+        "actual": "D",
+        "correct": false
       }
     ]
   }
