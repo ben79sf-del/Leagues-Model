@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-15T04:57:13.316938",
+  "last_updated": "2026-12-16T03:53:04.015134",
   "matches_scored": [
     560542,
     560543,
@@ -143,6 +143,7 @@
     560681,
     560682,
     560683,
+    560684,
     560685,
     560686,
     560687,
@@ -5546,17 +5547,52 @@
       },
       "value_bets_results": [],
       "scored_at": "2026-12-15T04:57:13.316913"
+    },
+    {
+      "fixture_id": 560684,
+      "date": "2026-12-14",
+      "home_team": "Hull City AFC",
+      "away_team": "Tottenham Hotspur FC",
+      "score": "2-0",
+      "matchday": 15,
+      "scored_1x2": {
+        "predicted_outcome": "H",
+        "actual_outcome": "H",
+        "correct": true,
+        "brier_score": 0.3932,
+        "model_probs": {
+          "home": 0.4919,
+          "draw": 0.3087,
+          "away": 0.1994
+        }
+      },
+      "scored_totals": {
+        "line": 2.5,
+        "predicted": "Under",
+        "actual": "Under",
+        "correct": true,
+        "p_over": 0.3564,
+        "actual_total_goals": 2
+      },
+      "scored_btts": {
+        "predicted": "No",
+        "actual": "No",
+        "correct": true,
+        "p_btts": 0.4121
+      },
+      "value_bets_results": [],
+      "scored_at": "2026-12-16T03:53:04.015101"
     }
   ],
   "summary": {
-    "total_matches": 149,
-    "1x2_correct": 69,
-    "1x2_accuracy": 0.4631,
-    "avg_brier_score": 0.617,
-    "totals_correct": 83,
-    "totals_accuracy": 0.557,
-    "btts_correct": 73,
-    "btts_accuracy": 0.4899,
+    "total_matches": 150,
+    "1x2_correct": 70,
+    "1x2_accuracy": 0.4667,
+    "avg_brier_score": 0.6155,
+    "totals_correct": 84,
+    "totals_accuracy": 0.56,
+    "btts_correct": 74,
+    "btts_accuracy": 0.4933,
     "value_bets": {
       "total_bets": 20,
       "wins": 8,
@@ -5645,17 +5681,11 @@
         "correct": 2
       },
       "15": {
-        "n": 9,
-        "correct": 5
+        "n": 10,
+        "correct": 6
       }
     },
     "last_5_results": [
-      {
-        "match": "Sunderland AFC 2-2 Nottingham Forest FC",
-        "predicted": "A",
-        "actual": "D",
-        "correct": false
-      },
       {
         "match": "Brighton & Hove Albion FC 2-1 Everton FC",
         "predicted": "H",
@@ -5679,6 +5709,12 @@
         "predicted": "A",
         "actual": "H",
         "correct": false
+      },
+      {
+        "match": "Hull City AFC 2-0 Tottenham Hotspur FC",
+        "predicted": "H",
+        "actual": "H",
+        "correct": true
       }
     ]
   }
