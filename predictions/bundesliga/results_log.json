@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-14T00:00:57.707389",
+  "last_updated": "2026-12-19T14:35:19.767180",
   "matches_scored": [
     565776,
     565777,
@@ -117,7 +117,8 @@
     565889,
     565890,
     565891,
-    565892
+    565892,
+    565894
   ],
   "results": [
     {
@@ -4286,17 +4287,52 @@
       },
       "value_bets_results": [],
       "scored_at": "2026-12-14T00:00:57.707362"
+    },
+    {
+      "fixture_id": 565894,
+      "date": "2026-12-18",
+      "home_team": "FC Bayern M\u00fcnchen",
+      "away_team": "SV Werder Bremen",
+      "score": "2-0",
+      "matchday": 14,
+      "scored_1x2": {
+        "predicted_outcome": "H",
+        "actual_outcome": "H",
+        "correct": true,
+        "brier_score": 0.0415,
+        "model_probs": {
+          "home": 0.8358,
+          "draw": 0.1047,
+          "away": 0.0594
+        }
+      },
+      "scored_totals": {
+        "line": 2.5,
+        "predicted": "Over",
+        "actual": "Under",
+        "correct": false,
+        "p_over": 0.7941,
+        "actual_total_goals": 2
+      },
+      "scored_btts": {
+        "predicted": "Yes",
+        "actual": "No",
+        "correct": false,
+        "p_btts": 0.5665
+      },
+      "value_bets_results": [],
+      "scored_at": "2026-12-19T14:35:19.767158"
     }
   ],
   "summary": {
-    "total_matches": 117,
-    "1x2_correct": 57,
-    "1x2_accuracy": 0.4872,
-    "avg_brier_score": 0.6377,
+    "total_matches": 118,
+    "1x2_correct": 58,
+    "1x2_accuracy": 0.4915,
+    "avg_brier_score": 0.6326,
     "totals_correct": 80,
-    "totals_accuracy": 0.6838,
+    "totals_accuracy": 0.678,
     "btts_correct": 76,
-    "btts_accuracy": 0.6496,
+    "btts_accuracy": 0.6441,
     "value_bets": {
       "total_bets": 8,
       "wins": 2,
@@ -4365,15 +4401,13 @@
       "13": {
         "n": 9,
         "correct": 3
+      },
+      "14": {
+        "n": 1,
+        "correct": 1
       }
     },
     "last_5_results": [
-      {
-        "match": "1. FC K\u00f6ln 4-1 RB Leipzig",
-        "predicted": "A",
-        "actual": "H",
-        "correct": false
-      },
       {
         "match": "Borussia M\u00f6nchengladbach 2-2 Eintracht Frankfurt",
         "predicted": "H",
@@ -4396,6 +4430,12 @@
         "match": "SV Werder Bremen 0-3 Bayer 04 Leverkusen",
         "predicted": "A",
         "actual": "A",
+        "correct": true
+      },
+      {
+        "match": "FC Bayern M\u00fcnchen 2-0 SV Werder Bremen",
+        "predicted": "H",
+        "actual": "H",
         "correct": true
       }
     ]
