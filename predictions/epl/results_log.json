@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-16T03:53:04.015134",
+  "last_updated": "2026-12-19T14:35:03.781287",
   "matches_scored": [
     560542,
     560543,
@@ -150,7 +150,8 @@
     560688,
     560689,
     560690,
-    560691
+    560691,
+    560695
   ],
   "results": [
     {
@@ -5582,17 +5583,52 @@
       },
       "value_bets_results": [],
       "scored_at": "2026-12-16T03:53:04.015101"
+    },
+    {
+      "fixture_id": 560695,
+      "date": "2026-12-19",
+      "home_team": "Brentford FC",
+      "away_team": "Newcastle United FC",
+      "score": "1-4",
+      "matchday": 16,
+      "scored_1x2": {
+        "predicted_outcome": "H",
+        "actual_outcome": "A",
+        "correct": false,
+        "brier_score": 1.0303,
+        "model_probs": {
+          "home": 0.5633,
+          "draw": 0.2448,
+          "away": 0.1919
+        }
+      },
+      "scored_totals": {
+        "line": 2.5,
+        "predicted": "Over",
+        "actual": "Over",
+        "correct": true,
+        "p_over": 0.5634,
+        "actual_total_goals": 5
+      },
+      "scored_btts": {
+        "predicted": "Yes",
+        "actual": "Yes",
+        "correct": true,
+        "p_btts": 0.5614
+      },
+      "value_bets_results": [],
+      "scored_at": "2026-12-19T14:35:03.781260"
     }
   ],
   "summary": {
-    "total_matches": 150,
+    "total_matches": 151,
     "1x2_correct": 70,
-    "1x2_accuracy": 0.4667,
-    "avg_brier_score": 0.6155,
-    "totals_correct": 84,
-    "totals_accuracy": 0.56,
-    "btts_correct": 74,
-    "btts_accuracy": 0.4933,
+    "1x2_accuracy": 0.4636,
+    "avg_brier_score": 0.6182,
+    "totals_correct": 85,
+    "totals_accuracy": 0.5629,
+    "btts_correct": 75,
+    "btts_accuracy": 0.4967,
     "value_bets": {
       "total_bets": 20,
       "wins": 8,
@@ -5683,15 +5719,13 @@
       "15": {
         "n": 10,
         "correct": 6
+      },
+      "16": {
+        "n": 1,
+        "correct": 0
       }
     },
     "last_5_results": [
-      {
-        "match": "Brighton & Hove Albion FC 2-1 Everton FC",
-        "predicted": "H",
-        "actual": "H",
-        "correct": true
-      },
       {
         "match": "Arsenal FC 4-1 AFC Bournemouth",
         "predicted": "H",
@@ -5715,6 +5749,12 @@
         "predicted": "H",
         "actual": "H",
         "correct": true
+      },
+      {
+        "match": "Brentford FC 1-4 Newcastle United FC",
+        "predicted": "H",
+        "actual": "A",
+        "correct": false
       }
     ]
   }
