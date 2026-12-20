@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-19T14:35:19.767180",
+  "last_updated": "2026-12-20T14:33:20.718612",
   "matches_scored": [
     565776,
     565777,
@@ -118,7 +118,12 @@
     565890,
     565891,
     565892,
-    565894
+    565894,
+    565895,
+    565896,
+    565898,
+    565899,
+    565901
   ],
   "results": [
     {
@@ -4322,17 +4327,192 @@
       },
       "value_bets_results": [],
       "scored_at": "2026-12-19T14:35:19.767158"
+    },
+    {
+      "fixture_id": 565895,
+      "date": "2026-12-19",
+      "home_team": "SV 07 Elversberg",
+      "away_team": "Hamburger SV",
+      "score": "1-1",
+      "matchday": 14,
+      "scored_1x2": {
+        "predicted_outcome": "H",
+        "actual_outcome": "D",
+        "correct": false,
+        "brier_score": 1.1019,
+        "model_probs": {
+          "home": 0.6444,
+          "draw": 0.1884,
+          "away": 0.1672
+        }
+      },
+      "scored_totals": {
+        "line": 2.5,
+        "predicted": "Over",
+        "actual": "Under",
+        "correct": false,
+        "p_over": 0.704,
+        "actual_total_goals": 2
+      },
+      "scored_btts": {
+        "predicted": "Yes",
+        "actual": "Yes",
+        "correct": true,
+        "p_btts": 0.6404
+      },
+      "value_bets_results": [],
+      "scored_at": "2026-12-20T14:33:17.834543"
+    },
+    {
+      "fixture_id": 565896,
+      "date": "2026-12-19",
+      "home_team": "Bayer 04 Leverkusen",
+      "away_team": "Eintracht Frankfurt",
+      "score": "4-1",
+      "matchday": 14,
+      "scored_1x2": {
+        "predicted_outcome": "H",
+        "actual_outcome": "H",
+        "correct": true,
+        "brier_score": 0.124,
+        "model_probs": {
+          "home": 0.7129,
+          "draw": 0.1567,
+          "away": 0.1304
+        }
+      },
+      "scored_totals": {
+        "line": 2.5,
+        "predicted": "Over",
+        "actual": "Over",
+        "correct": true,
+        "p_over": 0.7752,
+        "actual_total_goals": 5
+      },
+      "scored_btts": {
+        "predicted": "Yes",
+        "actual": "Yes",
+        "correct": true,
+        "p_btts": 0.6666
+      },
+      "value_bets_results": [],
+      "scored_at": "2026-12-20T14:33:18.525268"
+    },
+    {
+      "fixture_id": 565899,
+      "date": "2026-12-19",
+      "home_team": "1. FSV Mainz 05",
+      "away_team": "1. FC K\u00f6ln",
+      "score": "2-2",
+      "matchday": 14,
+      "scored_1x2": {
+        "predicted_outcome": "H",
+        "actual_outcome": "D",
+        "correct": false,
+        "brier_score": 0.8815,
+        "model_probs": {
+          "home": 0.46,
+          "draw": 0.2389,
+          "away": 0.3011
+        }
+      },
+      "scored_totals": {
+        "line": 2.5,
+        "predicted": "Over",
+        "actual": "Over",
+        "correct": true,
+        "p_over": 0.6241,
+        "actual_total_goals": 4
+      },
+      "scored_btts": {
+        "predicted": "Yes",
+        "actual": "Yes",
+        "correct": true,
+        "p_btts": 0.6378
+      },
+      "value_bets_results": [],
+      "scored_at": "2026-12-20T14:33:19.268227"
+    },
+    {
+      "fixture_id": 565901,
+      "date": "2026-12-19",
+      "home_team": "FC Augsburg",
+      "away_team": "SC Paderborn 07",
+      "score": "3-2",
+      "matchday": 14,
+      "scored_1x2": {
+        "predicted_outcome": "H",
+        "actual_outcome": "H",
+        "correct": true,
+        "brier_score": 0.3072,
+        "model_probs": {
+          "home": 0.5476,
+          "draw": 0.2151,
+          "away": 0.2373
+        }
+      },
+      "scored_totals": {
+        "line": 2.5,
+        "predicted": "Over",
+        "actual": "Over",
+        "correct": true,
+        "p_over": 0.6816,
+        "actual_total_goals": 5
+      },
+      "scored_btts": {
+        "predicted": "Yes",
+        "actual": "Yes",
+        "correct": true,
+        "p_btts": 0.6625
+      },
+      "value_bets_results": [],
+      "scored_at": "2026-12-20T14:33:20.000605"
+    },
+    {
+      "fixture_id": 565898,
+      "date": "2026-12-19",
+      "home_team": "RB Leipzig",
+      "away_team": "Borussia Dortmund",
+      "score": "2-0",
+      "matchday": 14,
+      "scored_1x2": {
+        "predicted_outcome": "H",
+        "actual_outcome": "H",
+        "correct": true,
+        "brier_score": 0.5504,
+        "model_probs": {
+          "home": 0.3973,
+          "draw": 0.2488,
+          "away": 0.3539
+        }
+      },
+      "scored_totals": {
+        "line": 2.5,
+        "predicted": "Over",
+        "actual": "Under",
+        "correct": false,
+        "p_over": 0.5965,
+        "actual_total_goals": 2
+      },
+      "scored_btts": {
+        "predicted": "Yes",
+        "actual": "No",
+        "correct": false,
+        "p_btts": 0.6233
+      },
+      "value_bets_results": [],
+      "scored_at": "2026-12-20T14:33:20.718589"
     }
   ],
   "summary": {
-    "total_matches": 118,
-    "1x2_correct": 58,
-    "1x2_accuracy": 0.4915,
-    "avg_brier_score": 0.6326,
-    "totals_correct": 80,
-    "totals_accuracy": 0.678,
-    "btts_correct": 76,
-    "btts_accuracy": 0.6441,
+    "total_matches": 123,
+    "1x2_correct": 61,
+    "1x2_accuracy": 0.4959,
+    "avg_brier_score": 0.631,
+    "totals_correct": 83,
+    "totals_accuracy": 0.6748,
+    "btts_correct": 80,
+    "btts_accuracy": 0.6504,
     "value_bets": {
       "total_bets": 8,
       "wins": 2,
@@ -4403,37 +4583,37 @@
         "correct": 3
       },
       "14": {
-        "n": 1,
-        "correct": 1
+        "n": 6,
+        "correct": 4
       }
     },
     "last_5_results": [
       {
-        "match": "Borussia M\u00f6nchengladbach 2-2 Eintracht Frankfurt",
+        "match": "SV 07 Elversberg 1-1 Hamburger SV",
         "predicted": "H",
         "actual": "D",
         "correct": false
       },
       {
-        "match": "1. FSV Mainz 05 1-4 SC Freiburg",
+        "match": "Bayer 04 Leverkusen 4-1 Eintracht Frankfurt",
         "predicted": "H",
-        "actual": "A",
-        "correct": false
-      },
-      {
-        "match": "TSG 1899 Hoffenheim 3-1 FC Bayern M\u00fcnchen",
-        "predicted": "A",
         "actual": "H",
-        "correct": false
-      },
-      {
-        "match": "SV Werder Bremen 0-3 Bayer 04 Leverkusen",
-        "predicted": "A",
-        "actual": "A",
         "correct": true
       },
       {
-        "match": "FC Bayern M\u00fcnchen 2-0 SV Werder Bremen",
+        "match": "1. FSV Mainz 05 2-2 1. FC K\u00f6ln",
+        "predicted": "H",
+        "actual": "D",
+        "correct": false
+      },
+      {
+        "match": "FC Augsburg 3-2 SC Paderborn 07",
+        "predicted": "H",
+        "actual": "H",
+        "correct": true
+      },
+      {
+        "match": "RB Leipzig 2-0 Borussia Dortmund",
         "predicted": "H",
         "actual": "H",
         "correct": true
