@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-21T18:10:17.486877",
+  "last_updated": "2026-12-22T16:01:28.980277",
   "matches_scored": [
     564628,
     564629,
@@ -161,6 +161,7 @@
     564785,
     564786,
     564787,
+    564788,
     564789,
     564790,
     564791,
@@ -6284,17 +6285,52 @@
       },
       "value_bets_results": [],
       "scored_at": "2026-12-21T18:10:17.486848"
+    },
+    {
+      "fixture_id": 564788,
+      "date": "2026-12-21",
+      "home_team": "Athletic Club",
+      "away_team": "Real Betis Balompi\u00e9",
+      "score": "2-1",
+      "matchday": 17,
+      "scored_1x2": {
+        "predicted_outcome": "H",
+        "actual_outcome": "H",
+        "correct": true,
+        "brier_score": 0.4996,
+        "model_probs": {
+          "home": 0.4234,
+          "draw": 0.2677,
+          "away": 0.3089
+        }
+      },
+      "scored_totals": {
+        "line": 2.5,
+        "predicted": "Over",
+        "actual": "Over",
+        "correct": true,
+        "p_over": 0.5372,
+        "actual_total_goals": 3
+      },
+      "scored_btts": {
+        "predicted": "Yes",
+        "actual": "Yes",
+        "correct": true,
+        "p_btts": 0.5782
+      },
+      "value_bets_results": [],
+      "scored_at": "2026-12-22T16:01:28.980250"
     }
   ],
   "summary": {
-    "total_matches": 171,
-    "1x2_correct": 93,
-    "1x2_accuracy": 0.5439,
-    "avg_brier_score": 0.558,
-    "totals_correct": 107,
-    "totals_accuracy": 0.6257,
-    "btts_correct": 96,
-    "btts_accuracy": 0.5614,
+    "total_matches": 172,
+    "1x2_correct": 94,
+    "1x2_accuracy": 0.5465,
+    "avg_brier_score": 0.5577,
+    "totals_correct": 108,
+    "totals_accuracy": 0.6279,
+    "btts_correct": 97,
+    "btts_accuracy": 0.564,
     "value_bets": {
       "total_bets": 14,
       "wins": 6,
@@ -6388,17 +6424,11 @@
         "correct": 4
       },
       "17": {
-        "n": 9,
-        "correct": 7
+        "n": 10,
+        "correct": 8
       }
     },
     "last_5_results": [
-      {
-        "match": "Rayo Vallecano de Madrid 3-2 M\u00e1laga CF",
-        "predicted": "H",
-        "actual": "H",
-        "correct": true
-      },
       {
         "match": "RC Celta de Vigo 0-2 Club Atl\u00e9tico de Madrid",
         "predicted": "A",
@@ -6421,6 +6451,12 @@
         "match": "RC Deportivo La Coru\u00f1a 0-3 Real Madrid CF",
         "predicted": "A",
         "actual": "A",
+        "correct": true
+      },
+      {
+        "match": "Athletic Club 2-1 Real Betis Balompi\u00e9",
+        "predicted": "H",
+        "actual": "H",
         "correct": true
       }
     ]
