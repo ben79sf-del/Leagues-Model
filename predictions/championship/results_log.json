@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-20T14:33:08.879940",
+  "last_updated": "2026-12-26T15:01:37.389163",
   "matches_scored": [
     561761,
     561762,
@@ -264,7 +264,9 @@
     562021,
     562022,
     562023,
-    562024
+    562024,
+    562025,
+    562026
   ],
   "results": [
     {
@@ -9821,17 +9823,87 @@
       },
       "value_bets_results": [],
       "scored_at": "2026-12-20T14:33:08.879917"
+    },
+    {
+      "fixture_id": 562025,
+      "date": "2026-12-26",
+      "home_team": "Bolton Wanderers FC",
+      "away_team": "Burnley FC",
+      "score": "2-1",
+      "matchday": 23,
+      "scored_1x2": {
+        "predicted_outcome": "H",
+        "actual_outcome": "H",
+        "correct": true,
+        "brier_score": 0.3021,
+        "model_probs": {
+          "home": 0.5528,
+          "draw": 0.1909,
+          "away": 0.2563
+        }
+      },
+      "scored_totals": {
+        "line": 2.5,
+        "predicted": "Over",
+        "actual": "Over",
+        "correct": true,
+        "p_over": 0.8199,
+        "actual_total_goals": 3
+      },
+      "scored_btts": {
+        "predicted": "Yes",
+        "actual": "Yes",
+        "correct": true,
+        "p_btts": 0.7801
+      },
+      "value_bets_results": [],
+      "scored_at": "2026-12-26T15:01:36.154535"
+    },
+    {
+      "fixture_id": 562026,
+      "date": "2026-12-26",
+      "home_team": "Sheffield United FC",
+      "away_team": "Middlesbrough FC",
+      "score": "1-0",
+      "matchday": 23,
+      "scored_1x2": {
+        "predicted_outcome": "A",
+        "actual_outcome": "H",
+        "correct": false,
+        "brier_score": 0.6604,
+        "model_probs": {
+          "home": 0.3383,
+          "draw": 0.288,
+          "away": 0.3737
+        }
+      },
+      "scored_totals": {
+        "line": 2.5,
+        "predicted": "Under",
+        "actual": "Under",
+        "correct": true,
+        "p_over": 0.4521,
+        "actual_total_goals": 1
+      },
+      "scored_btts": {
+        "predicted": "Yes",
+        "actual": "No",
+        "correct": false,
+        "p_btts": 0.514
+      },
+      "value_bets_results": [],
+      "scored_at": "2026-12-26T15:01:37.389136"
     }
   ],
   "summary": {
-    "total_matches": 264,
-    "1x2_correct": 111,
-    "1x2_accuracy": 0.4205,
-    "avg_brier_score": 0.6645,
-    "totals_correct": 118,
-    "totals_accuracy": 0.447,
-    "btts_correct": 147,
-    "btts_accuracy": 0.5568,
+    "total_matches": 266,
+    "1x2_correct": 112,
+    "1x2_accuracy": 0.4211,
+    "avg_brier_score": 0.6631,
+    "totals_correct": 120,
+    "totals_accuracy": 0.4511,
+    "btts_correct": 148,
+    "btts_accuracy": 0.5564,
     "value_bets": {
       "total_bets": 35,
       "wins": 10,
@@ -9950,21 +10022,13 @@
       "22": {
         "n": 12,
         "correct": 4
+      },
+      "23": {
+        "n": 2,
+        "correct": 1
       }
     },
     "last_5_results": [
-      {
-        "match": "Norwich City FC 3-1 Wolverhampton Wanderers FC",
-        "predicted": "A",
-        "actual": "H",
-        "correct": false
-      },
-      {
-        "match": "Burnley FC 3-3 Stoke City FC",
-        "predicted": "A",
-        "actual": "D",
-        "correct": false
-      },
       {
         "match": "Derby County FC 1-1 Lincoln City FC",
         "predicted": "H",
@@ -9982,6 +10046,18 @@
         "predicted": "H",
         "actual": "H",
         "correct": true
+      },
+      {
+        "match": "Bolton Wanderers FC 2-1 Burnley FC",
+        "predicted": "H",
+        "actual": "H",
+        "correct": true
+      },
+      {
+        "match": "Sheffield United FC 1-0 Middlesbrough FC",
+        "predicted": "A",
+        "actual": "H",
+        "correct": false
       }
     ]
   }
