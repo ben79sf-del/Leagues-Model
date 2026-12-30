@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-27T15:33:58.772109",
+  "last_updated": "2026-12-30T16:35:18.530465",
   "matches_scored": [
     561761,
     561762,
@@ -276,7 +276,19 @@
     562033,
     562034,
     562035,
-    562036
+    562036,
+    562037,
+    562038,
+    562039,
+    562040,
+    562041,
+    562042,
+    562043,
+    562044,
+    562045,
+    562046,
+    562047,
+    562048
   ],
   "results": [
     {
@@ -10253,17 +10265,437 @@
       },
       "value_bets_results": [],
       "scored_at": "2026-12-27T15:33:58.772086"
+    },
+    {
+      "fixture_id": 562044,
+      "date": "2026-12-29",
+      "home_team": "Wrexham AFC",
+      "away_team": "Blackburn Rovers FC",
+      "score": "0-1",
+      "matchday": 24,
+      "scored_1x2": {
+        "predicted_outcome": "H",
+        "actual_outcome": "A",
+        "correct": false,
+        "brier_score": 1.0749,
+        "model_probs": {
+          "home": 0.5579,
+          "draw": 0.2725,
+          "away": 0.1697
+        }
+      },
+      "scored_totals": {
+        "line": 2.5,
+        "predicted": "Under",
+        "actual": "Under",
+        "correct": true,
+        "p_over": 0.3958,
+        "actual_total_goals": 1
+      },
+      "scored_btts": {
+        "predicted": "No",
+        "actual": "No",
+        "correct": true,
+        "p_btts": 0.4153
+      },
+      "value_bets_results": [],
+      "scored_at": "2026-12-30T16:34:59.889556"
+    },
+    {
+      "fixture_id": 562037,
+      "date": "2026-12-29",
+      "home_team": "West Bromwich Albion FC",
+      "away_team": "Preston North End FC",
+      "score": "0-6",
+      "matchday": 24,
+      "scored_1x2": {
+        "predicted_outcome": "H",
+        "actual_outcome": "A",
+        "correct": false,
+        "brier_score": 1.0518,
+        "model_probs": {
+          "home": 0.5353,
+          "draw": 0.29,
+          "away": 0.1747
+        }
+      },
+      "scored_totals": {
+        "line": 2.5,
+        "predicted": "Under",
+        "actual": "Over",
+        "correct": false,
+        "p_over": 0.3499,
+        "actual_total_goals": 6
+      },
+      "scored_btts": {
+        "predicted": "No",
+        "actual": "No",
+        "correct": true,
+        "p_btts": 0.3844
+      },
+      "value_bets_results": [],
+      "scored_at": "2026-12-30T16:35:01.548899"
+    },
+    {
+      "fixture_id": 562038,
+      "date": "2026-12-29",
+      "home_team": "Derby County FC",
+      "away_team": "Sheffield United FC",
+      "score": "2-2",
+      "matchday": 24,
+      "scored_1x2": {
+        "predicted_outcome": "A",
+        "actual_outcome": "D",
+        "correct": false,
+        "brier_score": 0.7726,
+        "model_probs": {
+          "home": 0.3163,
+          "draw": 0.2839,
+          "away": 0.3997
+        }
+      },
+      "scored_totals": {
+        "line": 2.5,
+        "predicted": "Under",
+        "actual": "Over",
+        "correct": false,
+        "p_over": 0.4637,
+        "actual_total_goals": 4
+      },
+      "scored_btts": {
+        "predicted": "Yes",
+        "actual": "Yes",
+        "correct": true,
+        "p_btts": 0.5214
+      },
+      "value_bets_results": [],
+      "scored_at": "2026-12-30T16:35:03.204031"
+    },
+    {
+      "fixture_id": 562039,
+      "date": "2026-12-29",
+      "home_team": "Swansea City AFC",
+      "away_team": "Queens Park Rangers FC",
+      "score": "2-2",
+      "matchday": 24,
+      "scored_1x2": {
+        "predicted_outcome": "H",
+        "actual_outcome": "D",
+        "correct": false,
+        "brier_score": 0.8862,
+        "model_probs": {
+          "home": 0.4974,
+          "draw": 0.2438,
+          "away": 0.2588
+        }
+      },
+      "scored_totals": {
+        "line": 2.5,
+        "predicted": "Over",
+        "actual": "Over",
+        "correct": true,
+        "p_over": 0.5951,
+        "actual_total_goals": 4
+      },
+      "scored_btts": {
+        "predicted": "Yes",
+        "actual": "Yes",
+        "correct": true,
+        "p_btts": 0.6081
+      },
+      "value_bets_results": [],
+      "scored_at": "2026-12-30T16:35:04.843360"
+    },
+    {
+      "fixture_id": 562040,
+      "date": "2026-12-29",
+      "home_team": "Watford FC",
+      "away_team": "Wolverhampton Wanderers FC",
+      "score": "0-0",
+      "matchday": 24,
+      "scored_1x2": {
+        "predicted_outcome": "A",
+        "actual_outcome": "D",
+        "correct": false,
+        "brier_score": 0.9117,
+        "model_probs": {
+          "home": 0.2092,
+          "draw": 0.245,
+          "away": 0.5458
+        }
+      },
+      "scored_totals": {
+        "line": 2.5,
+        "predicted": "Over",
+        "actual": "Under",
+        "correct": false,
+        "p_over": 0.5419,
+        "actual_total_goals": 0
+      },
+      "scored_btts": {
+        "predicted": "Yes",
+        "actual": "No",
+        "correct": false,
+        "p_btts": 0.5481
+      },
+      "value_bets_results": [],
+      "scored_at": "2026-12-30T16:35:06.479892"
+    },
+    {
+      "fixture_id": 562042,
+      "date": "2026-12-29",
+      "home_team": "Norwich City FC",
+      "away_team": "Charlton Athletic FC",
+      "score": "1-0",
+      "matchday": 24,
+      "scored_1x2": {
+        "predicted_outcome": "H",
+        "actual_outcome": "H",
+        "correct": true,
+        "brier_score": 0.2264,
+        "model_probs": {
+          "home": 0.6133,
+          "draw": 0.2257,
+          "away": 0.161
+        }
+      },
+      "scored_totals": {
+        "line": 2.5,
+        "predicted": "Over",
+        "actual": "Under",
+        "correct": false,
+        "p_over": 0.5496,
+        "actual_total_goals": 1
+      },
+      "scored_btts": {
+        "predicted": "Yes",
+        "actual": "No",
+        "correct": false,
+        "p_btts": 0.5218
+      },
+      "value_bets_results": [],
+      "scored_at": "2026-12-30T16:35:08.191424"
+    },
+    {
+      "fixture_id": 562043,
+      "date": "2026-12-29",
+      "home_team": "Burnley FC",
+      "away_team": "Lincoln City FC",
+      "score": "1-0",
+      "matchday": 24,
+      "scored_1x2": {
+        "predicted_outcome": "H",
+        "actual_outcome": "H",
+        "correct": true,
+        "brier_score": 0.4715,
+        "model_probs": {
+          "home": 0.4395,
+          "draw": 0.2681,
+          "away": 0.2924
+        }
+      },
+      "scored_totals": {
+        "line": 2.5,
+        "predicted": "Over",
+        "actual": "Under",
+        "correct": false,
+        "p_over": 0.5166,
+        "actual_total_goals": 1
+      },
+      "scored_btts": {
+        "predicted": "Yes",
+        "actual": "No",
+        "correct": false,
+        "p_btts": 0.5582
+      },
+      "value_bets_results": [],
+      "scored_at": "2026-12-30T16:35:09.876947"
+    },
+    {
+      "fixture_id": 562046,
+      "date": "2026-12-29",
+      "home_team": "Middlesbrough FC",
+      "away_team": "Bolton Wanderers FC",
+      "score": "3-2",
+      "matchday": 24,
+      "scored_1x2": {
+        "predicted_outcome": "H",
+        "actual_outcome": "H",
+        "correct": true,
+        "brier_score": 0.1619,
+        "model_probs": {
+          "home": 0.6726,
+          "draw": 0.1875,
+          "away": 0.1399
+        }
+      },
+      "scored_totals": {
+        "line": 2.5,
+        "predicted": "Over",
+        "actual": "Over",
+        "correct": true,
+        "p_over": 0.6708,
+        "actual_total_goals": 5
+      },
+      "scored_btts": {
+        "predicted": "Yes",
+        "actual": "Yes",
+        "correct": true,
+        "p_btts": 0.5936
+      },
+      "value_bets_results": [],
+      "scored_at": "2026-12-30T16:35:11.637661"
+    },
+    {
+      "fixture_id": 562047,
+      "date": "2026-12-29",
+      "home_team": "Bristol City FC",
+      "away_team": "Stoke City FC",
+      "score": "0-3",
+      "matchday": 24,
+      "scored_1x2": {
+        "predicted_outcome": "A",
+        "actual_outcome": "A",
+        "correct": true,
+        "brier_score": 0.5065,
+        "model_probs": {
+          "home": 0.2884,
+          "draw": 0.2927,
+          "away": 0.4189
+        }
+      },
+      "scored_totals": {
+        "line": 2.5,
+        "predicted": "Under",
+        "actual": "Over",
+        "correct": false,
+        "p_over": 0.4231,
+        "actual_total_goals": 3
+      },
+      "scored_btts": {
+        "predicted": "No",
+        "actual": "No",
+        "correct": true,
+        "p_btts": 0.4857
+      },
+      "value_bets_results": [],
+      "scored_at": "2026-12-30T16:35:13.368984"
+    },
+    {
+      "fixture_id": 562048,
+      "date": "2026-12-29",
+      "home_team": "Millwall FC",
+      "away_team": "Portsmouth FC",
+      "score": "4-2",
+      "matchday": 24,
+      "scored_1x2": {
+        "predicted_outcome": "H",
+        "actual_outcome": "H",
+        "correct": true,
+        "brier_score": 0.4855,
+        "model_probs": {
+          "home": 0.4318,
+          "draw": 0.3084,
+          "away": 0.2598
+        }
+      },
+      "scored_totals": {
+        "line": 2.5,
+        "predicted": "Under",
+        "actual": "Over",
+        "correct": false,
+        "p_over": 0.3603,
+        "actual_total_goals": 6
+      },
+      "scored_btts": {
+        "predicted": "No",
+        "actual": "Yes",
+        "correct": false,
+        "p_btts": 0.4298
+      },
+      "value_bets_results": [],
+      "scored_at": "2026-12-30T16:35:15.092279"
+    },
+    {
+      "fixture_id": 562045,
+      "date": "2026-12-29",
+      "home_team": "Birmingham City FC",
+      "away_team": "Cardiff City FC",
+      "score": "3-4",
+      "matchday": 24,
+      "scored_1x2": {
+        "predicted_outcome": "H",
+        "actual_outcome": "A",
+        "correct": false,
+        "brier_score": 0.9219,
+        "model_probs": {
+          "home": 0.5442,
+          "draw": 0.2166,
+          "away": 0.2392
+        }
+      },
+      "scored_totals": {
+        "line": 2.5,
+        "predicted": "Over",
+        "actual": "Over",
+        "correct": true,
+        "p_over": 0.6945,
+        "actual_total_goals": 7
+      },
+      "scored_btts": {
+        "predicted": "Yes",
+        "actual": "Yes",
+        "correct": true,
+        "p_btts": 0.6756
+      },
+      "value_bets_results": [],
+      "scored_at": "2026-12-30T16:35:16.832935"
+    },
+    {
+      "fixture_id": 562041,
+      "date": "2026-12-29",
+      "home_team": "Southampton FC",
+      "away_team": "West Ham United FC",
+      "score": "0-3",
+      "matchday": 24,
+      "scored_1x2": {
+        "predicted_outcome": "H",
+        "actual_outcome": "A",
+        "correct": false,
+        "brier_score": 1.0054,
+        "model_probs": {
+          "home": 0.5657,
+          "draw": 0.2297,
+          "away": 0.2046
+        }
+      },
+      "scored_totals": {
+        "line": 2.5,
+        "predicted": "Over",
+        "actual": "Over",
+        "correct": true,
+        "p_over": 0.5988,
+        "actual_total_goals": 3
+      },
+      "scored_btts": {
+        "predicted": "Yes",
+        "actual": "No",
+        "correct": false,
+        "p_btts": 0.5878
+      },
+      "value_bets_results": [],
+      "scored_at": "2026-12-30T16:35:18.530442"
     }
   ],
   "summary": {
-    "total_matches": 276,
-    "1x2_correct": 112,
-    "1x2_accuracy": 0.4058,
-    "avg_brier_score": 0.6684,
-    "totals_correct": 125,
-    "totals_accuracy": 0.4529,
-    "btts_correct": 153,
-    "btts_accuracy": 0.5543,
+    "total_matches": 288,
+    "1x2_correct": 117,
+    "1x2_accuracy": 0.4062,
+    "avg_brier_score": 0.67,
+    "totals_correct": 130,
+    "totals_accuracy": 0.4514,
+    "btts_correct": 160,
+    "btts_accuracy": 0.5556,
     "value_bets": {
       "total_bets": 35,
       "wins": 10,
@@ -10386,37 +10818,41 @@
       "23": {
         "n": 12,
         "correct": 1
+      },
+      "24": {
+        "n": 12,
+        "correct": 5
       }
     },
     "last_5_results": [
       {
-        "match": "Stoke City FC 1-2 Wrexham AFC",
+        "match": "Middlesbrough FC 3-2 Bolton Wanderers FC",
         "predicted": "H",
-        "actual": "A",
-        "correct": false
-      },
-      {
-        "match": "Cardiff City FC 0-1 Millwall FC",
-        "predicted": "H",
-        "actual": "A",
-        "correct": false
-      },
-      {
-        "match": "Lincoln City FC 0-0 West Bromwich Albion FC",
-        "predicted": "A",
-        "actual": "D",
-        "correct": false
-      },
-      {
-        "match": "Preston North End FC 1-1 Derby County FC",
-        "predicted": "H",
-        "actual": "D",
-        "correct": false
-      },
-      {
-        "match": "Charlton Athletic FC 2-1 Southampton FC",
-        "predicted": "A",
         "actual": "H",
+        "correct": true
+      },
+      {
+        "match": "Bristol City FC 0-3 Stoke City FC",
+        "predicted": "A",
+        "actual": "A",
+        "correct": true
+      },
+      {
+        "match": "Millwall FC 4-2 Portsmouth FC",
+        "predicted": "H",
+        "actual": "H",
+        "correct": true
+      },
+      {
+        "match": "Birmingham City FC 3-4 Cardiff City FC",
+        "predicted": "H",
+        "actual": "A",
+        "correct": false
+      },
+      {
+        "match": "Southampton FC 0-3 West Ham United FC",
+        "predicted": "H",
+        "actual": "A",
         "correct": false
       }
     ]
